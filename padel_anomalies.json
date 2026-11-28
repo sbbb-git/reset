@@ -1,15 +1,6 @@
 {
- "generated_at": "2026-11-28T18:05:59.847868",
- "idle_24h": [
-  {
-   "slug": "tennis-du-golf-de-la-boulie-versailles",
-   "source": "anybuddy",
-   "name": "tennis-du-golf-de-la-boulie-versailles",
-   "cp": "78000",
-   "last_seen": "2026-11-22 09:37",
-   "hours_idle": 152.5
-  }
- ],
+ "generated_at": "2026-11-28T23:56:19.786748",
+ "idle_24h": [],
  "price_shifts": [
   {
    "slug": "doinsport-7df677c8-d89a-4f6f-bfe6-959235e45c40",
@@ -1403,8 +1394,8 @@
   }
  ],
  "summary": {
-  "total_anomalies": 87,
-  "idle_24h": 1,
+  "total_anomalies": 86,
+  "idle_24h": 0,
   "price_shifts": 1,
   "volume_drops": 85,
   "new_clubs_14d": 87
