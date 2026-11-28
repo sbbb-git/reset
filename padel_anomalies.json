@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T09:59:46.615867",
+ "generated_at": "2026-11-28T18:05:59.847868",
  "idle_24h": [
   {
    "slug": "tennis-du-golf-de-la-boulie-versailles",
@@ -7,7 +7,7 @@
    "name": "tennis-du-golf-de-la-boulie-versailles",
    "cp": "78000",
    "last_seen": "2026-11-22 09:37",
-   "hours_idle": 144.4
+   "hours_idle": 152.5
   }
  ],
  "price_shifts": [
@@ -714,6 +714,14 @@
    "days_since": 0
   },
   {
+   "slug": "doinsport-fe8883b8-dd75-4f72-96d8-1a448611a164",
+   "source": "doinsport",
+   "name": "FIVE ARENA",
+   "cp": "77100",
+   "first_seen": "2026-11-28 19:03",
+   "days_since": 0
+  },
+  {
    "slug": "4-padel-montreuil",
    "source": "anybuddy",
    "name": "4-padel-montreuil",
@@ -1399,6 +1407,6 @@
   "idle_24h": 1,
   "price_shifts": 1,
   "volume_drops": 85,
-  "new_clubs_14d": 86
+  "new_clubs_14d": 87
  }
 }
