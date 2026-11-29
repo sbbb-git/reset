@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T23:56:11.212951",
+ "generated_at": "2026-11-29T06:25:41.562278",
  "global": {
   "n_clubs": 143,
   "n_clubs_par_source": {
@@ -9,11 +9,11 @@
    "urbanpadel": 4
   },
   "n_sessions_live_par_source": {
-   "anybuddy": 90395,
-   "doinsport": 6097,
+   "anybuddy": 93652,
+   "doinsport": 6101,
    "urbanpadel": 7066
   },
-  "n_sessions_live": 103558,
+  "n_sessions_live": 106819,
   "n_sessions_history": 1129894,
   "pop_idf": 12258660
  },
@@ -26,7 +26,7 @@
    "revenu_median_uc": 30750,
    "clubs_padel": 30,
    "hab_par_club": 70088,
-   "prix_median_90min": 75.0
+   "prix_median_90min": 80.0
   },
   "77": {
    "nom": "Seine-et-Marne",
@@ -56,7 +56,7 @@
    "revenu_median_uc": 24370,
    "clubs_padel": 13,
    "hab_par_club": 101303,
-   "prix_median_90min": 66.0
+   "prix_median_90min": 68.0
   },
   "92": {
    "nom": "Hauts-de-Seine",
@@ -488,28 +488,28 @@
  "weather_period": "2024-01-01 → 2026-05-31",
  "maturity": {
   "anybuddy": {
+   "days_elapsed": 183,
+   "target_days": 180,
+   "pct": 100,
+   "note": "183j sur 180j (6 mois)"
+  },
+  "urbanpadel": {
    "days_elapsed": 182,
    "target_days": 180,
    "pct": 100,
    "note": "182j sur 180j (6 mois)"
   },
-  "urbanpadel": {
-   "days_elapsed": 181,
-   "target_days": 180,
-   "pct": 100,
-   "note": "181j sur 180j (6 mois)"
-  },
   "doinsport": {
-   "days_elapsed": 1062,
+   "days_elapsed": 1063,
    "target_days": 180,
    "pct": 100,
    "note": "historique rétroactif disponible"
   },
   "playtomic": {
-   "days_elapsed": 181,
+   "days_elapsed": 182,
    "target_days": 180,
    "pct": 100,
-   "note": "181j sur 180j (6 mois)"
+   "note": "182j sur 180j (6 mois)"
   },
   "_global_pct": 100
  }
