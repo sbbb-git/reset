@@ -1,5 +1,5 @@
 {
- "releves": 18,
+ "releves": 19,
  "events": {
   "2003856354298": {
    "url": "https://www.eventbrite.com/e/2003856354298",
@@ -175,7 +175,7 @@
    "statut": "on_sale",
    "disponibilite": "InStock",
    "ventes_ouvertes": "2026-11-22T17:28:19",
-   "dernier_releve": "2026-12-02 23:00"
+   "dernier_releve": "2026-12-03 22:48"
   },
   "2005222373097": {
    "url": "https://www.eventbrite.fr/e/comment-negocier-avec-un-preneur-dotages-tickets-2005222373097",
@@ -212,7 +212,7 @@
    "statut": "on_sale",
    "disponibilite": "InStock",
    "ventes_ouvertes": "2026-11-22T17:28:00",
-   "dernier_releve": "2026-12-02 23:00",
+   "dernier_releve": "2026-12-03 22:48",
    "complet_le": "2026-11-26 20:48",
    "complet_des_1er_releve": false,
    "a_ete_complet": true
@@ -242,7 +242,7 @@
    "statut": "on_sale",
    "disponibilite": "InStock",
    "ventes_ouvertes": "2026-11-22T17:28:27",
-   "dernier_releve": "2026-12-02 23:00"
+   "dernier_releve": "2026-12-03 22:48"
   },
   "2005222369085": {
    "url": "https://www.eventbrite.fr/e/dans-les-coulisses-dhollywood-comment-fabrique-t-on-une-star-tickets-2005222369085",
@@ -257,6 +257,11 @@
      "t": "2026-11-25 17:04",
      "statut": "on_sale",
      "prix_max": "22.51"
+    },
+    {
+     "t": "2026-12-03 22:48",
+     "statut": "sales_ended",
+     "prix_max": null
     }
    ],
    "titre": "Dans les coulisses d'Hollywood : comment fabrique-t-on une star ?",
@@ -266,10 +271,10 @@
    "ville": "Paris",
    "prix_min": "22.51",
    "prix_max": "22.51",
-   "statut": "on_sale",
+   "statut": "sales_ended",
    "disponibilite": "InStock",
    "ventes_ouvertes": "2026-11-22T17:28:19",
-   "dernier_releve": "2026-12-02 23:00"
+   "dernier_releve": "2026-12-03 22:48"
   },
   "2005222362064": {
    "url": "https://www.eventbrite.fr/e/faut-il-passer-a-une-vie-republique-tickets-2005222362064",
@@ -298,10 +303,11 @@
    "ville": "Paris",
    "prix_min": "22.51",
    "prix_max": "22.51",
-   "statut": "sales_ended",
+   "statut": "passé",
    "disponibilite": "InStock",
    "ventes_ouvertes": "2026-11-22T17:27:40",
-   "dernier_releve": "2026-12-02 23:00"
+   "dernier_releve": "2026-12-02 23:00",
+   "statut_final": "sales_ended"
   },
   "2005222372094": {
    "url": "https://www.eventbrite.fr/e/gainsbourg-genie-ou-imposteur-tickets-2005222372094",
@@ -328,7 +334,7 @@
    "statut": "on_sale",
    "disponibilite": "InStock",
    "ventes_ouvertes": "2026-11-22T17:28:19",
-   "dernier_releve": "2026-12-02 23:00"
+   "dernier_releve": "2026-12-03 22:48"
   },
   "2005222375103": {
    "url": "https://www.eventbrite.fr/e/ia-allons-nous-devenir-des-esclaves-heureux-tickets-2005222375103",
@@ -355,7 +361,7 @@
    "statut": "on_sale",
    "disponibilite": "InStock",
    "ventes_ouvertes": "2026-11-22T17:28:28",
-   "dernier_releve": "2026-12-02 23:00"
+   "dernier_releve": "2026-12-03 22:48"
   },
   "2005222379115": {
    "url": "https://www.eventbrite.fr/e/memoire-dune-survivante-dauschwitz-birkenau-tickets-2005222379115",
@@ -387,7 +393,7 @@
    "statut": "sold_out",
    "disponibilite": "SoldOut",
    "ventes_ouvertes": "2026-11-22T17:28:00",
-   "dernier_releve": "2026-12-02 23:00",
+   "dernier_releve": "2026-12-03 22:48",
    "complet_le": "2026-12-02 23:00",
    "complet_des_1er_releve": false,
    "a_ete_complet": true
@@ -417,7 +423,7 @@
    "statut": "on_sale",
    "disponibilite": "InStock",
    "ventes_ouvertes": "2026-11-22T17:28:31",
-   "dernier_releve": "2026-12-02 23:00"
+   "dernier_releve": "2026-12-03 22:48"
   },
   "2005222374100": {
    "url": "https://www.eventbrite.fr/e/pourquoi-sommes-nous-notre-pire-adversaire-tickets-2005222374100",
@@ -437,6 +443,11 @@
      "t": "2026-12-02 23:00",
      "statut": "sold_out",
      "prix_max": "22.51"
+    },
+    {
+     "t": "2026-12-03 22:48",
+     "statut": "on_sale",
+     "prix_max": "22.51"
     }
    ],
    "titre": "Pourquoi sommes-nous notre pire adversaire ?",
@@ -446,10 +457,10 @@
    "ville": "Paris",
    "prix_min": "22.51",
    "prix_max": "22.51",
-   "statut": "sold_out",
-   "disponibilite": "SoldOut",
-   "ventes_ouvertes": "2026-11-22T17:28:20",
-   "dernier_releve": "2026-12-02 23:00",
+   "statut": "on_sale",
+   "disponibilite": "InStock",
+   "ventes_ouvertes": "2026-11-22T17:28:25",
+   "dernier_releve": "2026-12-03 22:48",
    "complet_le": "2026-12-02 23:00",
    "complet_des_1er_releve": false,
    "a_ete_complet": true
@@ -484,7 +495,7 @@
    "statut": "sold_out",
    "disponibilite": "SoldOut",
    "ventes_ouvertes": "2026-11-22T17:28:28",
-   "dernier_releve": "2026-12-02 23:00",
+   "dernier_releve": "2026-12-03 22:48",
    "complet_le": "2026-11-27 04:15",
    "complet_des_1er_releve": false,
    "a_ete_complet": true
@@ -602,8 +613,8 @@
    "prix_max": "14.83",
    "statut": "on_sale",
    "disponibilite": "InStock",
-   "ventes_ouvertes": "2026-11-12T16:35:13",
-   "dernier_releve": "2026-12-02 23:00"
+   "ventes_ouvertes": "2026-11-16T08:45:08",
+   "dernier_releve": "2026-12-03 22:48"
   },
   "2005513518922": {
    "url": "https://www.eventbrite.com/e/2005513518922",
@@ -618,6 +629,11 @@
      "t": "2026-11-29 18:09",
      "statut": "sold_out",
      "prix_max": "14.83"
+    },
+    {
+     "t": "2026-12-03 22:48",
+     "statut": "on_sale",
+     "prix_max": "14.83"
     }
    ],
    "titre": "Pourquoi prend-on toujours les mauvaises décisions ?",
@@ -627,14 +643,14 @@
    "ville": "Bordeaux",
    "prix_min": "9.59",
    "prix_max": "14.83",
-   "statut": "sold_out",
-   "disponibilite": "SoldOut",
+   "statut": "on_sale",
+   "disponibilite": "InStock",
    "ventes_ouvertes": "2026-11-19T17:05:13",
-   "dernier_releve": "2026-12-02 23:00",
+   "dernier_releve": "2026-12-03 22:48",
    "complet_le": "2026-11-29 18:09",
    "complet_des_1er_releve": false,
    "a_ete_complet": true
   }
  },
- "dernier_releve": "2026-12-02 23:00"
+ "dernier_releve": "2026-12-03 22:48"
 }
