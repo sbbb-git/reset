@@ -1,5 +1,5 @@
 {
- "releves": 24,
+ "releves": 25,
  "events": {
   "2003856354298": {
    "url": "https://www.eventbrite.com/e/2003856354298",
@@ -175,7 +175,7 @@
    "statut": "on_sale",
    "disponibilite": "InStock",
    "ventes_ouvertes": "2026-11-22T17:28:19",
-   "dernier_releve": "2026-12-05 23:00"
+   "dernier_releve": "2026-12-06 04:28"
   },
   "2005222373097": {
    "url": "https://www.eventbrite.fr/e/comment-negocier-avec-un-preneur-dotages-tickets-2005222373097",
@@ -212,7 +212,7 @@
    "statut": "on_sale",
    "disponibilite": "InStock",
    "ventes_ouvertes": "2026-11-22T17:28:00",
-   "dernier_releve": "2026-12-05 23:00",
+   "dernier_releve": "2026-12-06 04:28",
    "complet_le": "2026-11-26 20:48",
    "complet_des_1er_releve": false,
    "a_ete_complet": true
@@ -242,7 +242,7 @@
    "statut": "on_sale",
    "disponibilite": "InStock",
    "ventes_ouvertes": "2026-11-22T17:28:27",
-   "dernier_releve": "2026-12-05 23:00"
+   "dernier_releve": "2026-12-06 04:28"
   },
   "2005222369085": {
    "url": "https://www.eventbrite.fr/e/dans-les-coulisses-dhollywood-comment-fabrique-t-on-une-star-tickets-2005222369085",
@@ -335,7 +335,7 @@
    "statut": "on_sale",
    "disponibilite": "InStock",
    "ventes_ouvertes": "2026-11-22T17:28:19",
-   "dernier_releve": "2026-12-05 23:00"
+   "dernier_releve": "2026-12-06 04:28"
   },
   "2005222375103": {
    "url": "https://www.eventbrite.fr/e/ia-allons-nous-devenir-des-esclaves-heureux-tickets-2005222375103",
@@ -350,6 +350,11 @@
      "t": "2026-11-25 17:04",
      "statut": "on_sale",
      "prix_max": "22.51"
+    },
+    {
+     "t": "2026-12-06 04:28",
+     "statut": "sold_out",
+     "prix_max": "22.51"
     }
    ],
    "titre": "IA : allons-nous devenir des esclaves heureux ?",
@@ -359,10 +364,13 @@
    "ville": "Paris",
    "prix_min": "22.51",
    "prix_max": "22.51",
-   "statut": "on_sale",
-   "disponibilite": "InStock",
+   "statut": "sold_out",
+   "disponibilite": "SoldOut",
    "ventes_ouvertes": "2026-11-22T17:28:28",
-   "dernier_releve": "2026-12-05 23:00"
+   "dernier_releve": "2026-12-06 04:28",
+   "complet_le": "2026-12-06 04:28",
+   "complet_des_1er_releve": false,
+   "a_ete_complet": true
   },
   "2005222379115": {
    "url": "https://www.eventbrite.fr/e/memoire-dune-survivante-dauschwitz-birkenau-tickets-2005222379115",
@@ -394,7 +402,7 @@
    "statut": "sold_out",
    "disponibilite": "SoldOut",
    "ventes_ouvertes": "2026-11-22T17:28:00",
-   "dernier_releve": "2026-12-05 23:00",
+   "dernier_releve": "2026-12-06 04:28",
    "complet_le": "2026-12-02 23:00",
    "complet_des_1er_releve": false,
    "a_ete_complet": true
@@ -424,7 +432,7 @@
    "statut": "on_sale",
    "disponibilite": "InStock",
    "ventes_ouvertes": "2026-11-22T17:28:31",
-   "dernier_releve": "2026-12-05 23:00"
+   "dernier_releve": "2026-12-06 04:28"
   },
   "2005222374100": {
    "url": "https://www.eventbrite.fr/e/pourquoi-sommes-nous-notre-pire-adversaire-tickets-2005222374100",
@@ -461,7 +469,7 @@
    "statut": "on_sale",
    "disponibilite": "InStock",
    "ventes_ouvertes": "2026-11-22T17:28:25",
-   "dernier_releve": "2026-12-05 23:00",
+   "dernier_releve": "2026-12-06 04:28",
    "complet_le": "2026-12-02 23:00",
    "complet_des_1er_releve": false,
    "a_ete_complet": true
@@ -496,7 +504,7 @@
    "statut": "sold_out",
    "disponibilite": "SoldOut",
    "ventes_ouvertes": "2026-11-22T17:28:28",
-   "dernier_releve": "2026-12-05 23:00",
+   "dernier_releve": "2026-12-06 04:28",
    "complet_le": "2026-11-27 04:15",
    "complet_des_1er_releve": false,
    "a_ete_complet": true
@@ -615,7 +623,7 @@
    "statut": "on_sale",
    "disponibilite": "InStock",
    "ventes_ouvertes": "2026-11-16T08:45:08",
-   "dernier_releve": "2026-12-05 23:00"
+   "dernier_releve": "2026-12-06 04:28"
   },
   "2005513518922": {
    "url": "https://www.eventbrite.com/e/2005513518922",
@@ -647,11 +655,11 @@
    "statut": "on_sale",
    "disponibilite": "InStock",
    "ventes_ouvertes": "2026-11-19T17:05:13",
-   "dernier_releve": "2026-12-05 23:00",
+   "dernier_releve": "2026-12-06 04:28",
    "complet_le": "2026-11-29 18:09",
    "complet_des_1er_releve": false,
    "a_ete_complet": true
   }
  },
- "dernier_releve": "2026-12-05 23:00"
+ "dernier_releve": "2026-12-06 04:28"
 }
