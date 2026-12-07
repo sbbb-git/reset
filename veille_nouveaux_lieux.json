@@ -1,6 +1,6 @@
 {
- "avec_creneaux": 349,
- "couverture": "companies bsport 1 → 6000 (sur 8000), tour 0",
+ "avec_creneaux": 377,
+ "couverture": "companies bsport 1 → 6400 (sur 8000), tour 0",
  "enseignes": [
   {
    "company_id": "7167",
@@ -21,6 +21,35 @@
    "nb_lieux": 1,
    "premier_vu": "2026-11-30",
    "ville": "Puteaux"
+  },
+  {
+   "company_id": "7125",
+   "cp": "75014",
+   "creneaux": true,
+   "enseigne": "Salle de Yoga et Pilate Mat",
+   "lieux": [
+    {
+     "adresse": "9 Rue Ernest Cresson, 75014 Paris, France",
+     "cp": "75014",
+     "creneaux": true,
+     "lat": 48.8325592,
+     "lng": 2.3293833,
+     "nom": "Salle Pilates Reformer",
+     "ville": "Paris"
+    },
+    {
+     "adresse": "7 Rue Ernest Cresson, 75014 Paris, France",
+     "cp": "75014",
+     "creneaux": true,
+     "lat": 48.8324459,
+     "lng": 2.329488,
+     "nom": "Salle de Yoga et Pilate Mat",
+     "ville": "Paris"
+    }
+   ],
+   "nb_lieux": 2,
+   "premier_vu": "2026-11-30",
+   "ville": "Paris"
   },
   {
    "company_id": "7124",
@@ -898,6 +927,789 @@
    "ville": "Paris"
   },
   {
+   "company_id": "6375",
+   "cp": "93400",
+   "creneaux": true,
+   "enseigne": "KOMET CARDIO BOXING",
+   "lieux": [
+    {
+     "adresse": "29 Cr des Lavandières, 93400 Saint-Ouen-sur-Seine, France",
+     "cp": "93400",
+     "creneaux": true,
+     "lat": 48.9112118,
+     "lng": 2.3314332,
+     "nom": "KOMET CARDIO BOXING",
+     "ville": "Saint-Ouen-sur-Seine"
+    },
+    {
+     "adresse": "29 Cr des Lavandières, 93400 Saint-Ouen-sur-Seine, France",
+     "cp": "93400",
+     "creneaux": true,
+     "lat": 48.9112118,
+     "lng": 2.3314332,
+     "nom": "KOMET DANSE",
+     "ville": "Saint-Ouen-sur-Seine"
+    }
+   ],
+   "nb_lieux": 2,
+   "premier_vu": "2026-12-07",
+   "ville": "Saint-Ouen-sur-Seine"
+  },
+  {
+   "company_id": "6361",
+   "cp": "75116",
+   "creneaux": true,
+   "enseigne": "REFINED COFFEE & HOUSE",
+   "lieux": [
+    {
+     "adresse": "18 Rue Duret, 75116 Paris, France",
+     "cp": "75116",
+     "creneaux": true,
+     "lat": 48.874536,
+     "lng": 2.2860849,
+     "nom": "REFINED COFFEE & HOUSE",
+     "ville": "Paris"
+    }
+   ],
+   "nb_lieux": 1,
+   "premier_vu": "2026-12-07",
+   "ville": "Paris"
+  },
+  {
+   "company_id": "6337",
+   "cp": "75001",
+   "creneaux": true,
+   "enseigne": "CARBONNE OPERA",
+   "lieux": [
+    {
+     "adresse": "7 Rue d'Argenteuil, 75001 Paris, France",
+     "cp": "75001",
+     "creneaux": true,
+     "lat": 48.8646014,
+     "lng": 2.3338203,
+     "nom": "CARBONNE OPERA",
+     "ville": "Paris"
+    }
+   ],
+   "nb_lieux": 1,
+   "premier_vu": "2026-12-07",
+   "ville": "Paris"
+  },
+  {
+   "company_id": "6335",
+   "cp": "78193",
+   "creneaux": true,
+   "enseigne": "Motiō Saint-Quentin-En-Yvelines",
+   "lieux": [
+    {
+     "adresse": "7 Av. Roger Hennequin, Au sein du club PadelShot Saint-Quentin-En-Yvelines, 78193 Trappes, France",
+     "cp": "78193",
+     "creneaux": true,
+     "lat": 48.76910729999999,
+     "lng": 1.9988067,
+     "nom": "Motiō Saint-Quentin-En-Yvelines",
+     "ville": "Trappes"
+    }
+   ],
+   "nb_lieux": 1,
+   "premier_vu": "2026-12-07",
+   "ville": "Trappes"
+  },
+  {
+   "company_id": "6330",
+   "cp": "93100",
+   "creneaux": true,
+   "enseigne": "Temps du Corps Paris (rue de l'Echiquier)",
+   "lieux": [
+    {
+     "adresse": "Sur Zoom,    ,",
+     "cp": "",
+     "creneaux": true,
+     "lat": 48.8712548,
+     "lng": 2.3523691,
+     "nom": "En ligne",
+     "ville": ""
+    },
+    {
+     "adresse": "52 Rue du Sergent Bobillot, 93100 Montreuil, France",
+     "cp": "93100",
+     "creneaux": true,
+     "lat": 48.8544305,
+     "lng": 2.4332997,
+     "nom": "Espace Albatros (Montreuil)",
+     "ville": "Montreuil"
+    },
+    {
+     "adresse": "42 Rue des Sept Arpents, 93500 Pantin, France",
+     "cp": "93500",
+     "creneaux": true,
+     "lat": 48.8894966,
+     "lng": 2.402632,
+     "nom": "Espace des 7 Arpents (Pantin)",
+     "ville": "Pantin"
+    },
+    {
+     "adresse": "7 Rue d'Etrelles, 77930 Saint-Sauveur-sur-École, France",
+     "cp": "77930",
+     "creneaux": true,
+     "lat": 48.49836060000001,
+     "lng": 2.5443033,
+     "nom": "Le Moulin de la Fleur d'Or",
+     "ville": "Saint-Sauveur-sur-École"
+    },
+    {
+     "adresse": "10 Rue de l'Échiquier, 75010 Paris, France",
+     "cp": "75010",
+     "creneaux": true,
+     "lat": 48.87126809999999,
+     "lng": 2.352357,
+     "nom": "Temps du Corps Paris (rue de l'Echiquier)",
+     "ville": "Paris"
+    }
+   ],
+   "nb_lieux": 5,
+   "premier_vu": "2026-12-07",
+   "ville": "Montreuil"
+  },
+  {
+   "company_id": "6326",
+   "cp": "92800",
+   "creneaux": true,
+   "enseigne": "The Reformer Studio",
+   "lieux": [
+    {
+     "adresse": "15 Rue Paul Lafargue, 92800 Puteaux, France",
+     "cp": "92800",
+     "creneaux": true,
+     "lat": 48.8859682,
+     "lng": 2.2456714,
+     "nom": "The Reformer Studio",
+     "ville": "Puteaux"
+    }
+   ],
+   "nb_lieux": 1,
+   "premier_vu": "2026-12-07",
+   "ville": "Puteaux"
+  },
+  {
+   "company_id": "6324",
+   "cp": "75003",
+   "creneaux": true,
+   "enseigne": "ROW 8 (SOLO)",
+   "lieux": [
+    {
+     "adresse": "65 R. de Turbigo, 75003 Paris, France",
+     "cp": "75003",
+     "creneaux": true,
+     "lat": 48.8661414,
+     "lng": 2.357885,
+     "nom": "BIKE 1-2",
+     "ville": "Paris"
+    },
+    {
+     "adresse": "65 R. de Turbigo, 75003 Paris, France",
+     "cp": "75003",
+     "creneaux": true,
+     "lat": 48.8661414,
+     "lng": 2.357885,
+     "nom": "ROW 6-7",
+     "ville": "Paris"
+    },
+    {
+     "adresse": "65 R. de Turbigo, 75003 Paris, France",
+     "cp": "75003",
+     "creneaux": true,
+     "lat": 48.8661414,
+     "lng": 2.357885,
+     "nom": "ROW 8 (SOLO)",
+     "ville": "Paris"
+    },
+    {
+     "adresse": "65 R. de Turbigo, 75003 Paris, France",
+     "cp": "75003",
+     "creneaux": true,
+     "lat": 48.8661414,
+     "lng": 2.357885,
+     "nom": "RUN 3-5 & 9",
+     "ville": "Paris"
+    },
+    {
+     "adresse": "65 R. de Turbigo, 75003 Paris, France",
+     "cp": "75003",
+     "creneaux": false,
+     "lat": 48.8661414,
+     "lng": 2.357885,
+     "nom": "RUN 9",
+     "ville": "Paris"
+    }
+   ],
+   "nb_lieux": 5,
+   "premier_vu": "2026-12-07",
+   "ville": "Paris"
+  },
+  {
+   "company_id": "6316",
+   "cp": "95370",
+   "creneaux": true,
+   "enseigne": "Studio 1",
+   "lieux": [
+    {
+     "adresse": "53 Rue Jacques Verniol, 95370 Montigny-lès-Cormeilles, France",
+     "cp": "95370",
+     "creneaux": true,
+     "lat": 48.9900732,
+     "lng": 2.19415,
+     "nom": "Studio 1",
+     "ville": "Montigny-lès-Cormeilles"
+    },
+    {
+     "adresse": "53 Rue Jacques Verniol, 95370 Montigny-lès-Cormeilles, France",
+     "cp": "95370",
+     "creneaux": true,
+     "lat": 48.9900732,
+     "lng": 2.19415,
+     "nom": "Studio 2",
+     "ville": "Montigny-lès-Cormeilles"
+    }
+   ],
+   "nb_lieux": 2,
+   "premier_vu": "2026-12-07",
+   "ville": "Montigny-lès-Cormeilles"
+  },
+  {
+   "company_id": "6289",
+   "cp": "92300",
+   "creneaux": true,
+   "enseigne": "Ma maison du Bien-être côté rue Vergniaud",
+   "lieux": [
+    {
+     "adresse": "35 Rue Chaptal, 92300 Levallois-Perret, France",
+     "cp": "92300",
+     "creneaux": true,
+     "lat": 48.8881557,
+     "lng": 2.2841687,
+     "nom": "Ma Maison du Bien-Etre côté rue Chaptal",
+     "ville": "Levallois-Perret"
+    },
+    {
+     "adresse": "12 Rue Vergniaud, 92300 Levallois-Perret, France",
+     "cp": "92300",
+     "creneaux": true,
+     "lat": 48.8879763,
+     "lng": 2.2838227,
+     "nom": "Ma maison du Bien-être côté rue Vergniaud",
+     "ville": "Levallois-Perret"
+    }
+   ],
+   "nb_lieux": 2,
+   "premier_vu": "2026-12-07",
+   "ville": "Levallois-Perret"
+  },
+  {
+   "company_id": "6261",
+   "cp": "75116",
+   "creneaux": true,
+   "enseigne": "Ctre Yoga Iyengar Paris - NE PAS UTILISER",
+   "lieux": [
+    {
+     "adresse": "35 avenue Victor Hugo, 75116 Paris, France",
+     "cp": "75116",
+     "creneaux": false,
+     "lat": 48.8714745,
+     "lng": 2.2904061,
+     "nom": "Bureau",
+     "ville": "Paris"
+    },
+    {
+     "adresse": "35 avenue Victor Hugo, 75116 Paris, France",
+     "cp": "75116",
+     "creneaux": true,
+     "lat": 48.8714745,
+     "lng": 2.2904061,
+     "nom": "Centre de Yoga Iyengar de Paris",
+     "ville": "Paris"
+    },
+    {
+     "adresse": "35 Av. Victor Hugo, 75116 Paris, France",
+     "cp": "75116",
+     "creneaux": false,
+     "lat": 48.8714745,
+     "lng": 2.2904061,
+     "nom": "Ctre Yoga Iyengar Paris - NE PAS UTILISER",
+     "ville": "Paris"
+    },
+    {
+     "adresse": "35 avenue Victor Hugo, 75116 Paris, France",
+     "cp": "75116",
+     "creneaux": true,
+     "lat": 48.8575475,
+     "lng": 2.3513765,
+     "nom": "Salle de cours en ligne",
+     "ville": "Paris"
+    }
+   ],
+   "nb_lieux": 4,
+   "premier_vu": "2026-12-07",
+   "ville": "Paris"
+  },
+  {
+   "company_id": "6252",
+   "cp": "78000",
+   "creneaux": true,
+   "enseigne": "SALLE HOT PILATES",
+   "lieux": [
+    {
+     "adresse": "Rte des Docks, 78000 Versailles, France",
+     "cp": "78000",
+     "creneaux": true,
+     "lat": 48.7858473,
+     "lng": 2.117649,
+     "nom": "SALLE DE LAGREE",
+     "ville": "Versailles"
+    },
+    {
+     "adresse": "Rte des Docks, 78000 Versailles, France",
+     "cp": "78000",
+     "creneaux": true,
+     "lat": 48.7858473,
+     "lng": 2.117649,
+     "nom": "SALLE HOT PILATES",
+     "ville": "Versailles"
+    }
+   ],
+   "nb_lieux": 2,
+   "premier_vu": "2026-12-07",
+   "ville": "Versailles"
+  },
+  {
+   "company_id": "6250",
+   "cp": "91240",
+   "creneaux": true,
+   "enseigne": "Blazi pilates studio",
+   "lieux": [
+    {
+     "adresse": "1-3 Rue Gambetta, 91240 Saint-Michel-sur-Orge, France",
+     "cp": "91240",
+     "creneaux": true,
+     "lat": 48.6364288,
+     "lng": 2.3090037,
+     "nom": "Blazi pilates studio",
+     "ville": "Saint-Michel-sur-Orge"
+    }
+   ],
+   "nb_lieux": 1,
+   "premier_vu": "2026-12-07",
+   "ville": "Saint-Michel-sur-Orge"
+  },
+  {
+   "company_id": "6234",
+   "cp": "75017",
+   "creneaux": true,
+   "enseigne": "Rosa Studio Pilates Reformer",
+   "lieux": [
+    {
+     "adresse": "34 Rue la Condamine, 75017 Paris, France",
+     "cp": "75017",
+     "creneaux": true,
+     "lat": 48.8868283,
+     "lng": 2.3227382,
+     "nom": "Rosa Studio Pilates Reformer",
+     "ville": "Paris"
+    }
+   ],
+   "nb_lieux": 1,
+   "premier_vu": "2026-12-07",
+   "ville": "Paris"
+  },
+  {
+   "company_id": "6217",
+   "cp": "75009",
+   "creneaux": true,
+   "enseigne": "Salle de Pilates Reformer",
+   "lieux": [
+    {
+     "adresse": "28 Rue de Trévise, 75009 Paris, France",
+     "cp": "75009",
+     "creneaux": false,
+     "lat": 48.8746679,
+     "lng": 2.3456813,
+     "nom": "Ice Bath Trévise",
+     "ville": "Paris"
+    },
+    {
+     "adresse": "28 Rue de Trévise, 75009 Paris, France",
+     "cp": "75009",
+     "creneaux": true,
+     "lat": 48.8746679,
+     "lng": 2.3456813,
+     "nom": "Salle de Hot Pilates",
+     "ville": "Paris"
+    },
+    {
+     "adresse": "28 Rue de Trévise, 75009 Paris, France",
+     "cp": "75009",
+     "creneaux": true,
+     "lat": 48.8746679,
+     "lng": 2.3456813,
+     "nom": "Salle de Lagree",
+     "ville": "Paris"
+    },
+    {
+     "adresse": "28 Rue de Trévise, 75009 Paris, France",
+     "cp": "75009",
+     "creneaux": true,
+     "lat": 48.8746679,
+     "lng": 2.3456813,
+     "nom": "Salle de Pilates Reformer",
+     "ville": "Paris"
+    }
+   ],
+   "nb_lieux": 4,
+   "premier_vu": "2026-12-07",
+   "ville": "Paris"
+  },
+  {
+   "company_id": "6191",
+   "cp": "95300",
+   "creneaux": true,
+   "enseigne": "DOVA STUDIO | L'espace bien-être",
+   "lieux": [
+    {
+     "adresse": "20 Rue Lavoisier, 95300 Pontoise, France",
+     "cp": "95300",
+     "creneaux": true,
+     "lat": 49.0429697,
+     "lng": 2.0802062,
+     "nom": "DOVA STUDIO | Cours collectifs",
+     "ville": "Pontoise"
+    },
+    {
+     "adresse": "20 Rue Lavoisier, 95300 Pontoise, France",
+     "cp": "95300",
+     "creneaux": false,
+     "lat": 49.0429697,
+     "lng": 2.0802062,
+     "nom": "DOVA STUDIO | L'espace bien-être",
+     "ville": "Pontoise"
+    }
+   ],
+   "nb_lieux": 2,
+   "premier_vu": "2026-12-07",
+   "ville": "Pontoise"
+  },
+  {
+   "company_id": "6168",
+   "cp": "75017",
+   "creneaux": true,
+   "enseigne": "Espace thérapie",
+   "lieux": [
+    {
+     "adresse": "212 Ter Bd Pereire, 75017 Paris, France",
+     "cp": "75017",
+     "creneaux": true,
+     "lat": 48.8795659,
+     "lng": 2.2865944,
+     "nom": "Espace atelier",
+     "ville": "Paris"
+    },
+    {
+     "adresse": "212 Ter Bd Pereire, 75017 Paris, France",
+     "cp": "75017",
+     "creneaux": true,
+     "lat": 48.8795659,
+     "lng": 2.2865944,
+     "nom": "Espace cours",
+     "ville": "Paris"
+    },
+    {
+     "adresse": "212 Ter Bd Pereire, 75017 Paris, France",
+     "cp": "75017",
+     "creneaux": false,
+     "lat": 48.8795659,
+     "lng": 2.2865944,
+     "nom": "Espace thérapie",
+     "ville": "Paris"
+    }
+   ],
+   "nb_lieux": 3,
+   "premier_vu": "2026-12-07",
+   "ville": "Paris"
+  },
+  {
+   "company_id": "6161",
+   "cp": "92300",
+   "creneaux": true,
+   "enseigne": "MAISON SEVENTEEN",
+   "lieux": [
+    {
+     "adresse": "5 Rue Marjolin, 92300 Levallois-Perret, France",
+     "cp": "92300",
+     "creneaux": true,
+     "lat": 48.89475590000001,
+     "lng": 2.2924737,
+     "nom": "MAISON SEVENTEEN",
+     "ville": "Levallois-Perret"
+    }
+   ],
+   "nb_lieux": 1,
+   "premier_vu": "2026-12-07",
+   "ville": "Levallois-Perret"
+  },
+  {
+   "company_id": "6156",
+   "cp": "78400",
+   "creneaux": true,
+   "enseigne": "Yoga Amna",
+   "lieux": [
+    {
+     "adresse": "10 Pl. Michel-Ange, 78400 Chatou, France",
+     "cp": "78400",
+     "creneaux": true,
+     "lat": 48.903619,
+     "lng": 2.162938,
+     "nom": "Yoga Amna",
+     "ville": "Chatou"
+    }
+   ],
+   "nb_lieux": 1,
+   "premier_vu": "2026-12-07",
+   "ville": "Chatou"
+  },
+  {
+   "company_id": "6122",
+   "cp": "75009",
+   "creneaux": true,
+   "enseigne": "Jacques Bravo",
+   "lieux": [
+    {
+     "adresse": "9 Rue Cadet, 75009 Paris, France",
+     "cp": "75009",
+     "creneaux": true,
+     "lat": 48.8750211,
+     "lng": 2.3426469,
+     "nom": "Cromot",
+     "ville": "Paris"
+    },
+    {
+     "adresse": "18 Rue de la Tour des Dames, 75009 Paris, France",
+     "cp": "75009",
+     "creneaux": true,
+     "lat": 48.87783599999999,
+     "lng": 2.3322295,
+     "nom": "Jacques Bravo",
+     "ville": "Paris"
+    }
+   ],
+   "nb_lieux": 2,
+   "premier_vu": "2026-12-07",
+   "ville": "Paris"
+  },
+  {
+   "company_id": "6118",
+   "cp": "78320",
+   "creneaux": true,
+   "enseigne": "LE REFORME by LK",
+   "lieux": [
+    {
+     "adresse": "4 Rue du Général Leclerc, 78320 Le Mesnil-Saint-Denis, France",
+     "cp": "78320",
+     "creneaux": true,
+     "lat": 48.7430371,
+     "lng": 1.9637596,
+     "nom": "LE REFORME by LK",
+     "ville": "Le Mesnil-Saint-Denis"
+    }
+   ],
+   "nb_lieux": 1,
+   "premier_vu": "2026-12-07",
+   "ville": "Le Mesnil-Saint-Denis"
+  },
+  {
+   "company_id": "6088",
+   "cp": "75017",
+   "creneaux": true,
+   "enseigne": "STUDIO VILLIERS PILATES",
+   "lieux": [
+    {
+     "adresse": "102 boulevard des Batignolles, 75017 Paris, France",
+     "cp": "75017",
+     "creneaux": true,
+     "lat": 48.8816644,
+     "lng": 2.3167195,
+     "nom": "STUDIO VILLIERS PILATES",
+     "ville": "Paris"
+    }
+   ],
+   "nb_lieux": 1,
+   "premier_vu": "2026-12-07",
+   "ville": "Paris"
+  },
+  {
+   "company_id": "6087",
+   "cp": "75011",
+   "creneaux": true,
+   "enseigne": "EKKO - Oberkampf",
+   "lieux": [
+    {
+     "adresse": "84 Rue Oberkampf, 75011 Paris, France",
+     "cp": "75011",
+     "creneaux": true,
+     "lat": 48.8652552,
+     "lng": 2.3764573,
+     "nom": "EKKO - Oberkampf",
+     "ville": "Paris"
+    }
+   ],
+   "nb_lieux": 1,
+   "premier_vu": "2026-12-07",
+   "ville": "Paris"
+  },
+  {
+   "company_id": "6049",
+   "cp": "75005",
+   "creneaux": true,
+   "enseigne": "BELLY STUDIO - PARIS 5e",
+   "lieux": [
+    {
+     "adresse": "20 Rue du Cardinal Lemoine, 75005 Paris, France",
+     "cp": "75005",
+     "creneaux": true,
+     "lat": 48.848563,
+     "lng": 2.3532465,
+     "nom": "BELLY STUDIO - PARIS 5e",
+     "ville": "Paris"
+    }
+   ],
+   "nb_lieux": 1,
+   "premier_vu": "2026-12-07",
+   "ville": "Paris"
+  },
+  {
+   "company_id": "6015",
+   "cp": "77000",
+   "creneaux": true,
+   "enseigne": "FEEM POWER studio",
+   "lieux": [
+    {
+     "adresse": "269 Rue du Maréchal Juin, 77000 Vaux-le-Pénil, France",
+     "cp": "77000",
+     "creneaux": true,
+     "lat": 48.5388781,
+     "lng": 2.6815723,
+     "nom": "FEEM POWER studio",
+     "ville": "Vaux-le-Pénil"
+    }
+   ],
+   "nb_lieux": 1,
+   "premier_vu": "2026-12-07",
+   "ville": "Vaux-le-Pénil"
+  },
+  {
+   "company_id": "6013",
+   "cp": "75002",
+   "creneaux": true,
+   "enseigne": "STUDIO MAT",
+   "lieux": [
+    {
+     "adresse": "20 Rue du Croissant, 75002 Paris, France",
+     "cp": "75002",
+     "creneaux": true,
+     "lat": 48.8692226,
+     "lng": 2.3436061,
+     "nom": "REFORMER",
+     "ville": "Paris"
+    },
+    {
+     "adresse": "20 Rue du Croissant, 75002 Paris, France",
+     "cp": "75002",
+     "creneaux": true,
+     "lat": 48.8692226,
+     "lng": 2.3436061,
+     "nom": "STUDIO MAT",
+     "ville": "Paris"
+    }
+   ],
+   "nb_lieux": 2,
+   "premier_vu": "2026-12-07",
+   "ville": "Paris"
+  },
+  {
+   "company_id": "6012",
+   "cp": "75017",
+   "creneaux": true,
+   "enseigne": "KORE MONCEAU",
+   "lieux": [
+    {
+     "adresse": "2 Rue de Phalsbourg, 75017 Paris, France",
+     "cp": "75017",
+     "creneaux": true,
+     "lat": 48.8811702,
+     "lng": 2.3092387,
+     "nom": "KORE MONCEAU",
+     "ville": "Paris"
+    }
+   ],
+   "nb_lieux": 1,
+   "premier_vu": "2026-12-07",
+   "ville": "Paris"
+  },
+  {
+   "company_id": "6002",
+   "cp": "75017",
+   "creneaux": true,
+   "enseigne": "Hyria Performance",
+   "lieux": [
+    {
+     "adresse": "3 Rue Villaret de Joyeuse, 75017 Paris, France",
+     "cp": "75017",
+     "creneaux": false,
+     "lat": 48.8766139,
+     "lng": 2.2894069,
+     "nom": "Caisson Oxygène",
+     "ville": "Paris"
+    },
+    {
+     "adresse": "3 Rue Villaret de Joyeuse, 75017 Paris, France",
+     "cp": "75017",
+     "creneaux": false,
+     "lat": 48.8766139,
+     "lng": 2.2894069,
+     "nom": "Contrast Therapy",
+     "ville": "Paris"
+    },
+    {
+     "adresse": "3 Rue Villaret de Joyeuse, 75017 Paris, France",
+     "cp": "75017",
+     "creneaux": true,
+     "lat": 48.8766238,
+     "lng": 2.2904811,
+     "nom": "Hyria Flow",
+     "ville": "Paris"
+    },
+    {
+     "adresse": "3 Rue Villaret de Joyeuse, 75017 Paris, France",
+     "cp": "75017",
+     "creneaux": true,
+     "lat": 48.8766139,
+     "lng": 2.2894069,
+     "nom": "Hyria Performance",
+     "ville": "Paris"
+    },
+    {
+     "adresse": "3 Rue Villaret de Joyeuse, 75017 Paris, France",
+     "cp": "75017",
+     "creneaux": false,
+     "lat": 48.8766139,
+     "lng": 2.2894069,
+     "nom": "Red Light Therapy",
+     "ville": "Paris"
+    }
+   ],
+   "nb_lieux": 5,
+   "premier_vu": "2026-12-07",
+   "ville": "Paris"
+  },
+  {
    "company_id": "5995",
    "cp": "93260",
    "creneaux": true,
@@ -909,7 +1721,7 @@
      "creneaux": true,
      "lat": 48.8809642,
      "lng": 2.415009,
-     "nom": "Maison Auréa - Salle reformer",
+     "nom": "Maison Auréa - Salle tapis",
      "ville": "Les Lilas"
     },
     {
@@ -918,7 +1730,7 @@
      "creneaux": true,
      "lat": 48.8809642,
      "lng": 2.415009,
-     "nom": "Maison Auréa - Salle tapis",
+     "nom": "Maison Auréa - Salle reformer",
      "ville": "Les Lilas"
     }
    ],
@@ -964,19 +1776,19 @@
     {
      "adresse": "6 Bd du Maréchal Joffre, 92500 Rueil-Malmaison, France",
      "cp": "92500",
-     "creneaux": true,
+     "creneaux": false,
      "lat": 48.879588,
      "lng": 2.1834254,
-     "nom": "salle de réformer",
+     "nom": "Salle de soin",
      "ville": "Rueil-Malmaison"
     },
     {
      "adresse": "6 Bd du Maréchal Joffre, 92500 Rueil-Malmaison, France",
      "cp": "92500",
-     "creneaux": false,
+     "creneaux": true,
      "lat": 48.879588,
      "lng": 2.1834254,
-     "nom": "Salle de soin",
+     "nom": "salle de réformer",
      "ville": "Rueil-Malmaison"
     }
    ],
@@ -1062,10 +1874,10 @@
     {
      "adresse": "21 Rue de Chevreuse, 91290 Arpajon, France",
      "cp": "91290",
-     "creneaux": false,
+     "creneaux": true,
      "lat": 48.5984272,
      "lng": 2.2386186,
-     "nom": "Accueil",
+     "nom": "Salle REFORMER",
      "ville": "Arpajon"
     },
     {
@@ -1080,10 +1892,10 @@
     {
      "adresse": "21 Rue de Chevreuse, 91290 Arpajon, France",
      "cp": "91290",
-     "creneaux": true,
+     "creneaux": false,
      "lat": 48.5984272,
      "lng": 2.2386186,
-     "nom": "Salle REFORMER",
+     "nom": "Accueil",
      "ville": "Arpajon"
     }
    ],
@@ -1095,15 +1907,15 @@
    "company_id": "5861",
    "cp": "75012",
    "creneaux": true,
-   "enseigne": "MOON - Lune Rousse",
+   "enseigne": "MOON - Pleine Lune",
    "lieux": [
     {
      "adresse": "21 Bd de Reuilly, 75012 Paris, France",
      "cp": "75012",
-     "creneaux": false,
+     "creneaux": true,
      "lat": 48.8394893,
      "lng": 2.3915959,
-     "nom": "MOON - Apollo",
+     "nom": "MOON - Pleine Lune",
      "ville": "Paris"
     },
     {
@@ -1118,10 +1930,10 @@
     {
      "adresse": "21 Bd de Reuilly, 75012 Paris, France",
      "cp": "75012",
-     "creneaux": true,
+     "creneaux": false,
      "lat": 48.8394893,
      "lng": 2.3915959,
-     "nom": "MOON - Pleine Lune",
+     "nom": "MOON - Apollo",
      "ville": "Paris"
     }
    ],
@@ -1141,43 +1953,7 @@
      "creneaux": true,
      "lat": 48.8744337,
      "lng": 2.3533483,
-     "nom": "Cycling",
-     "ville": "Paris"
-    },
-    {
-     "adresse": "14 Rue Martel, 75010 Paris, France",
-     "cp": "75010",
-     "creneaux": true,
-     "lat": 48.8744337,
-     "lng": 2.3533483,
-     "nom": "Flow",
-     "ville": "Paris"
-    },
-    {
-     "adresse": "14 Rue Martel, 75010 Paris, France",
-     "cp": "75010",
-     "creneaux": false,
-     "lat": 48.8744337,
-     "lng": 2.3533483,
-     "nom": "Gym",
-     "ville": "Paris"
-    },
-    {
-     "adresse": "14 Rue Martel, 75010 Paris, France",
-     "cp": "75010",
-     "creneaux": true,
-     "lat": 48.8744337,
-     "lng": 2.3533483,
      "nom": "Hybrid Training",
-     "ville": "Paris"
-    },
-    {
-     "adresse": "14 Rue Martel, 75010 Paris, France",
-     "cp": "75010",
-     "creneaux": true,
-     "lat": 48.8744337,
-     "lng": 2.3533483,
-     "nom": "Lift",
      "ville": "Paris"
     },
     {
@@ -1195,7 +1971,43 @@
      "creneaux": true,
      "lat": 48.8744337,
      "lng": 2.3533483,
+     "nom": "Cycling",
+     "ville": "Paris"
+    },
+    {
+     "adresse": "14 Rue Martel, 75010 Paris, France",
+     "cp": "75010",
+     "creneaux": true,
+     "lat": 48.8744337,
+     "lng": 2.3533483,
+     "nom": "Lift",
+     "ville": "Paris"
+    },
+    {
+     "adresse": "14 Rue Martel, 75010 Paris, France",
+     "cp": "75010",
+     "creneaux": true,
+     "lat": 48.8744337,
+     "lng": 2.3533483,
+     "nom": "Flow",
+     "ville": "Paris"
+    },
+    {
+     "adresse": "14 Rue Martel, 75010 Paris, France",
+     "cp": "75010",
+     "creneaux": true,
+     "lat": 48.8744337,
+     "lng": 2.3533483,
      "nom": "Reformer",
+     "ville": "Paris"
+    },
+    {
+     "adresse": "14 Rue Martel, 75010 Paris, France",
+     "cp": "75010",
+     "creneaux": false,
+     "lat": 48.8744337,
+     "lng": 2.3533483,
+     "nom": "Gym",
      "ville": "Paris"
     }
    ],
@@ -1321,19 +2133,19 @@
     {
      "adresse": "10 Rue Léon Jost, 75017 Paris, France",
      "cp": "75017",
-     "creneaux": false,
+     "creneaux": true,
      "lat": 48.8802666,
      "lng": 2.3032305,
-     "nom": "PILATES STUDIO",
+     "nom": "PUNCH STUDIO",
      "ville": "Paris"
     },
     {
      "adresse": "10 Rue Léon Jost, 75017 Paris, France",
      "cp": "75017",
-     "creneaux": true,
+     "creneaux": false,
      "lat": 48.8802666,
      "lng": 2.3032305,
-     "nom": "PUNCH STUDIO",
+     "nom": "PILATES STUDIO",
      "ville": "Paris"
     }
    ],
@@ -1631,7 +2443,7 @@
      "creneaux": true,
      "lat": 48.9949991,
      "lng": 1.9327775,
-     "nom": "Fly",
+     "nom": "Slide",
      "ville": "Les Mureaux"
     },
     {
@@ -1640,7 +2452,7 @@
      "creneaux": true,
      "lat": 48.9949991,
      "lng": 1.9327775,
-     "nom": "Slide",
+     "nom": "Fly",
      "ville": "Les Mureaux"
     }
    ],
@@ -13391,35 +14203,6 @@
    "ville": "A domicile"
   },
   {
-   "company_id": "7125",
-   "cp": "75014",
-   "creneaux": false,
-   "enseigne": "Salle de Yoga et Pilate Mat",
-   "lieux": [
-    {
-     "adresse": "7 Rue Ernest Cresson, 75014 Paris, France",
-     "cp": "75014",
-     "creneaux": false,
-     "lat": 48.8324459,
-     "lng": 2.329488,
-     "nom": "Salle de Yoga et Pilate Mat",
-     "ville": "Paris"
-    },
-    {
-     "adresse": "9 Rue Ernest Cresson, 75014 Paris, France",
-     "cp": "75014",
-     "creneaux": false,
-     "lat": 48.8325592,
-     "lng": 2.3293833,
-     "nom": "Salle Pilates Reformer",
-     "ville": "Paris"
-    }
-   ],
-   "nb_lieux": 2,
-   "premier_vu": "2026-11-30",
-   "ville": "Paris"
-  },
-  {
    "company_id": "6962",
    "cp": "92100",
    "creneaux": false,
@@ -13830,6 +14613,84 @@
    "ville": "Paris"
   },
   {
+   "company_id": "6373",
+   "cp": "77144",
+   "creneaux": false,
+   "enseigne": "Pole Dance Diversity",
+   "lieux": [
+    {
+     "adresse": "7 Rue Edouard Buffard, 77144 Montévrain, France",
+     "cp": "77144",
+     "creneaux": false,
+     "lat": 48.8655299,
+     "lng": 2.7618317,
+     "nom": "Pole Dance Diversity",
+     "ville": "Montévrain"
+    }
+   ],
+   "nb_lieux": 1,
+   "premier_vu": "2026-12-07",
+   "ville": "Montévrain"
+  },
+  {
+   "company_id": "6214",
+   "cp": "75006",
+   "creneaux": false,
+   "enseigne": "Club Pilates Paris",
+   "lieux": [
+    {
+     "adresse": "3 Rue Monsieur le Prince, 75006 Paris, France",
+     "cp": "75006",
+     "creneaux": false,
+     "lat": 48.85170249999999,
+     "lng": 2.3391282,
+     "nom": "Club Pilates Paris",
+     "ville": "Paris"
+    }
+   ],
+   "nb_lieux": 1,
+   "premier_vu": "2026-12-07",
+   "ville": "Paris"
+  },
+  {
+   "company_id": "6005",
+   "cp": "75116",
+   "creneaux": false,
+   "enseigne": "Cryothérapie Corps Entier Femme",
+   "lieux": [
+    {
+     "adresse": "48 Rue Galilée, 75116 Paris, France",
+     "cp": "75116",
+     "creneaux": false,
+     "lat": 48.8704553,
+     "lng": 2.2971739,
+     "nom": "Cryothérapie Corps Entier Femme",
+     "ville": "Paris"
+    },
+    {
+     "adresse": "48 Rue Galilée, 75116 Paris, France",
+     "cp": "75116",
+     "creneaux": false,
+     "lat": 48.8704553,
+     "lng": 2.2971739,
+     "nom": "Cryothérapie Corps Entier Mixte",
+     "ville": "Paris"
+    },
+    {
+     "adresse": "48 Rue Galilée, 75116 Paris, France",
+     "cp": "75116",
+     "creneaux": false,
+     "lat": 48.8704553,
+     "lng": 2.2971739,
+     "nom": "Soin +",
+     "ville": "Paris"
+    }
+   ],
+   "nb_lieux": 3,
+   "premier_vu": "2026-12-07",
+   "ville": "Paris"
+  },
+  {
    "company_id": "5927",
    "cp": "75016",
    "creneaux": false,
@@ -13880,27 +14741,27 @@
   },
   {
    "company_id": "5674",
-   "cp": "92100",
+   "cp": "75011",
    "creneaux": false,
    "enseigne": "Boutique Paris 11 - Beauté des mains (1)",
    "lieux": [
     {
-     "adresse": "28 Rue du Fief, 92100 Boulogne-Billancourt, France",
-     "cp": "92100",
+     "adresse": "4 bis Rue Jules Vallès, 75011 Paris, France",
+     "cp": "75011",
      "creneaux": false,
-     "lat": 48.8325421,
-     "lng": 2.255328,
-     "nom": "Boutique Boulogne - Cabine de soins (1)",
-     "ville": "Boulogne-Billancourt"
+     "lat": 48.85314109999999,
+     "lng": 2.3852506,
+     "nom": "Boutique Paris 11 - Cabine de soins (1)",
+     "ville": "Paris"
     },
     {
-     "adresse": "28 Rue du Fief, 92100 Boulogne-Billancourt, France",
-     "cp": "92100",
+     "adresse": "4 bis Rue Jules Vallès, 75011 Paris, France",
+     "cp": "75011",
      "creneaux": false,
-     "lat": 48.8325421,
-     "lng": 2.255328,
-     "nom": "Boutique Boulogne - Cabine de soins (2)",
-     "ville": "Boulogne-Billancourt"
+     "lat": 48.85314109999999,
+     "lng": 2.3852506,
+     "nom": "Boutique Paris 11 - Cabine de soins (2)",
+     "ville": "Paris"
     },
     {
      "adresse": "4 bis Rue Jules Vallès, 75011 Paris, France",
@@ -13939,21 +14800,30 @@
      "ville": "Paris"
     },
     {
-     "adresse": "4 bis Rue Jules Vallès, 75011 Paris, France",
-     "cp": "75011",
+     "adresse": "28 Rue du Fief, 92100 Boulogne-Billancourt, France",
+     "cp": "92100",
      "creneaux": false,
-     "lat": 48.85314109999999,
-     "lng": 2.3852506,
-     "nom": "Boutique Paris 11 - Cabine de soins (1)",
-     "ville": "Paris"
+     "lat": 48.8325421,
+     "lng": 2.255328,
+     "nom": "Boutique Boulogne - Cabine de soins (1)",
+     "ville": "Boulogne-Billancourt"
     },
     {
-     "adresse": "4 bis Rue Jules Vallès, 75011 Paris, France",
-     "cp": "75011",
+     "adresse": "28 Rue du Fief, 92100 Boulogne-Billancourt, France",
+     "cp": "92100",
      "creneaux": false,
-     "lat": 48.85314109999999,
-     "lng": 2.3852506,
-     "nom": "Boutique Paris 11 - Cabine de soins (2)",
+     "lat": 48.8325421,
+     "lng": 2.255328,
+     "nom": "Boutique Boulogne - Cabine de soins (2)",
+     "ville": "Boulogne-Billancourt"
+    },
+    {
+     "adresse": "5 Rue de Douai, 75009 Paris, France",
+     "cp": "75009",
+     "creneaux": false,
+     "lat": 48.8812529,
+     "lng": 2.335659,
+     "nom": "Boutique Paris 9 - Beauté des mains (2)",
      "ville": "Paris"
     },
     {
@@ -13963,15 +14833,6 @@
      "lat": 48.8812529,
      "lng": 2.335659,
      "nom": "Boutique Paris 9 - Beauté des mains (1)",
-     "ville": "Paris"
-    },
-    {
-     "adresse": "5 Rue de Douai, 75009 Paris, France",
-     "cp": "75009",
-     "creneaux": false,
-     "lat": 48.8812529,
-     "lng": 2.335659,
-     "nom": "Boutique Paris 9 - Beauté des mains (2)",
      "ville": "Paris"
     },
     {
@@ -13990,6 +14851,15 @@
      "lat": 48.8812529,
      "lng": 2.335659,
      "nom": "Boutique Paris 9 - Beauté des pieds (2)",
+     "ville": "Paris"
+    },
+    {
+     "adresse": "5 Rue de Douai, 75009 Paris, France",
+     "cp": "75009",
+     "creneaux": false,
+     "lat": 48.8812529,
+     "lng": 2.335659,
+     "nom": "Boutique Paris 9 - Cabine de soins (RDC)",
      "ville": "Paris"
     },
     {
@@ -14018,20 +14888,11 @@
      "lng": 2.335659,
      "nom": "Boutique Paris 9 - Cabine de soins (3)",
      "ville": "Paris"
-    },
-    {
-     "adresse": "5 Rue de Douai, 75009 Paris, France",
-     "cp": "75009",
-     "creneaux": false,
-     "lat": 48.8812529,
-     "lng": 2.335659,
-     "nom": "Boutique Paris 9 - Cabine de soins (RDC)",
-     "ville": "Paris"
     }
    ],
    "nb_lieux": 16,
    "premier_vu": "2026-11-30",
-   "ville": "Boulogne-Billancourt"
+   "ville": "Paris"
   },
   {
    "company_id": "5576",
@@ -22362,7 +23223,7 @@
    "ville": "Paris"
   }
  ],
- "enseignes_non_suivies": 591,
- "genere": "2026-11-30 17:01",
- "total_idf_recenses": 2474
+ "enseignes_non_suivies": 621,
+ "genere": "2026-12-07 17:08",
+ "total_idf_recenses": 2542
 }
