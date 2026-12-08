@@ -1,5 +1,5 @@
 {
- "releves": 30,
+ "releves": 31,
  "events": {
   "2003856354298": {
    "url": "https://www.eventbrite.com/e/2003856354298",
@@ -174,8 +174,8 @@
    "prix_max": "22.51",
    "statut": "on_sale",
    "disponibilite": "InStock",
-   "ventes_ouvertes": "2026-11-22T17:28:19",
-   "dernier_releve": "2026-12-08 06:24"
+   "ventes_ouvertes": "2026-11-22T17:28:00",
+   "dernier_releve": "2026-12-08 20:00"
   },
   "2005222373097": {
    "url": "https://www.eventbrite.fr/e/comment-negocier-avec-un-preneur-dotages-tickets-2005222373097",
@@ -248,7 +248,7 @@
    "statut": "on_sale",
    "disponibilite": "InStock",
    "ventes_ouvertes": "2026-11-22T17:28:27",
-   "dernier_releve": "2026-12-08 06:24"
+   "dernier_releve": "2026-12-08 20:00"
   },
   "2005222369085": {
    "url": "https://www.eventbrite.fr/e/dans-les-coulisses-dhollywood-comment-fabrique-t-on-une-star-tickets-2005222369085",
@@ -329,6 +329,11 @@
      "t": "2026-11-25 17:04",
      "statut": "on_sale",
      "prix_max": "22.51"
+    },
+    {
+     "t": "2026-12-08 20:00",
+     "statut": "sales_ended",
+     "prix_max": "22.51"
     }
    ],
    "titre": "Gainsbourg : génie ou imposteur ?",
@@ -338,10 +343,10 @@
    "ville": "Paris",
    "prix_min": "22.51",
    "prix_max": "22.51",
-   "statut": "on_sale",
-   "disponibilite": "InStock",
+   "statut": "sales_ended",
+   "disponibilite": "SoldOut",
    "ventes_ouvertes": "2026-11-22T17:28:19",
-   "dernier_releve": "2026-12-08 06:24"
+   "dernier_releve": "2026-12-08 20:00"
   },
   "2005222375103": {
    "url": "https://www.eventbrite.fr/e/ia-allons-nous-devenir-des-esclaves-heureux-tickets-2005222375103",
@@ -361,6 +366,11 @@
      "t": "2026-12-06 04:28",
      "statut": "sold_out",
      "prix_max": "22.51"
+    },
+    {
+     "t": "2026-12-08 20:00",
+     "statut": "on_sale",
+     "prix_max": "22.51"
     }
    ],
    "titre": "IA : allons-nous devenir des esclaves heureux ?",
@@ -370,10 +380,10 @@
    "ville": "Paris",
    "prix_min": "22.51",
    "prix_max": "22.51",
-   "statut": "sold_out",
-   "disponibilite": "SoldOut",
-   "ventes_ouvertes": "2026-11-22T17:28:28",
-   "dernier_releve": "2026-12-08 06:24",
+   "statut": "on_sale",
+   "disponibilite": "InStock",
+   "ventes_ouvertes": "2026-11-22T17:28:30",
+   "dernier_releve": "2026-12-08 20:00",
    "complet_le": "2026-12-06 04:28",
    "complet_des_1er_releve": false,
    "a_ete_complet": true
@@ -408,7 +418,7 @@
    "statut": "sold_out",
    "disponibilite": "SoldOut",
    "ventes_ouvertes": "2026-11-22T17:28:00",
-   "dernier_releve": "2026-12-08 06:24",
+   "dernier_releve": "2026-12-08 20:00",
    "complet_le": "2026-12-02 23:00",
    "complet_des_1er_releve": false,
    "a_ete_complet": true
@@ -438,7 +448,7 @@
    "statut": "on_sale",
    "disponibilite": "InStock",
    "ventes_ouvertes": "2026-11-22T17:28:31",
-   "dernier_releve": "2026-12-08 06:24"
+   "dernier_releve": "2026-12-08 20:00"
   },
   "2005222374100": {
    "url": "https://www.eventbrite.fr/e/pourquoi-sommes-nous-notre-pire-adversaire-tickets-2005222374100",
@@ -480,7 +490,7 @@
    "statut": "sold_out",
    "disponibilite": "SoldOut",
    "ventes_ouvertes": "2026-11-22T17:28:25",
-   "dernier_releve": "2026-12-08 06:24",
+   "dernier_releve": "2026-12-08 20:00",
    "complet_le": "2026-12-07 04:47",
    "complet_des_1er_releve": false,
    "a_ete_complet": true
@@ -515,7 +525,7 @@
    "statut": "sold_out",
    "disponibilite": "SoldOut",
    "ventes_ouvertes": "2026-11-22T17:28:28",
-   "dernier_releve": "2026-12-08 06:24",
+   "dernier_releve": "2026-12-08 20:00",
    "complet_le": "2026-11-27 04:15",
    "complet_des_1er_releve": false,
    "a_ete_complet": true
@@ -634,7 +644,7 @@
    "statut": "on_sale",
    "disponibilite": "InStock",
    "ventes_ouvertes": "2026-11-16T08:45:08",
-   "dernier_releve": "2026-12-08 06:24"
+   "dernier_releve": "2026-12-08 20:00"
   },
   "2005513518922": {
    "url": "https://www.eventbrite.com/e/2005513518922",
@@ -658,19 +668,19 @@
    ],
    "titre": "Pourquoi prend-on toujours les mauvaises décisions ?",
    "debut": "2026-12-16T19:30:00+01:00",
-   "lieu": "Les Broc's",
-   "adresse": "16 Place Canteloup, 33800 Bordeaux",
+   "lieu": "Adiu!",
+   "adresse": "10 Cours Victor Hugo, 33000 Bordeaux",
    "ville": "Bordeaux",
    "prix_min": "9.59",
    "prix_max": "14.83",
    "statut": "on_sale",
    "disponibilite": "InStock",
    "ventes_ouvertes": "2026-11-19T17:05:13",
-   "dernier_releve": "2026-12-08 06:24",
+   "dernier_releve": "2026-12-08 20:00",
    "complet_le": "2026-11-29 18:09",
    "complet_des_1er_releve": false,
    "a_ete_complet": true
   }
  },
- "dernier_releve": "2026-12-08 06:24"
+ "dernier_releve": "2026-12-08 20:00"
 }
