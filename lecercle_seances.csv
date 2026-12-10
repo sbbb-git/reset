@@ -1678,36 +1678,51 @@ date,jour,heure,fin,lieu,cours,coach,capacite,presents,finie,releve
 2026-12-06,Dimanche,12:30,13:20,Studio Montmartre,Le Cercle Original,Rafaël .,44,20,True,2026-12-08 23:10
 2026-12-06,Dimanche,17:00,17:50,Studio Beaubourg,Le Cercle Original,Rafaël .,56,23,True,2026-12-08 23:10
 2026-12-06,Dimanche,17:00,17:50,Studio Montmartre,Le Cercle Original,Sabri .,44,22,True,2026-12-08 23:10
-2026-12-07,Lundi,12:30,13:20,Studio Beaubourg,Le Cercle Original,Olivia .,56,16,True,2026-12-08 23:10
-2026-12-07,Lundi,12:30,13:20,Studio Montmartre,Le Cercle Original,Romain .,44,20,True,2026-12-08 23:10
-2026-12-07,Lundi,18:30,19:20,Studio Beaubourg,Le Cercle Original,Amandine .,56,38,True,2026-12-08 23:10
-2026-12-07,Lundi,18:30,19:20,Studio Montmartre,Le Cercle Original,Steven .,44,33,True,2026-12-08 23:10
-2026-12-07,Lundi,19:30,20:20,Studio Beaubourg,Le Cercle Focus - Cardio 🫀,Amandine .,56,29,True,2026-12-08 23:10
-2026-12-07,Lundi,19:30,20:20,Studio Montmartre,Le Cercle Focus - Cardio 🫀,Kader .,44,23,True,2026-12-08 23:10
-2026-12-07,Lundi,20:30,21:20,Studio Beaubourg,Le Cercle Original,Rafaël .,56,9,True,2026-12-08 23:10
-2026-12-07,Lundi,20:30,21:20,Studio Montmartre,Le Cercle Original,Kader .,44,0,True,2026-12-08 23:10
-2026-12-08,Mardi,07:30,08:20,Studio Montmartre,Le Cercle Original,Maud .,44,0,True,2026-12-08 23:10
-2026-12-08,Mardi,12:30,13:20,Studio Beaubourg,Le Cercle Original,Olivia .,56,18,True,2026-12-08 23:10
-2026-12-08,Mardi,12:30,13:20,Studio Montmartre,Le Cercle Original,Yaya .,44,37,True,2026-12-08 23:10
-2026-12-08,Mardi,18:30,19:20,Studio Beaubourg,Le Cercle Original,Maud .,56,56,True,2026-12-08 23:10
-2026-12-08,Mardi,18:30,19:20,Studio Montmartre,Le Cercle Original,Romain .,44,28,True,2026-12-08 23:10
-2026-12-08,Mardi,19:30,20:20,Studio Beaubourg,Le Cercle Original,Yaya .,56,56,True,2026-12-08 23:10
-2026-12-08,Mardi,19:30,20:20,Studio Montmartre,Le Cercle Original,Romain .,44,37,True,2026-12-08 23:10
-2026-12-08,Mardi,20:30,21:20,Studio Beaubourg,Le Cercle Original,Olivia .,56,16,True,2026-12-08 23:10
-2026-12-08,Mardi,20:30,21:20,Studio Montmartre,Le Cercle Original,Coach remplaçant .,44,0,True,2026-12-08 23:10
-2026-12-09,Mercredi,07:30,08:20,Studio Montmartre,Le Cercle Original,Maud .,44,14,False,2026-12-08 23:10
-2026-12-09,Mercredi,12:30,13:20,Studio Beaubourg,Le Cercle Original,Yaya .,56,28,False,2026-12-08 23:10
-2026-12-09,Mercredi,12:30,13:20,Studio Montmartre,Le Cercle Original,Amandine .,44,12,False,2026-12-08 23:10
-2026-12-09,Mercredi,18:30,19:20,Studio Beaubourg,Le Cercle Original,Romain .,56,35,False,2026-12-08 23:10
-2026-12-09,Mercredi,18:30,19:20,Studio Montmartre,Le Cercle Original,Yaya .,44,25,False,2026-12-08 23:10
-2026-12-09,Mercredi,19:30,20:20,Studio Beaubourg,Le Cercle Original,Rafaël .,56,17,False,2026-12-08 23:10
-2026-12-09,Mercredi,19:30,20:20,Studio Montmartre,Le Cercle Original,Sabri .,44,26,False,2026-12-08 23:10
-2026-12-09,Mercredi,20:30,21:20,Studio Beaubourg,Le Cercle 5 vs 5 🔥,Rafaël .,56,7,False,2026-12-08 23:10
-2026-12-09,Mercredi,20:30,21:20,Studio Montmartre,Le Cercle 5 vs 5 🔥,Paloma .,44,12,False,2026-12-08 23:10
-2026-12-10,Jeudi,07:45,08:35,Studio Beaubourg,Le Cercle Original,Yaya .,56,12,False,2026-12-08 23:10
-2026-12-10,Jeudi,12:30,13:20,Studio Beaubourg,Le Cercle Original,Rafaël .,56,16,False,2026-12-08 23:10
-2026-12-10,Jeudi,12:30,13:20,Studio Montmartre,Le Cercle Original,Romain .,44,13,False,2026-12-08 23:10
-2026-12-10,Jeudi,18:30,19:20,Studio Beaubourg,Le Cercle Original,Rafaël .,56,15,False,2026-12-08 23:10
-2026-12-10,Jeudi,18:30,19:20,Studio Montmartre,Le Cercle Original,Maud .,44,14,False,2026-12-08 23:10
-2026-12-10,Jeudi,19:30,20:20,Studio Beaubourg,Le Cercle Original,Yaya .,56,26,False,2026-12-08 23:10
-2026-12-10,Jeudi,19:30,20:20,Studio Montmartre,Le Cercle Original,Maud .,44,15,False,2026-12-08 23:10
+2026-12-07,Lundi,12:30,13:20,Studio Beaubourg,Le Cercle Original,Olivia .,56,16,True,2026-12-10 02:14
+2026-12-07,Lundi,12:30,13:20,Studio Montmartre,Le Cercle Original,Romain .,44,20,True,2026-12-10 02:14
+2026-12-07,Lundi,18:30,19:20,Studio Beaubourg,Le Cercle Original,Amandine .,56,38,True,2026-12-10 02:14
+2026-12-07,Lundi,18:30,19:20,Studio Montmartre,Le Cercle Original,Steven .,44,33,True,2026-12-10 02:14
+2026-12-07,Lundi,19:30,20:20,Studio Beaubourg,Le Cercle Focus - Cardio 🫀,Amandine .,56,29,True,2026-12-10 02:14
+2026-12-07,Lundi,19:30,20:20,Studio Montmartre,Le Cercle Focus - Cardio 🫀,Kader .,44,23,True,2026-12-10 02:14
+2026-12-07,Lundi,20:30,21:20,Studio Beaubourg,Le Cercle Original,Rafaël .,56,9,True,2026-12-10 02:14
+2026-12-07,Lundi,20:30,21:20,Studio Montmartre,Le Cercle Original,Kader .,44,0,True,2026-12-10 02:14
+2026-12-08,Mardi,07:30,08:20,Studio Montmartre,Le Cercle Original,Maud .,44,0,True,2026-12-10 02:14
+2026-12-08,Mardi,12:30,13:20,Studio Beaubourg,Le Cercle Original,Olivia .,56,18,True,2026-12-10 02:14
+2026-12-08,Mardi,12:30,13:20,Studio Montmartre,Le Cercle Original,Yaya .,44,37,True,2026-12-10 02:14
+2026-12-08,Mardi,18:30,19:20,Studio Beaubourg,Le Cercle Original,Maud .,56,56,True,2026-12-10 02:14
+2026-12-08,Mardi,18:30,19:20,Studio Montmartre,Le Cercle Original,Romain .,44,28,True,2026-12-10 02:14
+2026-12-08,Mardi,19:30,20:20,Studio Beaubourg,Le Cercle Original,Yaya .,56,55,True,2026-12-10 02:14
+2026-12-08,Mardi,19:30,20:20,Studio Montmartre,Le Cercle Original,Romain .,44,37,True,2026-12-10 02:14
+2026-12-08,Mardi,20:30,21:20,Studio Beaubourg,Le Cercle Original,Olivia .,56,16,True,2026-12-10 02:14
+2026-12-08,Mardi,20:30,21:20,Studio Montmartre,Le Cercle Original,Coach remplaçant .,44,0,True,2026-12-10 02:14
+2026-12-09,Mercredi,07:30,08:20,Studio Montmartre,Le Cercle Original,Maud .,44,15,True,2026-12-10 02:14
+2026-12-09,Mercredi,12:30,13:20,Studio Beaubourg,Le Cercle Original,Yaya .,56,29,True,2026-12-10 02:14
+2026-12-09,Mercredi,12:30,13:20,Studio Montmartre,Le Cercle Original,Amandine .,44,18,True,2026-12-10 02:14
+2026-12-09,Mercredi,18:30,19:20,Studio Beaubourg,Le Cercle Original,Romain .,56,39,True,2026-12-10 02:14
+2026-12-09,Mercredi,18:30,19:20,Studio Montmartre,Le Cercle Original,Yaya .,44,29,True,2026-12-10 02:14
+2026-12-09,Mercredi,19:30,20:20,Studio Beaubourg,Le Cercle Original,Rafaël .,56,21,True,2026-12-10 02:14
+2026-12-09,Mercredi,19:30,20:20,Studio Montmartre,Le Cercle Original,Sabri .,44,30,True,2026-12-10 02:14
+2026-12-09,Mercredi,20:30,21:20,Studio Beaubourg,Le Cercle 5 vs 5 🔥,Rafaël .,56,8,True,2026-12-10 02:14
+2026-12-09,Mercredi,20:30,21:20,Studio Montmartre,Le Cercle 5 vs 5 🔥,Paloma .,44,7,True,2026-12-10 02:14
+2026-12-10,Jeudi,07:45,08:35,Studio Beaubourg,Le Cercle Original,Yaya .,56,17,False,2026-12-10 02:14
+2026-12-10,Jeudi,12:30,13:20,Studio Beaubourg,Le Cercle Original,Rafaël .,56,20,False,2026-12-10 02:14
+2026-12-10,Jeudi,12:30,13:20,Studio Montmartre,Le Cercle Original,Romain .,44,16,False,2026-12-10 02:14
+2026-12-10,Jeudi,18:30,19:20,Studio Beaubourg,Le Cercle Original,Rafaël .,56,15,False,2026-12-10 02:14
+2026-12-10,Jeudi,18:30,19:20,Studio Montmartre,Le Cercle Original,Maud .,44,19,False,2026-12-10 02:14
+2026-12-10,Jeudi,19:30,20:20,Studio Beaubourg,Le Cercle Original,Yaya .,56,24,False,2026-12-10 02:14
+2026-12-10,Jeudi,19:30,20:20,Studio Montmartre,Le Cercle Original,Maud .,44,19,False,2026-12-10 02:14
+2026-12-11,Vendredi,07:45,08:35,Studio Beaubourg,Le Cercle 5 vs 5 🔥,Romain .,56,9,False,2026-12-10 02:14
+2026-12-11,Vendredi,12:30,13:20,Studio Beaubourg,Le Cercle Original,Steven .,56,12,False,2026-12-10 02:14
+2026-12-11,Vendredi,12:30,13:20,Studio Montmartre,Le Cercle Original,Rafaël .,44,20,False,2026-12-10 02:14
+2026-12-11,Vendredi,17:30,18:20,Studio Montmartre,Le Cercle Original,Romain .,44,13,False,2026-12-10 02:14
+2026-12-11,Vendredi,18:00,18:50,Studio Beaubourg,Le Cercle Original,Rafaël .,56,13,False,2026-12-10 02:14
+2026-12-11,Vendredi,18:30,19:20,Studio Montmartre,Le Cercle Original,Laurie .,44,17,False,2026-12-10 02:14
+2026-12-11,Vendredi,19:00,19:50,Studio Beaubourg,Le Cercle Original,Kader .,56,13,False,2026-12-10 02:14
+2026-12-12,Samedi,10:00,10:50,Studio Beaubourg,Le Cercle Original,Amandine .,56,0,False,2026-12-10 02:14
+2026-12-12,Samedi,10:00,10:50,Studio Montmartre,Le Cercle Original,Amandine .,44,21,False,2026-12-10 02:14
+2026-12-12,Samedi,11:00,11:50,Studio Beaubourg,Le Cercle Original,Yaya .,56,32,False,2026-12-10 02:14
+2026-12-12,Samedi,11:00,11:50,Studio Montmartre,Le Cercle Original,Amandine .,44,18,False,2026-12-10 02:14
+2026-12-12,Samedi,12:00,12:50,Studio Beaubourg,Le Cercle Original,Yaya .,56,18,False,2026-12-10 02:14
+2026-12-12,Samedi,12:00,12:50,Studio Montmartre,Le Cercle Original,Rafaël .,44,8,False,2026-12-10 02:14
+2026-12-12,Samedi,17:00,17:50,Studio Montmartre,Le Cercle Original,Paloma .,44,14,False,2026-12-10 02:14
+2026-12-12,Samedi,17:30,18:20,Studio Beaubourg,Le Cercle Original,Sabri .,56,22,False,2026-12-10 02:14
