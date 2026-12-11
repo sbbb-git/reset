@@ -1,5 +1,5 @@
 {
- "releves": 34,
+ "releves": 35,
  "events": {
   "2003856354298": {
    "url": "https://www.eventbrite.com/e/2003856354298",
@@ -172,10 +172,11 @@
    "ville": "Paris",
    "prix_min": "22.51",
    "prix_max": "22.51",
-   "statut": "on_sale",
+   "statut": "passé",
    "disponibilite": "InStock",
    "ventes_ouvertes": "2026-11-22T17:28:00",
-   "dernier_releve": "2026-12-10 11:48"
+   "dernier_releve": "2026-12-10 11:48",
+   "statut_final": "on_sale"
   },
   "2005222373097": {
    "url": "https://www.eventbrite.fr/e/comment-negocier-avec-un-preneur-dotages-tickets-2005222373097",
@@ -248,7 +249,7 @@
    "statut": "on_sale",
    "disponibilite": "InStock",
    "ventes_ouvertes": "2026-11-22T17:28:27",
-   "dernier_releve": "2026-12-10 11:48"
+   "dernier_releve": "2026-12-11 07:08"
   },
   "2005222369085": {
    "url": "https://www.eventbrite.fr/e/dans-les-coulisses-dhollywood-comment-fabrique-t-on-une-star-tickets-2005222369085",
@@ -384,7 +385,7 @@
    "statut": "on_sale",
    "disponibilite": "InStock",
    "ventes_ouvertes": "2026-11-22T17:28:30",
-   "dernier_releve": "2026-12-10 11:48",
+   "dernier_releve": "2026-12-11 07:08",
    "complet_le": "2026-12-06 04:28",
    "complet_des_1er_releve": false,
    "a_ete_complet": true
@@ -455,7 +456,7 @@
    "statut": "on_sale",
    "disponibilite": "InStock",
    "ventes_ouvertes": "2026-11-22T17:28:31",
-   "dernier_releve": "2026-12-10 11:48"
+   "dernier_releve": "2026-12-11 07:08"
   },
   "2005222374100": {
    "url": "https://www.eventbrite.fr/e/pourquoi-sommes-nous-notre-pire-adversaire-tickets-2005222374100",
@@ -497,7 +498,7 @@
    "statut": "sold_out",
    "disponibilite": "SoldOut",
    "ventes_ouvertes": "2026-11-22T17:28:25",
-   "dernier_releve": "2026-12-10 11:48",
+   "dernier_releve": "2026-12-11 07:08",
    "complet_le": "2026-12-07 04:47",
    "complet_des_1er_releve": false,
    "a_ete_complet": true
@@ -537,7 +538,7 @@
    "statut": "on_sale",
    "disponibilite": "InStock",
    "ventes_ouvertes": "2026-11-22T17:28:30",
-   "dernier_releve": "2026-12-10 11:48",
+   "dernier_releve": "2026-12-11 07:08",
    "complet_le": "2026-11-27 04:15",
    "complet_des_1er_releve": false,
    "a_ete_complet": true
@@ -694,11 +695,11 @@
    "statut": "on_sale",
    "disponibilite": "InStock",
    "ventes_ouvertes": "2026-11-19T17:05:13",
-   "dernier_releve": "2026-12-10 11:48",
+   "dernier_releve": "2026-12-11 07:08",
    "complet_le": "2026-11-29 18:09",
    "complet_des_1er_releve": false,
    "a_ete_complet": true
   }
  },
- "dernier_releve": "2026-12-10 11:48"
+ "dernier_releve": "2026-12-11 07:08"
 }
