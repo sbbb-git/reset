@@ -1,0 +1,45 @@
+name: Base · compactage hebdo (sans perte)
+
+# VACUUM FULL des tables principales : rend l'espace des lignes mortes, ne
+# supprime aucune donnée. Mesure la taille avant et après (db_taille.json).
+# Dimanche nuit, et à chaque push qui modifie .github/demande-compactage.
+
+on:
+  schedule:
+    - cron: "37 2 * * 0"   # dimanche 2h37 UTC, avant le rollup de 4h10
+  push:
+    paths:
+      - ".github/demande-compactage"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: db-maintenance
+  cancel-in-progress: false
+
+jobs:
+  compactage:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      SUPABASE_ACCESS_TOKEN: ${{ secrets.SUPABASE_API || secrets.SUPABASE_ACCESS_TOKEN }}
+      SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Taille avant
+        run: python3 db_taille.py
+      - name: Compactage (VACUUM FULL, sans perte)
+        env:
+          SQL_FILE: supabase_compactage.sql
+        run: python3 supabase_exec_sql.py
+      - name: Taille après
+        if: always()
+        run: python3 db_taille.py
+      - name: Commit
+        if: always()
+        run: ./ci_push.sh "Compactage base ($(date -u +%Y-%m-%dT%H:%M)Z)" db_taille.json
