@@ -1,0 +1,36 @@
+name: Base · mesure de la taille
+
+# Lecture seule : écrit db_taille.json (taille totale, par table, historique).
+# Chaque lundi, et à chaque push qui modifie .github/demande-taille.
+
+on:
+  schedule:
+    - cron: "13 6 * * 1"
+  push:
+    paths:
+      - ".github/demande-taille"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: db-taille
+  cancel-in-progress: false
+
+jobs:
+  mesure:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Mesure
+        env:
+          SUPABASE_ACCESS_TOKEN: ${{ secrets.SUPABASE_API || secrets.SUPABASE_ACCESS_TOKEN }}
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+        run: python3 db_taille.py
+      - name: Commit
+        run: ./ci_push.sh "Taille base ($(date -u +%Y-%m-%dT%H:%M)Z)" db_taille.json
