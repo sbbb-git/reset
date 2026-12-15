@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T08:43:52.037267",
+ "generated_at": "2026-12-15T06:21:10.596567",
  "global": {
   "n_clubs": 143,
   "n_clubs_par_source": {
@@ -9,12 +9,12 @@
    "urbanpadel": 4
   },
   "n_sessions_live_par_source": {
-   "anybuddy": 46600,
-   "doinsport": 5785,
-   "urbanpadel": 7005
+   "anybuddy": 39562,
+   "doinsport": 5616,
+   "urbanpadel": 7102
   },
-  "n_sessions_live": 59390,
-  "n_sessions_history": 1249325,
+  "n_sessions_live": 52280,
+  "n_sessions_history": 1257437,
   "pop_idf": 12258660
  },
  "dept": {
@@ -56,7 +56,7 @@
    "revenu_median_uc": 24370,
    "clubs_padel": 13,
    "hab_par_club": 101303,
-   "prix_median_90min": 64.0
+   "prix_median_90min": 62.0
   },
   "92": {
    "nom": "Hauts-de-Seine",
@@ -66,7 +66,7 @@
    "revenu_median_uc": 29710,
    "clubs_padel": 12,
    "hab_par_club": 134553,
-   "prix_median_90min": 72
+   "prix_median_90min": 68.0
   },
   "93": {
    "nom": "Seine-Saint-Denis",
@@ -76,7 +76,7 @@
    "revenu_median_uc": 19460,
    "clubs_padel": 14,
    "hab_par_club": 118386,
-   "prix_median_90min": 60.0
+   "prix_median_90min": 60
   },
   "94": {
    "nom": "Val-de-Marne",
@@ -96,7 +96,7 @@
    "revenu_median_uc": 22680,
    "clubs_padel": 22,
    "hab_par_club": 57088,
-   "prix_median_90min": 66.0
+   "prix_median_90min": 60.0
   }
  },
  "monthly": [
@@ -286,7 +286,7 @@
   ],
   [
    "2026-12",
-   42323
+   50435
   ]
  ],
  "top_ca": [
@@ -294,8 +294,8 @@
    "slug": "padelshot-saint-quentin-en-yvelines-trappes",
    "name": "?",
    "cp": "78190",
-   "bookings": 65625,
-   "ca": 4604282,
+   "bookings": 65959,
+   "ca": 4630190,
    "first": "2026-06",
    "last": "2026-12"
   },
@@ -303,8 +303,8 @@
    "slug": "carre-padel-moissy-cramayel",
    "name": "?",
    "cp": "77550",
-   "bookings": 52461,
-   "ca": 3701270,
+   "bookings": 52782,
+   "ca": 3725867,
    "first": "2026-06",
    "last": "2026-12"
   },
@@ -312,8 +312,8 @@
    "slug": "senart-padel-combs-la-ville",
    "name": "?",
    "cp": "77380",
-   "bookings": 46226,
-   "ca": 3442528,
+   "bookings": 46634,
+   "ca": 3476704,
    "first": "2026-06",
    "last": "2026-12"
   },
@@ -321,8 +321,8 @@
    "slug": "4padel-cao-saint-denis",
    "name": "?",
    "cp": "93200",
-   "bookings": 36244,
-   "ca": 3396367,
+   "bookings": 36711,
+   "ca": 3424363,
    "first": "2026-07",
    "last": "2026-12"
   },
@@ -330,8 +330,8 @@
    "slug": "home-padel-meaux",
    "name": "?",
    "cp": "77100",
-   "bookings": 58619,
-   "ca": 3392402,
+   "bookings": 58776,
+   "ca": 3403046,
    "first": "2026-06",
    "last": "2026-12"
   },
@@ -339,8 +339,8 @@
    "slug": "aldea-padel-villabe",
    "name": "?",
    "cp": "91100",
-   "bookings": 57096,
-   "ca": 3328086,
+   "bookings": 57354,
+   "ca": 3345894,
    "first": "2026-06",
    "last": "2026-12"
   },
@@ -348,8 +348,8 @@
    "slug": "padel-max-95-persan",
    "name": "?",
    "cp": "95340",
-   "bookings": 47017,
-   "ca": 2981636,
+   "bookings": 47224,
+   "ca": 2995432,
    "first": "2026-07",
    "last": "2026-12"
   },
@@ -357,8 +357,8 @@
    "slug": "4padel-epinay-sur-seine",
    "name": "?",
    "cp": "93800",
-   "bookings": 38829,
-   "ca": 2514761,
+   "bookings": 38969,
+   "ca": 2525519,
    "first": "2026-07",
    "last": "2026-12"
   },
@@ -366,8 +366,8 @@
    "slug": "4padel-argenteuil",
    "name": "?",
    "cp": "95100",
-   "bookings": 35322,
-   "ca": 2409888,
+   "bookings": 35407,
+   "ca": 2416920,
    "first": "2026-07",
    "last": "2026-12"
   },
@@ -375,8 +375,8 @@
    "slug": "padel-versaille-versailles",
    "name": "?",
    "cp": "78000",
-   "bookings": 29093,
-   "ca": 2375280,
+   "bookings": 29256,
+   "ca": 2389020,
    "first": "2026-06",
    "last": "2026-12"
   },
@@ -384,8 +384,8 @@
    "slug": "le-five-marville-la-courneuve",
    "name": "?",
    "cp": "93120",
-   "bookings": 37558,
-   "ca": 2306858,
+   "bookings": 37755,
+   "ca": 2317902,
    "first": "2026-07",
    "last": "2026-12"
   },
@@ -393,8 +393,8 @@
    "slug": "forest-hill-marnes-la-coquette",
    "name": "?",
    "cp": "92430",
-   "bookings": 34489,
-   "ca": 2043298,
+   "bookings": 35360,
+   "ca": 2107875,
    "first": "2026-06",
    "last": "2026-12"
   },
@@ -402,8 +402,8 @@
    "slug": "urbanpadel-puteaux-ile",
    "name": "UrbanPadel Puteaux-Île",
    "cp": "92800",
-   "bookings": 26125,
-   "ca": 1916190,
+   "bookings": 26265,
+   "ca": 1927430,
    "first": "2026-06",
    "last": "2026-12"
   },
@@ -411,8 +411,8 @@
    "slug": "doinsport-9814afd2-c0d3-4f0f-a80e-fc62be89bc38",
    "name": "Padel 95",
    "cp": "95300",
-   "bookings": 31554,
-   "ca": 1821925,
+   "bookings": 31599,
+   "ca": 1825183,
    "first": "2024-03",
    "last": "2026-12"
   },
@@ -420,8 +420,8 @@
    "slug": "forest-hill-nanterre-la-defense",
    "name": "?",
    "cp": "92000",
-   "bookings": 24894,
-   "ca": 1702958,
+   "bookings": 25675,
+   "ca": 1776554,
    "first": "2026-06",
    "last": "2026-12"
   },
@@ -429,8 +429,8 @@
    "slug": "stadium-thiais-thiais",
    "name": "?",
    "cp": "94320",
-   "bookings": 30476,
-   "ca": 1475539,
+   "bookings": 30599,
+   "ca": 1483122,
    "first": "2026-06",
    "last": "2026-12"
   },
@@ -438,8 +438,8 @@
    "slug": "aquaboulevard-de-paris",
    "name": "?",
    "cp": "75015",
-   "bookings": 20588,
-   "ca": 1430524,
+   "bookings": 20954,
+   "ca": 1460945,
    "first": "2026-06",
    "last": "2026-12"
   },
@@ -447,8 +447,8 @@
    "slug": "tennis-melun",
    "name": "?",
    "cp": "77000",
-   "bookings": 29065,
-   "ca": 1426455,
+   "bookings": 29329,
+   "ca": 1435607,
    "first": "2026-06",
    "last": "2026-12"
   },
@@ -456,8 +456,8 @@
    "slug": "urbanpadel-marne-la-vallee-lognes",
    "name": "UrbanPadel Marne la Vallée (Lognes)",
    "cp": "77185",
-   "bookings": 21649,
-   "ca": 1365128,
+   "bookings": 21794,
+   "ca": 1374395,
    "first": "2026-06",
    "last": "2026-12"
   },
@@ -465,8 +465,8 @@
    "slug": "4padel-antony-morangis",
    "name": "?",
    "cp": "92160",
-   "bookings": 19082,
-   "ca": 1313146,
+   "bookings": 19175,
+   "ca": 1320082,
    "first": "2026-07",
    "last": "2026-12"
   }
@@ -492,28 +492,28 @@
  "weather_period": "2024-01-01 → 2026-05-31",
  "maturity": {
   "anybuddy": {
+   "days_elapsed": 199,
+   "target_days": 180,
+   "pct": 100,
+   "note": "199j sur 180j (6 mois)"
+  },
+  "urbanpadel": {
    "days_elapsed": 198,
    "target_days": 180,
    "pct": 100,
    "note": "198j sur 180j (6 mois)"
   },
-  "urbanpadel": {
-   "days_elapsed": 197,
-   "target_days": 180,
-   "pct": 100,
-   "note": "197j sur 180j (6 mois)"
-  },
   "doinsport": {
-   "days_elapsed": 1078,
+   "days_elapsed": 1079,
    "target_days": 180,
    "pct": 100,
    "note": "historique rétroactif disponible"
   },
   "playtomic": {
-   "days_elapsed": 197,
+   "days_elapsed": 198,
    "target_days": 180,
    "pct": 100,
-   "note": "197j sur 180j (6 mois)"
+   "note": "198j sur 180j (6 mois)"
   },
   "_global_pct": 100
  }
