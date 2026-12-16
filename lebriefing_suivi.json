@@ -1,5 +1,5 @@
 {
- "releves": 41,
+ "releves": 42,
  "events": {
   "2003856354298": {
    "url": "https://www.eventbrite.com/e/2003856354298",
@@ -249,7 +249,7 @@
    "statut": "on_sale",
    "disponibilite": "InStock",
    "ventes_ouvertes": "2026-11-22T17:28:27",
-   "dernier_releve": "2026-12-15 08:56"
+   "dernier_releve": "2026-12-16 04:55"
   },
   "2005222369085": {
    "url": "https://www.eventbrite.fr/e/dans-les-coulisses-dhollywood-comment-fabrique-t-on-une-star-tickets-2005222369085",
@@ -387,13 +387,14 @@
    "ville": "Paris",
    "prix_min": "22.51",
    "prix_max": "22.51",
-   "statut": "sold_out",
+   "statut": "passé",
    "disponibilite": "SoldOut",
    "ventes_ouvertes": "2026-11-22T17:28:30",
    "dernier_releve": "2026-12-15 08:56",
    "complet_le": "2026-12-14 11:12",
    "complet_des_1er_releve": false,
-   "a_ete_complet": true
+   "a_ete_complet": true,
+   "statut_final": "sold_out"
   },
   "2005222379115": {
    "url": "https://www.eventbrite.fr/e/memoire-dune-survivante-dauschwitz-birkenau-tickets-2005222379115",
@@ -458,10 +459,11 @@
    "ville": "Bruxelles",
    "prix_min": "20.07",
    "prix_max": "20.07",
-   "statut": "on_sale",
+   "statut": "passé",
    "disponibilite": "InStock",
    "ventes_ouvertes": "2026-11-22T17:28:31",
-   "dernier_releve": "2026-12-15 08:56"
+   "dernier_releve": "2026-12-15 08:56",
+   "statut_final": "on_sale"
   },
   "2005222374100": {
    "url": "https://www.eventbrite.fr/e/pourquoi-sommes-nous-notre-pire-adversaire-tickets-2005222374100",
@@ -543,8 +545,8 @@
    "prix_max": "22.51",
    "statut": "on_sale",
    "disponibilite": "InStock",
-   "ventes_ouvertes": "2026-11-22T17:28:28",
-   "dernier_releve": "2026-12-15 08:56",
+   "ventes_ouvertes": "2026-11-22T17:28:30",
+   "dernier_releve": "2026-12-16 04:55",
    "complet_le": "2026-11-27 04:15",
    "complet_des_1er_releve": false,
    "a_ete_complet": true
@@ -689,6 +691,11 @@
      "t": "2026-12-03 22:48",
      "statut": "on_sale",
      "prix_max": "14.83"
+    },
+    {
+     "t": "2026-12-16 04:55",
+     "statut": "sales_ended",
+     "prix_max": "14.83"
     }
    ],
    "titre": "Pourquoi prend-on toujours les mauvaises décisions ?",
@@ -698,14 +705,14 @@
    "ville": "Bordeaux",
    "prix_min": "9.59",
    "prix_max": "14.83",
-   "statut": "on_sale",
-   "disponibilite": "InStock",
+   "statut": "sales_ended",
+   "disponibilite": "SoldOut",
    "ventes_ouvertes": "2026-11-19T17:05:13",
-   "dernier_releve": "2026-12-15 08:56",
+   "dernier_releve": "2026-12-16 04:55",
    "complet_le": "2026-11-29 18:09",
    "complet_des_1er_releve": false,
    "a_ete_complet": true
   }
  },
- "dernier_releve": "2026-12-15 08:56"
+ "dernier_releve": "2026-12-16 04:55"
 }
