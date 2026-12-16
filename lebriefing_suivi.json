@@ -1,5 +1,5 @@
 {
- "releves": 43,
+ "releves": 44,
  "events": {
   "2003856354298": {
    "url": "https://www.eventbrite.com/e/2003856354298",
@@ -246,10 +246,11 @@
    "ville": "Paris",
    "prix_min": "22.51",
    "prix_max": "22.51",
-   "statut": "on_sale",
+   "statut": "passé",
    "disponibilite": "InStock",
    "ventes_ouvertes": "2026-11-22T17:28:27",
-   "dernier_releve": "2026-12-16 16:37"
+   "dernier_releve": "2026-12-16 16:37",
+   "statut_final": "on_sale"
   },
   "2005222369085": {
    "url": "https://www.eventbrite.fr/e/dans-les-coulisses-dhollywood-comment-fabrique-t-on-une-star-tickets-2005222369085",
@@ -546,7 +547,7 @@
    "statut": "on_sale",
    "disponibilite": "InStock",
    "ventes_ouvertes": "2026-11-22T17:28:30",
-   "dernier_releve": "2026-12-16 16:37",
+   "dernier_releve": "2026-12-17 00:14",
    "complet_le": "2026-11-27 04:15",
    "complet_des_1er_releve": false,
    "a_ete_complet": true
@@ -705,14 +706,15 @@
    "ville": "Bordeaux",
    "prix_min": "9.59",
    "prix_max": "14.83",
-   "statut": "sales_ended",
+   "statut": "passé",
    "disponibilite": "SoldOut",
    "ventes_ouvertes": "2026-11-19T17:05:13",
    "dernier_releve": "2026-12-16 16:37",
    "complet_le": "2026-11-29 18:09",
    "complet_des_1er_releve": false,
-   "a_ete_complet": true
+   "a_ete_complet": true,
+   "statut_final": "sold_out"
   }
  },
- "dernier_releve": "2026-12-16 16:37"
+ "dernier_releve": "2026-12-17 00:14"
 }
