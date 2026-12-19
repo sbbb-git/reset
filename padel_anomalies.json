@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T11:42:57.700840",
+ "generated_at": "2026-12-19T16:46:52.225150",
  "idle_24h": [],
  "price_shifts": [
   {
@@ -20,16 +20,6 @@
    "prix_30j": 48.0,
    "prix_recent": 72.0,
    "delta_pct": 50.0,
-   "direction": "hausse"
-  },
-  {
-   "slug": "sportfield-courbevoie-la-defense",
-   "source": "anybuddy",
-   "name": "sportfield-courbevoie-la-defense",
-   "cp": "92400",
-   "prix_30j": 52.5,
-   "prix_recent": 75.0,
-   "delta_pct": 42.9,
    "direction": "hausse"
   },
   {
@@ -1410,9 +1400,9 @@
   }
  ],
  "summary": {
-  "total_anomalies": 89,
+  "total_anomalies": 88,
   "idle_24h": 0,
-  "price_shifts": 5,
+  "price_shifts": 4,
   "volume_drops": 84,
   "new_clubs_14d": 85
  }
