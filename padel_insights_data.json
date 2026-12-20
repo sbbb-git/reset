@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T23:21:58.731839",
+ "generated_at": "2026-12-20T02:14:22.022315",
  "heatmap": {
   "days": [
    "Lundi",
@@ -202,8 +202,8 @@
     },
     {
      "heure": 21,
-     "offered": 10484,
-     "demand": 7083,
+     "offered": 10485,
+     "demand": 7084,
      "occupation_pct": 68
     },
     {
@@ -306,8 +306,8 @@
     },
     {
      "heure": 21,
-     "offered": 10576,
-     "demand": 7243,
+     "offered": 10577,
+     "demand": 7244,
      "occupation_pct": 68
     },
     {
@@ -546,8 +546,8 @@
     },
     {
      "heure": 9,
-     "offered": 12588,
-     "demand": 6581,
+     "offered": 12589,
+     "demand": 6582,
      "occupation_pct": 52
     },
     {
@@ -650,8 +650,8 @@
     },
     {
      "heure": 9,
-     "offered": 12951,
-     "demand": 8028,
+     "offered": 12952,
+     "demand": 8031,
      "occupation_pct": 62
     },
     {
@@ -662,8 +662,8 @@
     },
     {
      "heure": 11,
-     "offered": 12284,
-     "demand": 8538,
+     "offered": 12285,
+     "demand": 8539,
      "occupation_pct": 70
     },
     {
@@ -686,8 +686,8 @@
     },
     {
      "heure": 15,
-     "offered": 14858,
-     "demand": 9313,
+     "offered": 14860,
+     "demand": 9315,
      "occupation_pct": 63
     },
     {
@@ -710,8 +710,8 @@
     },
     {
      "heure": 19,
-     "offered": 13279,
-     "demand": 7522,
+     "offered": 13280,
+     "demand": 7523,
      "occupation_pct": 57
     },
     {
@@ -759,7 +759,7 @@
    [
     "Dimanche",
     15,
-    9313
+    9315
    ],
    [
     "Jeudi",
@@ -794,7 +794,7 @@
    [
     "Dimanche",
     11,
-    8538
+    8539
    ],
    [
     "Mardi",
@@ -839,7 +839,7 @@
    [
     "Dimanche",
     9,
-    8028
+    8031
    ]
   ]
  },
@@ -3819,13 +3819,13 @@
    {
     "chain": "Padel Camp",
     "n_clubs": 2,
-    "median_sessions_per_club": 154.5,
+    "median_sessions_per_club": 155.0,
     "median_price_90": 68.0
    },
    {
     "chain": "Play Padel",
     "n_clubs": 2,
-    "median_sessions_per_club": 1353.5,
+    "median_sessions_per_club": 1354.0,
     "median_price_90": 63.0
    },
    {
@@ -3972,7 +3972,7 @@
     "canonical_name": "Play Padel Alfortville",
     "cp": "94140",
     "n_platforms": 2,
-    "total_sessions": 2707
+    "total_sessions": 2708
    },
    {
     "unified_id": "unif_000",
@@ -3986,7 +3986,7 @@
     "canonical_name": "Padel Horizon - Sucy en Brie",
     "cp": "94370",
     "n_platforms": 2,
-    "total_sessions": 1832
+    "total_sessions": 1833
    },
    {
     "unified_id": "unif_017",
@@ -4014,7 +4014,7 @@
     "canonical_name": "padel-camp-acheres",
     "cp": "78260",
     "n_platforms": 2,
-    "total_sessions": 309
+    "total_sessions": 310
    },
    {
     "unified_id": "unif_014",
