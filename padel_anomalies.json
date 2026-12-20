@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T08:40:46.326494",
+ "generated_at": "2026-12-20T15:10:10.184052",
  "idle_24h": [],
  "price_shifts": [
   {
@@ -20,6 +20,16 @@
    "prix_30j": 82.0,
    "prix_recent": 54.0,
    "delta_pct": -34.1,
+   "direction": "baisse"
+  },
+  {
+   "slug": "doinsport-27823ee9-57fe-4fbc-92ba-079443df934e",
+   "source": "doinsport",
+   "name": "Senart Padel",
+   "cp": "77380",
+   "prix_30j": 72.0,
+   "prix_recent": 48.0,
+   "delta_pct": -33.3,
    "direction": "baisse"
   },
   {
@@ -1390,9 +1400,9 @@
   }
  ],
  "summary": {
-  "total_anomalies": 87,
+  "total_anomalies": 88,
   "idle_24h": 0,
-  "price_shifts": 3,
+  "price_shifts": 4,
   "volume_drops": 84,
   "new_clubs_14d": 85
  }
