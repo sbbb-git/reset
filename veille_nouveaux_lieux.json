@@ -1,6 +1,6 @@
 {
- "avec_creneaux": 404,
- "couverture": "companies bsport 1 → 6800 (sur 8000), tour 0",
+ "avec_creneaux": 408,
+ "couverture": "companies bsport 1 → 7200 (sur 8000), tour 0",
  "enseignes": [
   {
    "company_id": "7274",
@@ -31,19 +31,19 @@
     {
      "adresse": "97 Rue Raymond Losserand, 75014 Paris, France",
      "cp": "75014",
-     "creneaux": false,
+     "creneaux": true,
      "lat": 48.8331747,
      "lng": 2.3169143,
-     "nom": "Espace massage",
+     "nom": "Yoga",
      "ville": "Paris"
     },
     {
      "adresse": "97 Rue Raymond Losserand, 75014 Paris, France",
      "cp": "75014",
-     "creneaux": true,
+     "creneaux": false,
      "lat": 48.8331747,
      "lng": 2.3169143,
-     "nom": "Yoga",
+     "nom": "Espace massage",
      "ville": "Paris"
     }
    ],
@@ -69,15 +69,6 @@
     {
      "adresse": "10 Rue Littré, 75006 Paris, France",
      "cp": "75006",
-     "creneaux": false,
-     "lat": 48.8453096,
-     "lng": 2.3237614,
-     "nom": "SALAMANDRE PARIS",
-     "ville": "Paris"
-    },
-    {
-     "adresse": "10 Rue Littré, 75006 Paris, France",
-     "cp": "75006",
      "creneaux": true,
      "lat": 48.8453096,
      "lng": 2.3237614,
@@ -91,6 +82,15 @@
      "lat": 48.8453096,
      "lng": 2.3237614,
      "nom": "SALAMANDRE WELLNESS",
+     "ville": "Paris"
+    },
+    {
+     "adresse": "10 Rue Littré, 75006 Paris, France",
+     "cp": "75006",
+     "creneaux": false,
+     "lat": 48.8453096,
+     "lng": 2.3237614,
+     "nom": "SALAMANDRE PARIS",
      "ville": "Paris"
     }
    ],
@@ -473,6 +473,86 @@
    "ville": "Clichy"
   },
   {
+   "company_id": "6862",
+   "cp": "94380",
+   "creneaux": true,
+   "enseigne": "Kintensive training club",
+   "lieux": [
+    {
+     "adresse": ", 94380 Bonneuil-sur-Marne, France",
+     "cp": "94380",
+     "creneaux": true,
+     "lat": 48.774755,
+     "lng": 2.487765,
+     "nom": "Kintensive training club",
+     "ville": "Bonneuil-sur-Marne"
+    }
+   ],
+   "nb_lieux": 1,
+   "premier_vu": "2026-09-28",
+   "ville": "Bonneuil-sur-Marne"
+  },
+  {
+   "company_id": "6853",
+   "cp": "75007",
+   "creneaux": true,
+   "enseigne": "Club pilates Paris Champ de Mars",
+   "lieux": [
+    {
+     "adresse": "95 Av. de la Bourdonnais, 75007 Paris, France",
+     "cp": "75007",
+     "creneaux": true,
+     "lat": 48.8556962,
+     "lng": 2.3035937,
+     "nom": "Club pilates Paris Champ de Mars",
+     "ville": "Paris"
+    }
+   ],
+   "nb_lieux": 1,
+   "premier_vu": "2026-12-21",
+   "ville": "Paris"
+  },
+  {
+   "company_id": "6837",
+   "cp": "78100",
+   "creneaux": true,
+   "enseigne": "K. STUDIO",
+   "lieux": [
+    {
+     "adresse": "66 Rue au Pain, 78100 Saint-Germain-en-Laye, France",
+     "cp": "78100",
+     "creneaux": true,
+     "lat": 48.8977306,
+     "lng": 2.0931916,
+     "nom": "K. STUDIO",
+     "ville": "Saint-Germain-en-Laye"
+    }
+   ],
+   "nb_lieux": 1,
+   "premier_vu": "2026-10-12",
+   "ville": "Saint-Germain-en-Laye"
+  },
+  {
+   "company_id": "6833",
+   "cp": "95120",
+   "creneaux": true,
+   "enseigne": "NYMA STUDIO – Pilates Reformer",
+   "lieux": [
+    {
+     "adresse": "6 Rue du Stand, 95120 Ermont, France",
+     "cp": "95120",
+     "creneaux": true,
+     "lat": 48.9949681,
+     "lng": 2.2559121,
+     "nom": "NYMA STUDIO – Pilates Reformer",
+     "ville": "Ermont"
+    }
+   ],
+   "nb_lieux": 1,
+   "premier_vu": "2026-12-21",
+   "ville": "Ermont"
+  },
+  {
    "company_id": "6832",
    "cp": "75014",
    "creneaux": true,
@@ -521,7 +601,7 @@
     {
      "adresse": "175 Rue du Temple, 75003 Paris, France",
      "cp": "75003",
-     "creneaux": false,
+     "creneaux": true,
      "lat": 48.8653393,
      "lng": 2.3596315,
      "nom": "Salle Tower",
@@ -530,7 +610,7 @@
     {
      "adresse": "47 Rue de Richelieu, 75001 Paris, France",
      "cp": "75001",
-     "creneaux": false,
+     "creneaux": true,
      "lat": 48.8663353,
      "lng": 2.3369901,
      "nom": "Salle Reformer 1",
@@ -539,7 +619,7 @@
     {
      "adresse": "82 Rue Bonaparte, 75006 Paris, France",
      "cp": "75006",
-     "creneaux": false,
+     "creneaux": true,
      "lat": 48.849866,
      "lng": 2.332379,
      "nom": "Salle Reformer",
@@ -602,7 +682,7 @@
     {
      "adresse": "47 Rue de Richelieu, 75001 Paris, France",
      "cp": "75001",
-     "creneaux": false,
+     "creneaux": true,
      "lat": 48.8663353,
      "lng": 2.3369901,
      "nom": "Salle Reformer 2",
@@ -611,7 +691,7 @@
     {
      "adresse": "47 Rue de Richelieu, 75001 Paris, France",
      "cp": "75001",
-     "creneaux": false,
+     "creneaux": true,
      "lat": 48.8663353,
      "lng": 2.3369901,
      "nom": "Salle Tower",
@@ -1287,19 +1367,19 @@
     {
      "adresse": "13 Av. du Maréchal Foch, 78400 Chatou, France",
      "cp": "78400",
-     "creneaux": true,
+     "creneaux": false,
      "lat": 48.8894509,
      "lng": 2.1562662,
-     "nom": "Wild Flow",
+     "nom": "Wild strength",
      "ville": "Chatou"
     },
     {
      "adresse": "13 Av. du Maréchal Foch, 78400 Chatou, France",
      "cp": "78400",
-     "creneaux": false,
+     "creneaux": true,
      "lat": 48.8894509,
      "lng": 2.1562662,
-     "nom": "Wild strength",
+     "nom": "Wild Flow",
      "ville": "Chatou"
     }
    ],
@@ -1454,6 +1534,15 @@
     {
      "adresse": "86 Bd des Batignolles, 75017 Paris, France",
      "cp": "75017",
+     "creneaux": true,
+     "lat": 48.8818738,
+     "lng": 2.3178834,
+     "nom": "VERTICAL STUDIO",
+     "ville": "Paris"
+    },
+    {
+     "adresse": "86 Bd des Batignolles, 75017 Paris, France",
+     "cp": "75017",
      "creneaux": false,
      "lat": 48.8818738,
      "lng": 2.3178834,
@@ -1467,15 +1556,6 @@
      "lat": 48.8818738,
      "lng": 2.3178834,
      "nom": "Salle privée",
-     "ville": "Paris"
-    },
-    {
-     "adresse": "86 Bd des Batignolles, 75017 Paris, France",
-     "cp": "75017",
-     "creneaux": true,
-     "lat": 48.8818738,
-     "lng": 2.3178834,
-     "nom": "VERTICAL STUDIO",
      "ville": "Paris"
     }
    ],
@@ -1555,7 +1635,7 @@
      "creneaux": true,
      "lat": 48.8635054,
      "lng": 2.3528228,
-     "nom": "10 LINES STUDIOS - SALLE LAGREE",
+     "nom": "10 LINES STUDIOS - SALLE REFORMER",
      "ville": "Paris"
     },
     {
@@ -1582,7 +1662,7 @@
      "creneaux": true,
      "lat": 48.8635054,
      "lng": 2.3528228,
-     "nom": "10 LINES STUDIOS - SALLE REFORMER",
+     "nom": "10 LINES STUDIOS - SALLE LAGREE",
      "ville": "Paris"
     }
    ],
@@ -14887,6 +14967,44 @@
    "ville": "A domicile"
   },
   {
+   "company_id": "7301",
+   "cp": "75017",
+   "creneaux": false,
+   "enseigne": "Studio Good Day Pilate Reformer",
+   "lieux": [
+    {
+     "adresse": "143 Bd Pereire, 75017 Paris, France",
+     "cp": "75017",
+     "creneaux": false,
+     "lat": 48.88358789999999,
+     "lng": 2.2952703,
+     "nom": "Studio Good Day Cycling",
+     "ville": "Paris"
+    },
+    {
+     "adresse": "143 Bd Pereire, 75017 Paris, France",
+     "cp": "75017",
+     "creneaux": false,
+     "lat": 48.88358789999999,
+     "lng": 2.2952703,
+     "nom": "Studio Good Day Pilate Reformer",
+     "ville": "Paris"
+    },
+    {
+     "adresse": "143 Bd Pereire, 75017 Paris, France",
+     "cp": "75017",
+     "creneaux": false,
+     "lat": 48.88358789999999,
+     "lng": 2.2952703,
+     "nom": "Studio Good Day Training",
+     "ville": "Paris"
+    }
+   ],
+   "nb_lieux": 3,
+   "premier_vu": "2026-12-21",
+   "ville": "Paris"
+  },
+  {
    "company_id": "6962",
    "cp": "92100",
    "creneaux": false,
@@ -14967,9 +15085,18 @@
      "lng": 2.3061068,
      "nom": "Flexlab Monceau · AION",
      "ville": "Paris"
+    },
+    {
+     "adresse": "5 Rue de Monceau, 75008 Paris, France",
+     "cp": "75008",
+     "creneaux": false,
+     "lat": 48.87532239999999,
+     "lng": 2.3061068,
+     "nom": "Flexlab Monceau · Découverte",
+     "ville": "Paris"
     }
    ],
-   "nb_lieux": 4,
+   "nb_lieux": 5,
    "premier_vu": "2026-09-28",
    "ville": "Paris"
   },
@@ -15014,51 +15141,40 @@
      "lng": 2.3449504,
      "nom": "Flexlab Condorcet · AION",
      "ville": "Paris"
+    },
+    {
+     "adresse": "38 Rue Condorcet, 75009 Paris, France",
+     "cp": "75009",
+     "creneaux": false,
+     "lat": 48.8799777,
+     "lng": 2.3449504,
+     "nom": "Flexlab Condorcet · Découverte",
+     "ville": "Paris"
     }
    ],
-   "nb_lieux": 4,
+   "nb_lieux": 5,
    "premier_vu": "2026-09-28",
    "ville": "Paris"
   },
   {
-   "company_id": "6862",
-   "cp": "94380",
+   "company_id": "6846",
+   "cp": "75008",
    "creneaux": false,
-   "enseigne": "Kintensive training club",
+   "enseigne": "Publicisdrugstore",
    "lieux": [
     {
-     "adresse": ", 94380 Bonneuil-sur-Marne, France",
-     "cp": "94380",
+     "adresse": "133 Av. des Champs-Élysées, 75008 Paris, France",
+     "cp": "75008",
      "creneaux": false,
-     "lat": 48.774755,
-     "lng": 2.487765,
-     "nom": "Kintensive training club",
-     "ville": "Bonneuil-sur-Marne"
+     "lat": 48.8727442,
+     "lng": 2.2972129,
+     "nom": "Publicisdrugstore",
+     "ville": "Paris"
     }
    ],
    "nb_lieux": 1,
-   "premier_vu": "2026-09-28",
-   "ville": "Bonneuil-sur-Marne"
-  },
-  {
-   "company_id": "6837",
-   "cp": "78100",
-   "creneaux": false,
-   "enseigne": "K. STUDIO",
-   "lieux": [
-    {
-     "adresse": "66 Rue au Pain, 78100 Saint-Germain-en-Laye, France",
-     "cp": "78100",
-     "creneaux": false,
-     "lat": 48.8977306,
-     "lng": 2.0931916,
-     "nom": "K. STUDIO",
-     "ville": "Saint-Germain-en-Laye"
-    }
-   ],
-   "nb_lieux": 1,
-   "premier_vu": "2026-10-12",
-   "ville": "Saint-Germain-en-Laye"
+   "premier_vu": "2026-12-21",
+   "ville": "Paris"
   },
   {
    "company_id": "6737",
@@ -23731,7 +23847,7 @@
    "ville": "Paris"
   }
  ],
- "enseignes_non_suivies": 641,
- "genere": "2026-12-14 22:48",
- "total_idf_recenses": 2577
+ "enseignes_non_suivies": 645,
+ "genere": "2026-12-21 13:05",
+ "total_idf_recenses": 2588
 }
