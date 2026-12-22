@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T07:52:50.936132",
+ "generated_at": "2026-12-22T15:42:50.431416",
  "heatmap": {
   "days": [
    "Lundi",
@@ -14,105 +14,105 @@
    "Lundi": [
     {
      "heure": 7,
-     "offered": 1228,
+     "offered": 1319,
      "demand": 166,
-     "occupation_pct": 14
+     "occupation_pct": 13
     },
     {
      "heure": 8,
-     "offered": 4205,
+     "offered": 4507,
      "demand": 1026,
-     "occupation_pct": 24
+     "occupation_pct": 23
     },
     {
      "heure": 9,
-     "offered": 12225,
+     "offered": 12704,
      "demand": 3596,
-     "occupation_pct": 29
+     "occupation_pct": 28
     },
     {
      "heure": 10,
-     "offered": 16826,
+     "offered": 17477,
      "demand": 4990,
-     "occupation_pct": 30
-    },
-    {
-     "heure": 11,
-     "offered": 15102,
-     "demand": 4647,
-     "occupation_pct": 31
-    },
-    {
-     "heure": 12,
-     "offered": 16749,
-     "demand": 5413,
-     "occupation_pct": 32
-    },
-    {
-     "heure": 13,
-     "offered": 15172,
-     "demand": 4453,
      "occupation_pct": 29
     },
     {
+     "heure": 11,
+     "offered": 15684,
+     "demand": 4647,
+     "occupation_pct": 30
+    },
+    {
+     "heure": 12,
+     "offered": 17400,
+     "demand": 5413,
+     "occupation_pct": 31
+    },
+    {
+     "heure": 13,
+     "offered": 15813,
+     "demand": 4453,
+     "occupation_pct": 28
+    },
+    {
      "heure": 14,
-     "offered": 17116,
+     "offered": 17796,
      "demand": 5729,
-     "occupation_pct": 33
+     "occupation_pct": 32
     },
     {
      "heure": 15,
-     "offered": 16832,
-     "demand": 5538,
-     "occupation_pct": 33
+     "offered": 17510,
+     "demand": 5539,
+     "occupation_pct": 32
     },
     {
      "heure": 16,
-     "offered": 15147,
+     "offered": 15730,
      "demand": 5525,
-     "occupation_pct": 36
+     "occupation_pct": 35
     },
     {
      "heure": 17,
-     "offered": 14076,
+     "offered": 14342,
      "demand": 6749,
-     "occupation_pct": 48
+     "occupation_pct": 47
     },
     {
      "heure": 18,
-     "offered": 13605,
+     "offered": 13849,
      "demand": 8545,
-     "occupation_pct": 63
+     "occupation_pct": 62
     },
     {
      "heure": 19,
-     "offered": 12138,
-     "demand": 8407,
-     "occupation_pct": 69
+     "offered": 12363,
+     "demand": 8408,
+     "occupation_pct": 68
     },
     {
      "heure": 20,
-     "offered": 11877,
-     "demand": 8001,
-     "occupation_pct": 67
-    },
-    {
-     "heure": 21,
-     "offered": 10817,
-     "demand": 7108,
+     "offered": 12114,
+     "demand": 8003,
      "occupation_pct": 66
     },
     {
+     "heure": 21,
+     "offered": 11023,
+     "demand": 7108,
+     "occupation_pct": 64
+    },
+    {
      "heure": 22,
-     "offered": 6979,
+     "offered": 7101,
      "demand": 3435,
-     "occupation_pct": 49
+     "occupation_pct": 48
     },
     {
      "heure": 23,
-     "offered": 1592,
+     "offered": 1639,
      "demand": 511,
-     "occupation_pct": 32
+     "occupation_pct": 31
     }
    ],
    "Mardi": [
@@ -136,14 +136,14 @@
     },
     {
      "heure": 10,
-     "offered": 17176,
-     "demand": 4530,
+     "offered": 17177,
+     "demand": 4531,
      "occupation_pct": 26
     },
     {
      "heure": 11,
-     "offered": 15017,
-     "demand": 4124,
+     "offered": 15020,
+     "demand": 4127,
      "occupation_pct": 27
     },
     {
@@ -154,172 +154,172 @@
     },
     {
      "heure": 13,
-     "offered": 15188,
-     "demand": 4398,
+     "offered": 15194,
+     "demand": 4404,
      "occupation_pct": 29
     },
     {
      "heure": 14,
-     "offered": 17261,
-     "demand": 5289,
+     "offered": 17267,
+     "demand": 5295,
      "occupation_pct": 31
     },
     {
      "heure": 15,
-     "offered": 16918,
-     "demand": 5479,
+     "offered": 16929,
+     "demand": 5490,
      "occupation_pct": 32
     },
     {
      "heure": 16,
-     "offered": 15277,
-     "demand": 5735,
+     "offered": 15290,
+     "demand": 5749,
      "occupation_pct": 38
     },
     {
      "heure": 17,
-     "offered": 13388,
-     "demand": 6673,
-     "occupation_pct": 50
+     "offered": 13439,
+     "demand": 6845,
+     "occupation_pct": 51
     },
     {
      "heure": 18,
-     "offered": 13340,
-     "demand": 8983,
-     "occupation_pct": 67
+     "offered": 13391,
+     "demand": 9119,
+     "occupation_pct": 68
     },
     {
      "heure": 19,
-     "offered": 11507,
-     "demand": 8539,
-     "occupation_pct": 74
+     "offered": 11557,
+     "demand": 8619,
+     "occupation_pct": 75
     },
     {
      "heure": 20,
-     "offered": 11570,
-     "demand": 8343,
+     "offered": 11621,
+     "demand": 8425,
      "occupation_pct": 72
     },
     {
      "heure": 21,
-     "offered": 10555,
-     "demand": 7159,
+     "offered": 10598,
+     "demand": 7236,
      "occupation_pct": 68
     },
     {
      "heure": 22,
-     "offered": 7007,
-     "demand": 3490,
-     "occupation_pct": 50
+     "offered": 7040,
+     "demand": 3570,
+     "occupation_pct": 51
     },
     {
      "heure": 23,
-     "offered": 1570,
-     "demand": 502,
-     "occupation_pct": 32
+     "offered": 1571,
+     "demand": 520,
+     "occupation_pct": 33
     }
    ],
    "Mercredi": [
     {
      "heure": 7,
      "offered": 1325,
-     "demand": 215,
+     "demand": 216,
      "occupation_pct": 16
     },
     {
      "heure": 8,
-     "offered": 4620,
-     "demand": 901,
+     "offered": 4625,
+     "demand": 908,
      "occupation_pct": 20
     },
     {
      "heure": 9,
-     "offered": 12850,
-     "demand": 3428,
+     "offered": 12894,
+     "demand": 3474,
      "occupation_pct": 27
     },
     {
      "heure": 10,
-     "offered": 17563,
-     "demand": 4738,
+     "offered": 17601,
+     "demand": 4832,
      "occupation_pct": 27
     },
     {
      "heure": 11,
-     "offered": 15955,
-     "demand": 4772,
+     "offered": 15995,
+     "demand": 4871,
      "occupation_pct": 30
     },
     {
      "heure": 12,
-     "offered": 17960,
-     "demand": 6043,
+     "offered": 18160,
+     "demand": 6138,
      "occupation_pct": 34
     },
     {
      "heure": 13,
-     "offered": 16156,
-     "demand": 4842,
+     "offered": 16324,
+     "demand": 4915,
      "occupation_pct": 30
     },
     {
      "heure": 14,
-     "offered": 17820,
-     "demand": 5952,
-     "occupation_pct": 33
+     "offered": 17860,
+     "demand": 6057,
+     "occupation_pct": 34
     },
     {
      "heure": 15,
-     "offered": 17320,
-     "demand": 6326,
+     "offered": 17352,
+     "demand": 6458,
      "occupation_pct": 37
     },
     {
      "heure": 16,
-     "offered": 15480,
-     "demand": 6556,
-     "occupation_pct": 42
+     "offered": 15508,
+     "demand": 6689,
+     "occupation_pct": 43
     },
     {
      "heure": 17,
-     "offered": 13454,
-     "demand": 7156,
-     "occupation_pct": 53
+     "offered": 13536,
+     "demand": 7249,
+     "occupation_pct": 54
     },
     {
      "heure": 18,
-     "offered": 12845,
-     "demand": 8724,
+     "offered": 12935,
+     "demand": 8811,
      "occupation_pct": 68
     },
     {
      "heure": 19,
-     "offered": 11228,
-     "demand": 8205,
+     "offered": 11316,
+     "demand": 8282,
      "occupation_pct": 73
     },
     {
      "heure": 20,
-     "offered": 11170,
-     "demand": 8055,
+     "offered": 11259,
+     "demand": 8128,
      "occupation_pct": 72
     },
     {
      "heure": 21,
-     "offered": 10614,
-     "demand": 7298,
+     "offered": 10677,
+     "demand": 7372,
      "occupation_pct": 69
     },
     {
      "heure": 22,
-     "offered": 6952,
-     "demand": 3590,
+     "offered": 7017,
+     "demand": 3622,
      "occupation_pct": 52
     },
     {
      "heure": 23,
-     "offered": 1786,
-     "demand": 549,
+     "offered": 1797,
+     "demand": 555,
      "occupation_pct": 31
     }
    ],
@@ -327,97 +327,97 @@
     {
      "heure": 7,
      "offered": 1327,
-     "demand": 229,
+     "demand": 231,
      "occupation_pct": 17
     },
     {
      "heure": 8,
-     "offered": 4485,
-     "demand": 1039,
+     "offered": 4492,
+     "demand": 1050,
      "occupation_pct": 23
     },
     {
      "heure": 9,
-     "offered": 12525,
-     "demand": 3855,
+     "offered": 12714,
+     "demand": 3879,
      "occupation_pct": 31
     },
     {
      "heure": 10,
-     "offered": 16924,
-     "demand": 4952,
+     "offered": 17125,
+     "demand": 5004,
      "occupation_pct": 29
     },
     {
      "heure": 11,
-     "offered": 14913,
-     "demand": 4600,
+     "offered": 15104,
+     "demand": 4660,
      "occupation_pct": 31
     },
     {
      "heure": 12,
-     "offered": 17163,
-     "demand": 6136,
+     "offered": 17339,
+     "demand": 6188,
      "occupation_pct": 36
     },
     {
      "heure": 13,
-     "offered": 15398,
-     "demand": 4959,
+     "offered": 15535,
+     "demand": 4999,
      "occupation_pct": 32
     },
     {
      "heure": 14,
-     "offered": 16668,
-     "demand": 5787,
-     "occupation_pct": 35
+     "offered": 16882,
+     "demand": 5818,
+     "occupation_pct": 34
     },
     {
      "heure": 15,
-     "offered": 16706,
-     "demand": 6013,
+     "offered": 16858,
+     "demand": 6038,
      "occupation_pct": 36
     },
     {
      "heure": 16,
-     "offered": 15349,
-     "demand": 6184,
+     "offered": 15502,
+     "demand": 6195,
      "occupation_pct": 40
     },
     {
      "heure": 17,
-     "offered": 13530,
-     "demand": 7235,
+     "offered": 13537,
+     "demand": 7241,
      "occupation_pct": 53
     },
     {
      "heure": 18,
-     "offered": 13159,
-     "demand": 9297,
+     "offered": 13167,
+     "demand": 9302,
      "occupation_pct": 71
     },
     {
      "heure": 19,
-     "offered": 11248,
-     "demand": 8472,
+     "offered": 11251,
+     "demand": 8478,
      "occupation_pct": 75
     },
     {
      "heure": 20,
-     "offered": 11507,
-     "demand": 8547,
+     "offered": 11517,
+     "demand": 8553,
      "occupation_pct": 74
     },
     {
      "heure": 21,
-     "offered": 10604,
-     "demand": 7397,
+     "offered": 10611,
+     "demand": 7398,
      "occupation_pct": 70
     },
     {
      "heure": 22,
-     "offered": 7213,
-     "demand": 4029,
+     "offered": 7214,
+     "demand": 4030,
      "occupation_pct": 56
     },
     {
@@ -436,92 +436,92 @@
     },
     {
      "heure": 8,
-     "offered": 4307,
+     "offered": 4312,
      "demand": 1047,
      "occupation_pct": 24
     },
     {
      "heure": 9,
-     "offered": 12053,
-     "demand": 3997,
+     "offered": 12105,
+     "demand": 3998,
      "occupation_pct": 33
     },
     {
      "heure": 10,
-     "offered": 16522,
-     "demand": 5299,
+     "offered": 16581,
+     "demand": 5323,
      "occupation_pct": 32
     },
     {
      "heure": 11,
-     "offered": 14559,
-     "demand": 4867,
+     "offered": 14622,
+     "demand": 4898,
      "occupation_pct": 33
     },
     {
      "heure": 12,
-     "offered": 16705,
-     "demand": 6086,
+     "offered": 16728,
+     "demand": 6101,
      "occupation_pct": 36
     },
     {
      "heure": 13,
-     "offered": 15318,
-     "demand": 4980,
+     "offered": 15336,
+     "demand": 4990,
      "occupation_pct": 33
     },
     {
      "heure": 14,
-     "offered": 17379,
-     "demand": 6307,
+     "offered": 17528,
+     "demand": 6320,
      "occupation_pct": 36
     },
     {
      "heure": 15,
-     "offered": 17353,
-     "demand": 6923,
+     "offered": 17501,
+     "demand": 6945,
      "occupation_pct": 40
     },
     {
      "heure": 16,
-     "offered": 16095,
-     "demand": 7471,
+     "offered": 16290,
+     "demand": 7488,
      "occupation_pct": 46
     },
     {
      "heure": 17,
-     "offered": 13709,
-     "demand": 7524,
+     "offered": 13715,
+     "demand": 7533,
      "occupation_pct": 55
     },
     {
      "heure": 18,
-     "offered": 14106,
-     "demand": 9289,
+     "offered": 14123,
+     "demand": 9301,
      "occupation_pct": 66
     },
     {
      "heure": 19,
-     "offered": 11756,
-     "demand": 7690,
+     "offered": 11768,
+     "demand": 7694,
      "occupation_pct": 65
     },
     {
      "heure": 20,
-     "offered": 12319,
-     "demand": 8030,
+     "offered": 12336,
+     "demand": 8038,
      "occupation_pct": 65
     },
     {
      "heure": 21,
-     "offered": 10252,
-     "demand": 6227,
+     "offered": 10268,
+     "demand": 6228,
      "occupation_pct": 61
     },
     {
      "heure": 22,
-     "offered": 7657,
-     "demand": 3827,
+     "offered": 7659,
+     "demand": 3829,
      "occupation_pct": 50
     },
     {
@@ -541,202 +541,202 @@
     {
      "heure": 8,
      "offered": 4296,
-     "demand": 1219,
-     "occupation_pct": 28
+     "demand": 1233,
+     "occupation_pct": 29
     },
     {
      "heure": 9,
-     "offered": 13108,
-     "demand": 6598,
-     "occupation_pct": 50
+     "offered": 13110,
+     "demand": 6676,
+     "occupation_pct": 51
     },
     {
      "heure": 10,
-     "offered": 11950,
-     "demand": 6633,
+     "offered": 11955,
+     "demand": 6720,
      "occupation_pct": 56
     },
     {
      "heure": 11,
-     "offered": 11457,
-     "demand": 6334,
-     "occupation_pct": 55
+     "offered": 11463,
+     "demand": 6399,
+     "occupation_pct": 56
     },
     {
      "heure": 12,
-     "offered": 14381,
-     "demand": 6570,
+     "offered": 14386,
+     "demand": 6613,
      "occupation_pct": 46
     },
     {
      "heure": 13,
-     "offered": 12972,
-     "demand": 5537,
+     "offered": 12976,
+     "demand": 5570,
      "occupation_pct": 43
     },
     {
      "heure": 14,
-     "offered": 13772,
-     "demand": 6967,
+     "offered": 13782,
+     "demand": 7000,
      "occupation_pct": 51
     },
     {
      "heure": 15,
-     "offered": 14618,
-     "demand": 8007,
+     "offered": 14631,
+     "demand": 8034,
      "occupation_pct": 55
     },
     {
      "heure": 16,
-     "offered": 14273,
-     "demand": 7785,
+     "offered": 14287,
+     "demand": 7817,
      "occupation_pct": 55
     },
     {
      "heure": 17,
-     "offered": 14923,
-     "demand": 8276,
-     "occupation_pct": 55
+     "offered": 14929,
+     "demand": 8303,
+     "occupation_pct": 56
     },
     {
      "heure": 18,
-     "offered": 15830,
-     "demand": 8551,
+     "offered": 15836,
+     "demand": 8574,
      "occupation_pct": 54
     },
     {
      "heure": 19,
-     "offered": 12901,
-     "demand": 5659,
+     "offered": 12909,
+     "demand": 5672,
      "occupation_pct": 44
     },
     {
      "heure": 20,
-     "offered": 11802,
-     "demand": 5186,
+     "offered": 11809,
+     "demand": 5189,
      "occupation_pct": 44
     },
     {
      "heure": 21,
-     "offered": 8522,
-     "demand": 3636,
+     "offered": 8524,
+     "demand": 3638,
      "occupation_pct": 43
     },
     {
      "heure": 22,
      "offered": 7082,
-     "demand": 2712,
+     "demand": 2714,
      "occupation_pct": 38
     },
     {
      "heure": 23,
      "offered": 2119,
-     "demand": 600,
+     "demand": 601,
      "occupation_pct": 28
     }
    ],
    "Dimanche": [
     {
      "heure": 7,
-     "offered": 1171,
+     "offered": 1253,
      "demand": 305,
-     "occupation_pct": 26
+     "occupation_pct": 24
     },
     {
      "heure": 8,
-     "offered": 3905,
-     "demand": 1455,
-     "occupation_pct": 37
+     "offered": 4109,
+     "demand": 1457,
+     "occupation_pct": 35
     },
     {
      "heure": 9,
-     "offered": 13259,
-     "demand": 8052,
-     "occupation_pct": 61
+     "offered": 13496,
+     "demand": 8070,
+     "occupation_pct": 60
     },
     {
      "heure": 10,
-     "offered": 11484,
-     "demand": 7880,
-     "occupation_pct": 69
+     "offered": 11730,
+     "demand": 7907,
+     "occupation_pct": 67
     },
     {
      "heure": 11,
-     "offered": 12586,
-     "demand": 8554,
-     "occupation_pct": 68
+     "offered": 12831,
+     "demand": 8592,
+     "occupation_pct": 67
     },
     {
      "heure": 12,
-     "offered": 14303,
-     "demand": 7328,
+     "offered": 14544,
+     "demand": 7353,
      "occupation_pct": 51
     },
     {
      "heure": 13,
-     "offered": 13952,
-     "demand": 6919,
-     "occupation_pct": 50
+     "offered": 14200,
+     "demand": 6935,
+     "occupation_pct": 49
     },
     {
      "heure": 14,
-     "offered": 14798,
-     "demand": 8471,
-     "occupation_pct": 57
+     "offered": 15030,
+     "demand": 8487,
+     "occupation_pct": 56
     },
     {
      "heure": 15,
-     "offered": 15212,
-     "demand": 9343,
+     "offered": 15413,
+     "demand": 9361,
      "occupation_pct": 61
     },
     {
      "heure": 16,
-     "offered": 14754,
-     "demand": 9364,
+     "offered": 14940,
+     "demand": 9383,
      "occupation_pct": 63
     },
     {
      "heure": 17,
-     "offered": 15236,
-     "demand": 9798,
+     "offered": 15419,
+     "demand": 9817,
      "occupation_pct": 64
     },
     {
      "heure": 18,
-     "offered": 16309,
-     "demand": 10398,
-     "occupation_pct": 64
+     "offered": 16501,
+     "demand": 10414,
+     "occupation_pct": 63
     },
     {
      "heure": 19,
-     "offered": 13585,
-     "demand": 7551,
-     "occupation_pct": 56
+     "offered": 13751,
+     "demand": 7565,
+     "occupation_pct": 55
     },
     {
      "heure": 20,
-     "offered": 13108,
-     "demand": 7322,
-     "occupation_pct": 56
+     "offered": 13248,
+     "demand": 7332,
+     "occupation_pct": 55
     },
     {
      "heure": 21,
-     "offered": 9006,
+     "offered": 9100,
      "demand": 4520,
      "occupation_pct": 50
     },
     {
      "heure": 22,
-     "offered": 4450,
+     "offered": 4506,
      "demand": 1931,
      "occupation_pct": 43
     },
     {
      "heure": 23,
-     "offered": 1623,
+     "offered": 1656,
      "demand": 669,
-     "occupation_pct": 41
+     "occupation_pct": 40
     }
    ]
   },
@@ -744,57 +744,62 @@
    [
     "Dimanche",
     18,
-    10398
+    10414
    ],
    [
     "Dimanche",
     17,
-    9798
+    9817
    ],
    [
     "Dimanche",
     16,
-    9364
+    9383
    ],
    [
     "Dimanche",
     15,
-    9343
+    9361
    ],
    [
     "Jeudi",
     18,
-    9297
+    9302
    ],
    [
     "Vendredi",
     18,
-    9289
+    9301
    ],
    [
     "Mardi",
     18,
-    8983
+    9119
    ],
    [
     "Mercredi",
     18,
-    8724
+    8811
+   ],
+   [
+    "Mardi",
+    19,
+    8619
    ],
    [
     "Dimanche",
     11,
-    8554
+    8592
    ],
    [
     "Samedi",
     18,
-    8551
+    8574
    ],
    [
     "Jeudi",
     20,
-    8547
+    8553
    ],
    [
     "Lundi",
@@ -802,44 +807,39 @@
     8545
    ],
    [
-    "Mardi",
-    19,
-    8539
+    "Dimanche",
+    14,
+    8487
    ],
    [
     "Jeudi",
     19,
-    8472
-   ],
-   [
-    "Dimanche",
-    14,
-    8471
-   ],
-   [
-    "Lundi",
-    19,
-    8407
+    8478
    ],
    [
     "Mardi",
     20,
-    8343
+    8425
+   ],
+   [
+    "Lundi",
+    19,
+    8408
    ],
    [
     "Samedi",
     17,
-    8276
+    8303
    ],
    [
     "Mercredi",
     19,
-    8205
+    8282
    ],
    [
     "Mercredi",
     20,
-    8055
+    8128
    ]
   ]
  },
@@ -3771,31 +3771,31 @@
    {
     "chain": "4PADEL",
     "n_clubs": 10,
-    "median_sessions_per_club": 733.5,
+    "median_sessions_per_club": 952.5,
     "median_price_90": 60.0
    },
    {
     "chain": "Sportfield",
     "n_clubs": 4,
-    "median_sessions_per_club": 846.5,
+    "median_sessions_per_club": 919.5,
     "median_price_90": 78.8
    },
    {
     "chain": "UrbanPadel",
     "n_clubs": 4,
-    "median_sessions_per_club": 1692.0,
+    "median_sessions_per_club": 1692.5,
     "median_price_90": 70.5
    },
    {
     "chain": "Le Five",
     "n_clubs": 3,
-    "median_sessions_per_club": 672,
-    "median_price_90": 54.0
+    "median_sessions_per_club": 728,
+    "median_price_90": 64.0
    },
    {
     "chain": "Forest Hill",
     "n_clubs": 3,
-    "median_sessions_per_club": 7462,
+    "median_sessions_per_club": 8823,
     "median_price_90": 54.0
    },
    {
@@ -3807,25 +3807,25 @@
    {
     "chain": "UCPA",
     "n_clubs": 3,
-    "median_sessions_per_club": 87,
+    "median_sessions_per_club": 113,
     "median_price_90": 54.0
    },
    {
     "chain": "Aldea",
     "n_clubs": 2,
-    "median_sessions_per_club": 1977.0,
+    "median_sessions_per_club": 2275.0,
     "median_price_90": 72.0
    },
    {
     "chain": "Padel Camp",
     "n_clubs": 2,
-    "median_sessions_per_club": 159.0,
+    "median_sessions_per_club": 170.5,
     "median_price_90": 68.0
    },
    {
     "chain": "Play Padel",
     "n_clubs": 2,
-    "median_sessions_per_club": 1433.0,
+    "median_sessions_per_club": 1588.0,
     "median_price_90": 63.0
    },
    {
@@ -3837,13 +3837,13 @@
    {
     "chain": "PadelShot",
     "n_clubs": 2,
-    "median_sessions_per_club": 1666.0,
+    "median_sessions_per_club": 1890.0,
     "median_price_90": 72.0
    },
    {
     "chain": "Carre Padel",
     "n_clubs": 1,
-    "median_sessions_per_club": 4428,
+    "median_sessions_per_club": 4860,
     "median_price_90": 54.0
    },
    {
@@ -3855,7 +3855,7 @@
    {
     "chain": "Trinquet",
     "n_clubs": 1,
-    "median_sessions_per_club": 1630,
+    "median_sessions_per_club": 1762,
     "median_price_90": 81.0
    }
   ],
@@ -3927,115 +3927,115 @@
  "multi_vs_mono": {
   "n_multi_platforms": 19,
   "n_mono": 102,
-  "median_sessions_multi": 726,
-  "median_sessions_mono": 68,
-  "avg_sessions_multi": 1710,
-  "avg_sessions_mono": 605,
+  "median_sessions_multi": 754,
+  "median_sessions_mono": 80,
+  "avg_sessions_multi": 1963,
+  "avg_sessions_mono": 689,
   "clusters": [
    {
     "unified_id": "unif_002",
     "canonical_name": "aquaboulevard-de-paris",
     "cp": "75015",
     "n_platforms": 2,
-    "total_sessions": 6867
+    "total_sessions": 8315
    },
    {
     "unified_id": "unif_001",
     "canonical_name": "aldea-padel-villabe",
     "cp": "91100",
     "n_platforms": 2,
-    "total_sessions": 3954
+    "total_sessions": 4550
    },
    {
     "unified_id": "unif_015",
     "canonical_name": "padelshot-saint-quentin-en-yvelines-trappes",
     "cp": "78190",
     "n_platforms": 2,
-    "total_sessions": 3580
+    "total_sessions": 4068
    },
    {
     "unified_id": "unif_004",
     "canonical_name": "senart-padel-combs-la-ville",
     "cp": "77380",
     "n_platforms": 2,
-    "total_sessions": 3492
-   },
-   {
-    "unified_id": "unif_005",
-    "canonical_name": "Home Padel - Meaux",
-    "cp": "77100",
-    "n_platforms": 2,
-    "total_sessions": 3212
+    "total_sessions": 3874
    },
    {
     "unified_id": "unif_000",
     "canonical_name": "4padel-cao-saint-denis",
     "cp": "93200",
     "n_platforms": 2,
-    "total_sessions": 3143
+    "total_sessions": 3696
+   },
+   {
+    "unified_id": "unif_005",
+    "canonical_name": "Home Padel - Meaux",
+    "cp": "77100",
+    "n_platforms": 2,
+    "total_sessions": 3686
    },
    {
     "unified_id": "unif_008",
     "canonical_name": "Play Padel Alfortville",
     "cp": "94140",
     "n_platforms": 2,
-    "total_sessions": 2866
+    "total_sessions": 3176
    },
    {
     "unified_id": "unif_013",
     "canonical_name": "Padel Horizon - Sucy en Brie",
     "cp": "94370",
     "n_platforms": 2,
-    "total_sessions": 1993
+    "total_sessions": 2226
    },
    {
     "unified_id": "unif_017",
     "canonical_name": "Sportfield Paris 16 ",
     "cp": "75016",
     "n_platforms": 2,
-    "total_sessions": 1150
+    "total_sessions": 1257
    },
    {
     "unified_id": "unif_011",
     "canonical_name": "padel-95-pontoise",
     "cp": "95300",
     "n_platforms": 2,
-    "total_sessions": 726
-   },
-   {
-    "unified_id": "unif_010",
-    "canonical_name": "O.S. Sannois",
-    "cp": "95110",
-    "n_platforms": 2,
-    "total_sessions": 341
+    "total_sessions": 754
    },
    {
     "unified_id": "unif_009",
     "canonical_name": "padel-15-paris",
     "cp": "75015",
     "n_platforms": 3,
-    "total_sessions": 335
+    "total_sessions": 423
+   },
+   {
+    "unified_id": "unif_010",
+    "canonical_name": "O.S. Sannois",
+    "cp": "95110",
+    "n_platforms": 2,
+    "total_sessions": 371
    },
    {
     "unified_id": "unif_007",
     "canonical_name": "padel-camp-acheres",
     "cp": "78260",
     "n_platforms": 2,
-    "total_sessions": 318
+    "total_sessions": 341
    },
    {
     "unified_id": "unif_014",
     "canonical_name": "mairie-croissy-beaubourg-croissy-beaubourg",
     "cp": "77183",
     "n_platforms": 2,
-    "total_sessions": 310
+    "total_sessions": 336
    },
    {
     "unified_id": "unif_016",
     "canonical_name": "paris-padel",
     "cp": "75020",
     "n_platforms": 2,
-    "total_sessions": 174
+    "total_sessions": 210
    },
    {
     "unified_id": "unif_012",
