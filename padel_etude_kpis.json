@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T01:39:08.485137",
+ "generated_at": "2026-12-23T08:32:53.563999",
  "global": {
   "n_clubs": 143,
   "n_clubs_par_source": {
@@ -9,12 +9,12 @@
    "urbanpadel": 4
   },
   "n_sessions_live_par_source": {
-   "anybuddy": 95617,
-   "doinsport": 5729,
-   "urbanpadel": 7100
+   "anybuddy": 102657,
+   "doinsport": 5357,
+   "urbanpadel": 6692
   },
-  "n_sessions_live": 108446,
-  "n_sessions_history": 1304439,
+  "n_sessions_live": 114706,
+  "n_sessions_history": 1305249,
   "pop_idf": 12258660
  },
  "dept": {
@@ -96,7 +96,7 @@
    "revenu_median_uc": 22680,
    "clubs_padel": 22,
    "hab_par_club": 57088,
-   "prix_median_90min": 68.0
+   "prix_median_90min": 66.0
   }
  },
  "monthly": [
@@ -286,7 +286,7 @@
   ],
   [
    "2026-12",
-   97437
+   98247
   ]
  ],
  "top_ca": [
@@ -411,8 +411,8 @@
    "slug": "urbanpadel-puteaux-ile",
    "name": "UrbanPadel Puteaux-Île",
    "cp": "92800",
-   "bookings": 27270,
-   "ca": 2002475,
+   "bookings": 27395,
+   "ca": 2011350,
    "first": "2026-06",
    "last": "2026-12"
   },
@@ -420,8 +420,8 @@
    "slug": "doinsport-9814afd2-c0d3-4f0f-a80e-fc62be89bc38",
    "name": "Padel 95",
    "cp": "95300",
-   "bookings": 31899,
-   "ca": 1842881,
+   "bookings": 31933,
+   "ca": 1844383,
    "first": "2024-03",
    "last": "2026-12"
   },
@@ -456,8 +456,8 @@
    "slug": "urbanpadel-marne-la-vallee-lognes",
    "name": "UrbanPadel Marne la Vallée (Lognes)",
    "cp": "77185",
-   "bookings": 23019,
-   "ca": 1446253,
+   "bookings": 23122,
+   "ca": 1451397,
    "first": "2026-06",
    "last": "2026-12"
   },
