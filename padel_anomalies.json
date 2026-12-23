@@ -1,6 +1,15 @@
 {
- "generated_at": "2026-12-23T16:01:11.220027",
- "idle_24h": [],
+ "generated_at": "2026-12-23T21:16:29.021280",
+ "idle_24h": [
+  {
+   "slug": "doinsport-fe8883b8-dd75-4f72-96d8-1a448611a164",
+   "source": "doinsport",
+   "name": "FIVE ARENA",
+   "cp": "77100",
+   "last_seen": "2026-12-22 16:40",
+   "hours_idle": 28.6
+  }
+ ],
  "price_shifts": [
   {
    "slug": "doinsport-7df677c8-d89a-4f6f-bfe6-959235e45c40",
@@ -1400,8 +1409,8 @@
   }
  ],
  "summary": {
-  "total_anomalies": 88,
-  "idle_24h": 0,
+  "total_anomalies": 89,
+  "idle_24h": 1,
   "price_shifts": 4,
   "volume_drops": 84,
   "new_clubs_14d": 85
