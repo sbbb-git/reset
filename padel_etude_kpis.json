@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T01:46:16.055063",
+ "generated_at": "2026-12-24T08:31:03.182940",
  "global": {
   "n_clubs": 143,
   "n_clubs_par_source": {
@@ -9,12 +9,12 @@
    "urbanpadel": 4
   },
   "n_sessions_live_par_source": {
-   "anybuddy": 102657,
-   "doinsport": 5831,
-   "urbanpadel": 7277
+   "anybuddy": 95990,
+   "doinsport": 5333,
+   "urbanpadel": 6842
   },
-  "n_sessions_live": 115765,
-  "n_sessions_history": 1305249,
+  "n_sessions_live": 108165,
+  "n_sessions_history": 1312868,
   "pop_idf": 12258660
  },
  "dept": {
@@ -56,7 +56,7 @@
    "revenu_median_uc": 24370,
    "clubs_padel": 13,
    "hab_par_club": 101303,
-   "prix_median_90min": 64.0
+   "prix_median_90min": 66.0
   },
   "92": {
    "nom": "Hauts-de-Seine",
@@ -96,7 +96,7 @@
    "revenu_median_uc": 22680,
    "clubs_padel": 22,
    "hab_par_club": 57088,
-   "prix_median_90min": 66.0
+   "prix_median_90min": 68.0
   }
  },
  "monthly": [
@@ -286,7 +286,7 @@
   ],
   [
    "2026-12",
-   98247
+   105866
   ]
  ],
  "top_ca": [
@@ -294,8 +294,8 @@
    "slug": "padelshot-saint-quentin-en-yvelines-trappes",
    "name": "?",
    "cp": "78190",
-   "bookings": 68050,
-   "ca": 4767394,
+   "bookings": 68226,
+   "ca": 4778702,
    "first": "2026-06",
    "last": "2026-12"
   },
@@ -303,8 +303,8 @@
    "slug": "carre-padel-moissy-cramayel",
    "name": "?",
    "cp": "77550",
-   "bookings": 55295,
-   "ca": 3898026,
+   "bookings": 55621,
+   "ca": 3921302,
    "first": "2026-06",
    "last": "2026-12"
   },
@@ -312,8 +312,8 @@
    "slug": "senart-padel-combs-la-ville",
    "name": "?",
    "cp": "77380",
-   "bookings": 47958,
-   "ca": 3565656,
+   "bookings": 48184,
+   "ca": 3578248,
    "first": "2026-06",
    "last": "2026-12"
   },
@@ -321,8 +321,8 @@
    "slug": "aldea-padel-villabe",
    "name": "?",
    "cp": "91100",
-   "bookings": 60138,
-   "ca": 3526739,
+   "bookings": 60466,
+   "ca": 3547139,
    "first": "2026-06",
    "last": "2026-12"
   },
@@ -330,8 +330,8 @@
    "slug": "home-padel-meaux",
    "name": "?",
    "cp": "77100",
-   "bookings": 60576,
-   "ca": 3514982,
+   "bookings": 60780,
+   "ca": 3526076,
    "first": "2026-06",
    "last": "2026-12"
   },
@@ -339,8 +339,8 @@
    "slug": "4padel-cao-saint-denis",
    "name": "?",
    "cp": "93200",
-   "bookings": 37230,
-   "ca": 3448895,
+   "bookings": 37667,
+   "ca": 3471923,
    "first": "2026-07",
    "last": "2026-12"
   },
@@ -348,8 +348,8 @@
    "slug": "padel-max-95-persan",
    "name": "?",
    "cp": "95340",
-   "bookings": 48985,
-   "ca": 3104740,
+   "bookings": 49203,
+   "ca": 3118068,
    "first": "2026-07",
    "last": "2026-12"
   },
@@ -357,26 +357,8 @@
    "slug": "4padel-epinay-sur-seine",
    "name": "?",
    "cp": "93800",
-   "bookings": 39102,
-   "ca": 2533230,
-   "first": "2026-07",
-   "last": "2026-12"
-  },
-  {
-   "slug": "padel-versaille-versailles",
-   "name": "?",
-   "cp": "78000",
-   "bookings": 30436,
-   "ca": 2487920,
-   "first": "2026-06",
-   "last": "2026-12"
-  },
-  {
-   "slug": "4padel-argenteuil",
-   "name": "?",
-   "cp": "95100",
-   "bookings": 35754,
-   "ca": 2439342,
+   "bookings": 39206,
+   "ca": 2539208,
    "first": "2026-07",
    "last": "2026-12"
   },
@@ -384,17 +366,35 @@
    "slug": "forest-hill-marnes-la-coquette",
    "name": "?",
    "cp": "92430",
-   "bookings": 40248,
-   "ca": 2438005,
+   "bookings": 41286,
+   "ca": 2509080,
    "first": "2026-06",
+   "last": "2026-12"
+  },
+  {
+   "slug": "padel-versaille-versailles",
+   "name": "?",
+   "cp": "78000",
+   "bookings": 30670,
+   "ca": 2507660,
+   "first": "2026-06",
+   "last": "2026-12"
+  },
+  {
+   "slug": "4padel-argenteuil",
+   "name": "?",
+   "cp": "95100",
+   "bookings": 35931,
+   "ca": 2450706,
+   "first": "2026-07",
    "last": "2026-12"
   },
   {
    "slug": "le-five-marville-la-courneuve",
    "name": "?",
    "cp": "93120",
-   "bookings": 38339,
-   "ca": 2344918,
+   "bookings": 38715,
+   "ca": 2362717,
    "first": "2026-07",
    "last": "2026-12"
   },
@@ -402,8 +402,8 @@
    "slug": "forest-hill-nanterre-la-defense",
    "name": "?",
    "cp": "92000",
-   "bookings": 29546,
-   "ca": 2046548,
+   "bookings": 30203,
+   "ca": 2090018,
    "first": "2026-06",
    "last": "2026-12"
   },
@@ -411,8 +411,8 @@
    "slug": "urbanpadel-puteaux-ile",
    "name": "UrbanPadel Puteaux-Île",
    "cp": "92800",
-   "bookings": 27395,
-   "ca": 2011350,
+   "bookings": 27502,
+   "ca": 2018819,
    "first": "2026-06",
    "last": "2026-12"
   },
@@ -420,8 +420,8 @@
    "slug": "doinsport-9814afd2-c0d3-4f0f-a80e-fc62be89bc38",
    "name": "Padel 95",
    "cp": "95300",
-   "bookings": 31933,
-   "ca": 1844383,
+   "bookings": 31974,
+   "ca": 1846812,
    "first": "2024-03",
    "last": "2026-12"
   },
@@ -429,8 +429,8 @@
    "slug": "aquaboulevard-de-paris",
    "name": "?",
    "cp": "75015",
-   "bookings": 23974,
-   "ca": 1710660,
+   "bookings": 24182,
+   "ca": 1726744,
    "first": "2026-06",
    "last": "2026-12"
   },
@@ -438,8 +438,8 @@
    "slug": "stadium-thiais-thiais",
    "name": "?",
    "cp": "94320",
-   "bookings": 32167,
-   "ca": 1555500,
+   "bookings": 32424,
+   "ca": 1567205,
    "first": "2026-06",
    "last": "2026-12"
   },
@@ -456,8 +456,8 @@
    "slug": "urbanpadel-marne-la-vallee-lognes",
    "name": "UrbanPadel Marne la Vallée (Lognes)",
    "cp": "77185",
-   "bookings": 23122,
-   "ca": 1451397,
+   "bookings": 23257,
+   "ca": 1458567,
    "first": "2026-06",
    "last": "2026-12"
   },
@@ -465,8 +465,8 @@
    "slug": "4padel-antony-morangis",
    "name": "?",
    "cp": "92160",
-   "bookings": 19371,
-   "ca": 1332310,
+   "bookings": 19452,
+   "ca": 1337152,
    "first": "2026-07",
    "last": "2026-12"
   }
