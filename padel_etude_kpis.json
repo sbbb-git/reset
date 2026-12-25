@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T21:10:39.808547",
+ "generated_at": "2026-12-25T01:39:54.922808",
  "global": {
   "n_clubs": 143,
   "n_clubs_par_source": {
@@ -9,11 +9,11 @@
    "urbanpadel": 4
   },
   "n_sessions_live_par_source": {
-   "anybuddy": 107925,
-   "doinsport": 5534,
-   "urbanpadel": 6872
+   "anybuddy": 113708,
+   "doinsport": 5682,
+   "urbanpadel": 7075
   },
-  "n_sessions_live": 120331,
+  "n_sessions_live": 126465,
   "n_sessions_history": 1312868,
   "pop_idf": 12258660
  },
@@ -492,28 +492,28 @@
  "weather_period": "2024-01-01 → 2026-05-31",
  "maturity": {
   "anybuddy": {
+   "days_elapsed": 209,
+   "target_days": 180,
+   "pct": 100,
+   "note": "209j sur 180j (6 mois)"
+  },
+  "urbanpadel": {
    "days_elapsed": 208,
    "target_days": 180,
    "pct": 100,
    "note": "208j sur 180j (6 mois)"
   },
-  "urbanpadel": {
-   "days_elapsed": 207,
-   "target_days": 180,
-   "pct": 100,
-   "note": "207j sur 180j (6 mois)"
-  },
   "doinsport": {
-   "days_elapsed": 1088,
+   "days_elapsed": 1089,
    "target_days": 180,
    "pct": 100,
    "note": "historique rétroactif disponible"
   },
   "playtomic": {
-   "days_elapsed": 207,
+   "days_elapsed": 208,
    "target_days": 180,
    "pct": 100,
-   "note": "207j sur 180j (6 mois)"
+   "note": "208j sur 180j (6 mois)"
   },
   "_global_pct": 100
  }
