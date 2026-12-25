@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T16:23:14.324592",
+ "generated_at": "2026-12-25T21:31:26.923875",
  "idle_24h": [
   {
    "slug": "doinsport-fe8883b8-dd75-4f72-96d8-1a448611a164",
@@ -7,7 +7,7 @@
    "name": "FIVE ARENA",
    "cp": "77100",
    "last_seen": "2026-12-22 16:40",
-   "hours_idle": 71.7
+   "hours_idle": 76.9
   }
  ],
  "price_shifts": [
@@ -40,6 +40,16 @@
    "prix_recent": 48.0,
    "delta_pct": -33.3,
    "direction": "baisse"
+  },
+  {
+   "slug": "4-padel-saint-ouen-saint-ouen-sur-seine",
+   "source": "anybuddy",
+   "name": "4-padel-saint-ouen-saint-ouen-sur-seine",
+   "cp": "93400",
+   "prix_30j": 64.0,
+   "prix_recent": 84.0,
+   "delta_pct": 31.2,
+   "direction": "hausse"
   }
  ],
  "volume_drops": [
@@ -1399,9 +1409,9 @@
   }
  ],
  "summary": {
-  "total_anomalies": 88,
+  "total_anomalies": 89,
   "idle_24h": 1,
-  "price_shifts": 3,
+  "price_shifts": 4,
   "volume_drops": 84,
   "new_clubs_14d": 85
  }
