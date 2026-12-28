@@ -1,7 +1,139 @@
 {
- "avec_creneaux": 408,
- "couverture": "companies bsport 1 → 7200 (sur 8000), tour 0",
+ "avec_creneaux": 411,
+ "couverture": "companies bsport 1 → 7600 (sur 8000), tour 0",
  "enseignes": [
+  {
+   "company_id": "7386",
+   "cp": "75017",
+   "creneaux": true,
+   "enseigne": "STUDIO BURNING ROOM",
+   "lieux": [
+    {
+     "adresse": "131 Rue Cardinet, 75017 Paris, France",
+     "cp": "75017",
+     "creneaux": false,
+     "lat": 48.8865085,
+     "lng": 2.3127038,
+     "nom": "REBEL RECOVERY",
+     "ville": "Paris"
+    },
+    {
+     "adresse": "131 Rue Cardinet, 75017 Paris, France",
+     "cp": "75017",
+     "creneaux": true,
+     "lat": 48.8865085,
+     "lng": 2.3127038,
+     "nom": "STUDIO BURNING ROOM",
+     "ville": "Paris"
+    },
+    {
+     "adresse": "131 Rue Cardinet, 75017 Paris, France",
+     "cp": "75017",
+     "creneaux": true,
+     "lat": 48.8865085,
+     "lng": 2.3127038,
+     "nom": "STUDIO X-LAB",
+     "ville": "Paris"
+    }
+   ],
+   "nb_lieux": 3,
+   "premier_vu": "2026-12-28",
+   "ville": "Paris"
+  },
+  {
+   "company_id": "7340",
+   "cp": "75003",
+   "creneaux": true,
+   "enseigne": "Loop Pilates",
+   "lieux": [
+    {
+     "adresse": "11 Cité Dupetit-Thouars, 75003 Paris, France",
+     "cp": "75003",
+     "creneaux": false,
+     "lat": 48.866385,
+     "lng": 2.3625006,
+     "nom": "Assos",
+     "ville": "Paris"
+    },
+    {
+     "adresse": "11 Cité Dupetit-Thouars, 75003 Paris, France",
+     "cp": "75003",
+     "creneaux": false,
+     "lat": 48.866385,
+     "lng": 2.3625006,
+     "nom": "Capri",
+     "ville": "Paris"
+    },
+    {
+     "adresse": "11 Cité Dupetit-Thouars, 75003 Paris, France",
+     "cp": "75003",
+     "creneaux": true,
+     "lat": 48.866385,
+     "lng": 2.3625006,
+     "nom": "Cassis",
+     "ville": "Paris"
+    },
+    {
+     "adresse": "11 Cité Dupetit-Thouars, 75003 Paris, France",
+     "cp": "75003",
+     "creneaux": false,
+     "lat": 48.866385,
+     "lng": 2.3625006,
+     "nom": "Loop Pilates",
+     "ville": "Paris"
+    },
+    {
+     "adresse": "11 Cité Dupetit-Thouars, 75003 Paris, France",
+     "cp": "75003",
+     "creneaux": false,
+     "lat": 48.866385,
+     "lng": 2.3625006,
+     "nom": "Milos",
+     "ville": "Paris"
+    }
+   ],
+   "nb_lieux": 5,
+   "premier_vu": "2026-12-28",
+   "ville": "Paris"
+  },
+  {
+   "company_id": "7301",
+   "cp": "75017",
+   "creneaux": true,
+   "enseigne": "Studio Good Day Pilate Reformer",
+   "lieux": [
+    {
+     "adresse": "143 Bd Pereire, 75017 Paris, France",
+     "cp": "75017",
+     "creneaux": false,
+     "lat": 48.88358789999999,
+     "lng": 2.2952703,
+     "nom": "Studio Good Day Pilate Reformer",
+     "ville": "Paris"
+    },
+    {
+     "adresse": "143 Bd Pereire, 75017 Paris, France",
+     "cp": "75017",
+     "creneaux": true,
+     "lat": 48.88358789999999,
+     "lng": 2.2952703,
+     "nom": "Studio Good Day Cycling",
+     "ville": "Paris"
+    },
+    {
+     "adresse": "143 Bd Pereire, 75017 Paris, France",
+     "cp": "75017",
+     "creneaux": true,
+     "lat": 48.88358789999999,
+     "lng": 2.2952703,
+     "nom": "Studio Good Day Training",
+     "ville": "Paris"
+    }
+   ],
+   "nb_lieux": 3,
+   "premier_vu": "2026-12-21",
+   "ville": "Paris"
+  },
   {
    "company_id": "7274",
    "cp": "95220",
@@ -14967,44 +15099,6 @@
    "ville": "A domicile"
   },
   {
-   "company_id": "7301",
-   "cp": "75017",
-   "creneaux": false,
-   "enseigne": "Studio Good Day Pilate Reformer",
-   "lieux": [
-    {
-     "adresse": "143 Bd Pereire, 75017 Paris, France",
-     "cp": "75017",
-     "creneaux": false,
-     "lat": 48.88358789999999,
-     "lng": 2.2952703,
-     "nom": "Studio Good Day Cycling",
-     "ville": "Paris"
-    },
-    {
-     "adresse": "143 Bd Pereire, 75017 Paris, France",
-     "cp": "75017",
-     "creneaux": false,
-     "lat": 48.88358789999999,
-     "lng": 2.2952703,
-     "nom": "Studio Good Day Pilate Reformer",
-     "ville": "Paris"
-    },
-    {
-     "adresse": "143 Bd Pereire, 75017 Paris, France",
-     "cp": "75017",
-     "creneaux": false,
-     "lat": 48.88358789999999,
-     "lng": 2.2952703,
-     "nom": "Studio Good Day Training",
-     "ville": "Paris"
-    }
-   ],
-   "nb_lieux": 3,
-   "premier_vu": "2026-12-21",
-   "ville": "Paris"
-  },
-  {
    "company_id": "6962",
    "cp": "92100",
    "creneaux": false,
@@ -23847,7 +23941,7 @@
    "ville": "Paris"
   }
  ],
- "enseignes_non_suivies": 645,
- "genere": "2026-12-21 13:05",
- "total_idf_recenses": 2588
+ "enseignes_non_suivies": 647,
+ "genere": "2026-12-28 14:27",
+ "total_idf_recenses": 2596
 }
