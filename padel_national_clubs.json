@@ -552,7 +552,7 @@
  {
   "slug": "doinsport-c8a0d882-bd2a-4fc8-a95a-60d135288d3d",
   "source": "doinsport",
-  "name": "Armoric Sports Brezillet",
+  "name": "Armoric Sports - Brézillet",
   "cp": "22440",
   "city": "Ploufragan ",
   "dept": "22",
@@ -561,7 +561,7 @@
   "lng": -2.7664408,
   "raw": {
    "id": "c8a0d882-bd2a-4fc8-a95a-60d135288d3d",
-   "name": "Armoric Sports Brezillet",
+   "name": "Armoric Sports - Brézillet",
    "cp": "22440",
    "city": "Ploufragan ",
    "dept": "22",
@@ -574,29 +574,29 @@
  {
   "slug": "doinsport-77a8fa34-e2e4-423f-85c7-014ea2986191",
   "source": "doinsport",
-  "name": "Armoric Sports Langueux",
-  "cp": "13002",
-  "city": "Marseille",
-  "dept": "13",
-  "metro": "marseille",
+  "name": "Armoric Sports - Langueux",
+  "cp": "22360",
+  "city": "Langueux",
+  "dept": "22",
+  "metro": "nantes-rennes",
   "lat": 43.3016949,
   "lng": 5.3701123,
   "raw": {
    "id": "77a8fa34-e2e4-423f-85c7-014ea2986191",
-   "name": "Armoric Sports Langueux",
-   "cp": "13002",
-   "city": "Marseille",
-   "dept": "13",
-   "metro": "marseille",
+   "name": "Armoric Sports - Langueux",
+   "cp": "22360",
+   "city": "Langueux",
+   "dept": "22",
+   "metro": "nantes-rennes",
    "lat": 43.3016949,
    "lng": 5.3701123,
-   "website": null
+   "website": "https://armoricsports.fr"
   }
  },
  {
   "slug": "doinsport-5963c8fe-43b2-4f7e-9f65-900ce3e0096a",
   "source": "doinsport",
-  "name": "Armoric Sports Plerin",
+  "name": "Armoric Sports - Plérin",
   "cp": "22190",
   "city": "Plerin",
   "dept": "22",
@@ -605,7 +605,7 @@
   "lng": -2.7638576,
   "raw": {
    "id": "5963c8fe-43b2-4f7e-9f65-900ce3e0096a",
-   "name": "Armoric Sports Plerin",
+   "name": "Armoric Sports - Plérin",
    "cp": "22190",
    "city": "Plerin",
    "dept": "22",
@@ -2156,6 +2156,28 @@
   }
  },
  {
+  "slug": "doinsport-487ca8a1-1f3f-4fe2-ba9c-bae5483a6472",
+  "source": "doinsport",
+  "name": "DUO M",
+  "cp": "13002",
+  "city": "Marseille",
+  "dept": "13",
+  "metro": "marseille",
+  "lat": 43.3016949,
+  "lng": 5.3701123,
+  "raw": {
+   "id": "487ca8a1-1f3f-4fe2-ba9c-bae5483a6472",
+   "name": "DUO M",
+   "cp": "13002",
+   "city": "Marseille",
+   "dept": "13",
+   "metro": "marseille",
+   "lat": 43.3016949,
+   "lng": 5.3701123,
+   "website": null
+  }
+ },
+ {
   "slug": "doinsport-65f6f217-3f8e-4e91-b952-e58105c4ac9b",
   "source": "doinsport",
   "name": "Eden Padel",
@@ -2725,6 +2747,28 @@
    "lat": 45.6923776,
    "lng": 4.8275538,
    "website": "https://www.gonespadel.fr/"
+  }
+ },
+ {
+  "slug": "doinsport-b9511876-55f9-475f-bdb9-26f722b97aee",
+  "source": "doinsport",
+  "name": "GS PADEL",
+  "cp": "24610",
+  "city": "Saint-Méard-de-Gurçon",
+  "dept": "24",
+  "metro": "bordeaux",
+  "lat": 44.899745,
+  "lng": 0.1839941,
+  "raw": {
+   "id": "b9511876-55f9-475f-bdb9-26f722b97aee",
+   "name": "GS PADEL",
+   "cp": "24610",
+   "city": "Saint-Méard-de-Gurçon",
+   "dept": "24",
+   "metro": "bordeaux",
+   "lat": 44.899745,
+   "lng": 0.1839941,
+   "website": null
   }
  },
  {
