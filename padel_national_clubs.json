@@ -176,94 +176,6 @@
   }
  },
  {
-  "slug": "doinsport-d4ba1352-8196-4f65-a16f-5125f07f074e",
-  "source": "doinsport",
-  "name": "ALL IN ACADEMY COTE D'AZUR",
-  "cp": "06270",
-  "city": "Villeneuve-Loubet ",
-  "dept": "06",
-  "metro": "marseille",
-  "lat": 43.6590455,
-  "lng": 7.0945897,
-  "raw": {
-   "id": "d4ba1352-8196-4f65-a16f-5125f07f074e",
-   "name": "ALL IN ACADEMY COTE D'AZUR",
-   "cp": "06270",
-   "city": "Villeneuve-Loubet ",
-   "dept": "06",
-   "metro": "marseille",
-   "lat": 43.6590455,
-   "lng": 7.0945897,
-   "website": "https://www.allin-cotedazur.com/"
-  }
- },
- {
-  "slug": "doinsport-699d8822-4902-4ff5-b287-7331b11d926f",
-  "source": "doinsport",
-  "name": "All In Country Club Grasse",
-  "cp": "06130",
-  "city": "Grasse",
-  "dept": "06",
-  "metro": "marseille",
-  "lat": 43.631841,
-  "lng": 6.9531961,
-  "raw": {
-   "id": "699d8822-4902-4ff5-b287-7331b11d926f",
-   "name": "All In Country Club Grasse",
-   "cp": "06130",
-   "city": "Grasse",
-   "dept": "06",
-   "metro": "marseille",
-   "lat": 43.631841,
-   "lng": 6.9531961,
-   "website": null
-  }
- },
- {
-  "slug": "doinsport-41a84a31-1471-4fad-8344-37029d9749b5",
-  "source": "doinsport",
-  "name": "All In Padel Décines",
-  "cp": "69150",
-  "city": "Décines-Charpieu",
-  "dept": "69",
-  "metro": "lyon",
-  "lat": 45.7682805,
-  "lng": 4.9781645,
-  "raw": {
-   "id": "41a84a31-1471-4fad-8344-37029d9749b5",
-   "name": "All In Padel Décines",
-   "cp": "69150",
-   "city": "Décines-Charpieu",
-   "dept": "69",
-   "metro": "lyon",
-   "lat": 45.7682805,
-   "lng": 4.9781645,
-   "website": "https://www.allin-padel.com/"
-  }
- },
- {
-  "slug": "doinsport-9ca8aec4-6d34-4f5e-9e32-7b403ebee41a",
-  "source": "doinsport",
-  "name": "All in Padel Villefranche",
-  "cp": "69400",
-  "city": "Villefranche sur Saône",
-  "dept": "69",
-  "metro": "lyon",
-  "lat": 45.9976927,
-  "lng": 4.7325588,
-  "raw": {
-   "id": "9ca8aec4-6d34-4f5e-9e32-7b403ebee41a",
-   "name": "All in Padel Villefranche",
-   "cp": "69400",
-   "city": "Villefranche sur Saône",
-   "dept": "69",
-   "metro": "lyon",
-   "lat": 45.9976927,
-   "lng": 4.7325588,
-   "website": "https://allin-padel.com"
-  }
- },
- {
   "slug": "doinsport-0bc27594-7716-4fc7-af6d-cf6927556040",
   "source": "doinsport",
   "name": "All Square by Eagle Spirit",
@@ -554,7 +466,7 @@
   "source": "doinsport",
   "name": "Armoric Sports - Brézillet",
   "cp": "22440",
-  "city": "Ploufragan ",
+  "city": "Ploufragan",
   "dept": "22",
   "metro": "nantes-rennes",
   "lat": 48.4986825,
@@ -563,7 +475,7 @@
    "id": "c8a0d882-bd2a-4fc8-a95a-60d135288d3d",
    "name": "Armoric Sports - Brézillet",
    "cp": "22440",
-   "city": "Ploufragan ",
+   "city": "Ploufragan",
    "dept": "22",
    "metro": "nantes-rennes",
    "lat": 48.4986825,
@@ -810,6 +722,28 @@
    "metro": "marseille",
    "lat": 43.2641357,
    "lng": 5.7842213,
+   "website": null
+  }
+ },
+ {
+  "slug": "doinsport-035b44c2-b875-4349-9b44-fd86fb2680c3",
+  "source": "doinsport",
+  "name": "Azuri Padel, Île Maurice",
+  "cp": "31201",
+  "city": "Roches Noires",
+  "dept": "31",
+  "metro": "toulouse",
+  "lat": null,
+  "lng": null,
+  "raw": {
+   "id": "035b44c2-b875-4349-9b44-fd86fb2680c3",
+   "name": "Azuri Padel, Île Maurice",
+   "cp": "31201",
+   "city": "Roches Noires",
+   "dept": "31",
+   "metro": "toulouse",
+   "lat": null,
+   "lng": null,
    "website": null
   }
  },
@@ -6025,6 +5959,28 @@
    "lat": 43.604383,
    "lng": 6.987608,
    "website": "https://padel-riviera.com/"
+  }
+ },
+ {
+  "slug": "doinsport-fece5342-357b-45b7-a983-d6796040097e",
+  "source": "doinsport",
+  "name": "Padel Rosheim",
+  "cp": "67560",
+  "city": "Rosheim",
+  "dept": "67",
+  "metro": "strasbourg",
+  "lat": null,
+  "lng": null,
+  "raw": {
+   "id": "fece5342-357b-45b7-a983-d6796040097e",
+   "name": "Padel Rosheim",
+   "cp": "67560",
+   "city": "Rosheim",
+   "dept": "67",
+   "metro": "strasbourg",
+   "lat": null,
+   "lng": null,
+   "website": null
   }
  },
  {
