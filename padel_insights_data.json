@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T00:18:37.959052",
+ "generated_at": "2026-12-30T07:04:05.876680",
  "heatmap": {
   "days": [
    "Lundi",
@@ -92,8 +92,8 @@
     },
     {
      "heure": 20,
-     "offered": 12739,
-     "demand": 8155,
+     "offered": 12740,
+     "demand": 8156,
      "occupation_pct": 64
     },
     {
@@ -130,8 +130,8 @@
     },
     {
      "heure": 9,
-     "offered": 12893,
-     "demand": 3372,
+     "offered": 12894,
+     "demand": 3373,
      "occupation_pct": 26
     },
     {
@@ -234,20 +234,20 @@
     },
     {
      "heure": 9,
-     "offered": 13649,
-     "demand": 3654,
+     "offered": 13651,
+     "demand": 3656,
      "occupation_pct": 27
     },
     {
      "heure": 10,
      "offered": 18563,
-     "demand": 5209,
+     "demand": 5211,
      "occupation_pct": 28
     },
     {
      "heure": 11,
-     "offered": 16840,
-     "demand": 5210,
+     "offered": 16841,
+     "demand": 5213,
      "occupation_pct": 31
     },
     {
@@ -276,8 +276,8 @@
     },
     {
      "heure": 16,
-     "offered": 16373,
-     "demand": 7030,
+     "offered": 16375,
+     "demand": 7032,
      "occupation_pct": 43
     },
     {
@@ -374,8 +374,8 @@
     },
     {
      "heure": 15,
-     "offered": 17557,
-     "demand": 6213,
+     "offered": 17558,
+     "demand": 6214,
      "occupation_pct": 35
     },
     {
@@ -484,8 +484,8 @@
     },
     {
      "heure": 16,
-     "offered": 16845,
-     "demand": 7785,
+     "offered": 16846,
+     "demand": 7786,
      "occupation_pct": 46
     },
     {
@@ -588,8 +588,8 @@
     },
     {
      "heure": 16,
-     "offered": 15131,
-     "demand": 8119,
+     "offered": 15132,
+     "demand": 8120,
      "occupation_pct": 54
     },
     {
@@ -600,8 +600,8 @@
     },
     {
      "heure": 18,
-     "offered": 16665,
-     "demand": 8805,
+     "offered": 16666,
+     "demand": 8806,
      "occupation_pct": 53
     },
     {
@@ -804,7 +804,7 @@
    [
     "Samedi",
     18,
-    8805
+    8806
    ],
    [
     "Lundi",
@@ -844,8 +844,8 @@
   ]
  },
  "elasticity": {
-  "slope": 0.22,
-  "intercept": 7.92,
+  "slope": 0.19,
+  "intercept": 8.049,
   "interpretation": "élasticité prix demande estimée (log-log)",
   "data": [
    {
@@ -853,7 +853,7 @@
     "name": "2v2-padel-club-cormeilles-en-parisis",
     "source": "anybuddy",
     "prix_median_90": 72.0,
-    "n_bookings": 5507,
+    "n_bookings": 5548,
     "cp": "95240"
    },
    {
@@ -861,7 +861,7 @@
     "name": "4-padel-montreuil",
     "source": "anybuddy",
     "prix_median_90": 60.0,
-    "n_bookings": 4548,
+    "n_bookings": 4589,
     "cp": "93100"
    },
    {
@@ -869,7 +869,7 @@
     "name": "4-padel-saint-ouen-saint-ouen-sur-seine",
     "source": "anybuddy",
     "prix_median_90": 64.0,
-    "n_bookings": 12025,
+    "n_bookings": 12094,
     "cp": "93400"
    },
    {
@@ -877,7 +877,7 @@
     "name": "4padel-antony-morangis",
     "source": "anybuddy",
     "prix_median_90": 60.0,
-    "n_bookings": 19970,
+    "n_bookings": 20108,
     "cp": "92160"
    },
    {
@@ -885,15 +885,15 @@
     "name": "4padel-argenteuil",
     "source": "anybuddy",
     "prix_median_90": 54.0,
-    "n_bookings": 36930,
+    "n_bookings": 37069,
     "cp": "95100"
    },
    {
     "slug": "4padel-cao-saint-denis",
     "name": "4padel-cao-saint-denis",
     "source": "anybuddy",
-    "prix_median_90": 68.0,
-    "n_bookings": 39842,
+    "prix_median_90": 64.0,
+    "n_bookings": 40263,
     "cp": "93200"
    },
    {
@@ -901,7 +901,7 @@
     "name": "4padel-creteil",
     "source": "anybuddy",
     "prix_median_90": 62.0,
-    "n_bookings": 14439,
+    "n_bookings": 14531,
     "cp": "94000"
    },
    {
@@ -909,7 +909,7 @@
     "name": "4padel-epinay-sur-seine",
     "source": "anybuddy",
     "prix_median_90": 54.0,
-    "n_bookings": 39853,
+    "n_bookings": 40050,
     "cp": "93800"
    },
    {
@@ -917,7 +917,7 @@
     "name": "4padel-le-five-champigny-sur-marne",
     "source": "anybuddy",
     "prix_median_90": 60.0,
-    "n_bookings": 7328,
+    "n_bookings": 7390,
     "cp": "94500"
    },
    {
@@ -925,7 +925,7 @@
     "name": "4padel-paris-20",
     "source": "anybuddy",
     "prix_median_90": 60.0,
-    "n_bookings": 16512,
+    "n_bookings": 16681,
     "cp": "75020"
    },
    {
@@ -933,7 +933,7 @@
     "name": "4padel-torcy-vaires-sur-marne",
     "source": "anybuddy",
     "prix_median_90": 60.0,
-    "n_bookings": 11212,
+    "n_bookings": 11273,
     "cp": "77360"
    },
    {
@@ -941,7 +941,7 @@
     "name": "ace-padel-evry-courcouronnes",
     "source": "anybuddy",
     "prix_median_90": 66.0,
-    "n_bookings": 4802,
+    "n_bookings": 4847,
     "cp": "91000"
    },
    {
@@ -949,7 +949,7 @@
     "name": "aldea-padel-villabe",
     "source": "anybuddy",
     "prix_median_90": 72.0,
-    "n_bookings": 62028,
+    "n_bookings": 62574,
     "cp": "91100"
    },
    {
@@ -957,7 +957,7 @@
     "name": "aquaboulevard-de-paris",
     "source": "anybuddy",
     "prix_median_90": 81.0,
-    "n_bookings": 26839,
+    "n_bookings": 27496,
     "cp": "75015"
    },
    {
@@ -965,7 +965,7 @@
     "name": "as-mantaise-mantes-la-jolie",
     "source": "anybuddy",
     "prix_median_90": 48.0,
-    "n_bookings": 4636,
+    "n_bookings": 4683,
     "cp": "78200"
    },
    {
@@ -973,7 +973,7 @@
     "name": "carre-padel-moissy-cramayel",
     "source": "anybuddy",
     "prix_median_90": 54.0,
-    "n_bookings": 57232,
+    "n_bookings": 57655,
     "cp": "77550"
    },
    {
@@ -981,15 +981,15 @@
     "name": "coquelicot-padel-boissy-saint-leger",
     "source": "anybuddy",
     "prix_median_90": 44.0,
-    "n_bookings": 17605,
+    "n_bookings": 17727,
     "cp": "94470"
    },
    {
     "slug": "doinsport-06004879-0ab9-4f57-af7c-8d8e704f9efa",
     "name": "ASS TENNIS CLUB SARCELLOIS",
     "source": "doinsport_history",
-    "prix_median_90": 72.0,
-    "n_bookings": 802,
+    "prix_median_90": 69.0,
+    "n_bookings": 810,
     "cp": "95200"
    },
    {
@@ -997,7 +997,7 @@
     "name": "Senart Padel",
     "source": "doinsport_history",
     "prix_median_90": 72.0,
-    "n_bookings": 8109,
+    "n_bookings": 8138,
     "cp": "77380"
    },
    {
@@ -1005,7 +1005,7 @@
     "name": "Padel Futur Dammarie",
     "source": "doinsport_history",
     "prix_median_90": 54.0,
-    "n_bookings": 2783,
+    "n_bookings": 2835,
     "cp": "77190"
    },
    {
@@ -1013,7 +1013,7 @@
     "name": "PLAYER 77",
     "source": "doinsport_history",
     "prix_median_90": 54.0,
-    "n_bookings": 999,
+    "n_bookings": 1021,
     "cp": "93190"
    },
    {
@@ -1021,7 +1021,7 @@
     "name": "Padel Camp",
     "source": "doinsport_history",
     "prix_median_90": 68.0,
-    "n_bookings": 14684,
+    "n_bookings": 14702,
     "cp": "78260"
    },
    {
@@ -1029,7 +1029,7 @@
     "name": "Play Padel Alfortville",
     "source": "doinsport_history",
     "prix_median_90": 72.0,
-    "n_bookings": 5617,
+    "n_bookings": 5650,
     "cp": "94140"
    },
    {
@@ -1037,7 +1037,7 @@
     "name": "Bad Pad",
     "source": "doinsport_history",
     "prix_median_90": 36.0,
-    "n_bookings": 9643,
+    "n_bookings": 9671,
     "cp": "91420"
    },
    {
@@ -1053,7 +1053,7 @@
     "name": "O.S. Sannois",
     "source": "doinsport_history",
     "prix_median_90": 27.0,
-    "n_bookings": 7673,
+    "n_bookings": 7699,
     "cp": "95110"
    },
    {
@@ -1061,7 +1061,7 @@
     "name": "Padel A.C",
     "source": "doinsport_history",
     "prix_median_90": 76.0,
-    "n_bookings": 25805,
+    "n_bookings": 25872,
     "cp": "95700"
    },
    {
@@ -1077,7 +1077,7 @@
     "name": "Padel 95",
     "source": "doinsport_history",
     "prix_median_90": 72.0,
-    "n_bookings": 32188,
+    "n_bookings": 32247,
     "cp": "95300"
    },
    {
@@ -1085,7 +1085,7 @@
     "name": "Domaine de Lassy",
     "source": "doinsport_history",
     "prix_median_90": 54.0,
-    "n_bookings": 7114,
+    "n_bookings": 7130,
     "cp": "95270"
    },
    {
@@ -1093,7 +1093,7 @@
     "name": "Royal Padel Club",
     "source": "doinsport_history",
     "prix_median_90": 80.0,
-    "n_bookings": 5930,
+    "n_bookings": 5931,
     "cp": "78000"
    },
    {
@@ -1101,7 +1101,7 @@
     "name": "Le Padel Wellness",
     "source": "doinsport_history",
     "prix_median_90": 40.0,
-    "n_bookings": 2063,
+    "n_bookings": 2093,
     "cp": "95500"
    },
    {
@@ -1117,7 +1117,7 @@
     "name": "Tennis Club de la Chataigneraie",
     "source": "doinsport_history",
     "prix_median_90": 90.0,
-    "n_bookings": 19911,
+    "n_bookings": 19930,
     "cp": "92500"
    },
    {
@@ -1125,7 +1125,7 @@
     "name": "Padel Horizon - Sucy en Brie",
     "source": "doinsport_history",
     "prix_median_90": 44.0,
-    "n_bookings": 26718,
+    "n_bookings": 26790,
     "cp": "94370"
    },
    {
@@ -1133,7 +1133,7 @@
     "name": "FOOTBALL 5 CLUB",
     "source": "doinsport_history",
     "prix_median_90": 40.0,
-    "n_bookings": 6084,
+    "n_bookings": 6092,
     "cp": "78710"
    },
    {
@@ -1149,7 +1149,7 @@
     "name": "Aldea Padel",
     "source": "doinsport_history",
     "prix_median_90": 72.0,
-    "n_bookings": 4117,
+    "n_bookings": 4153,
     "cp": "91100"
    },
    {
@@ -1157,7 +1157,7 @@
     "name": "B14",
     "source": "doinsport_history",
     "prix_median_90": 63.0,
-    "n_bookings": 21098,
+    "n_bookings": 21166,
     "cp": "91070"
    },
    {
@@ -1165,7 +1165,7 @@
     "name": "Planète Raquettes",
     "source": "doinsport_history",
     "prix_median_90": 60.0,
-    "n_bookings": 9428,
+    "n_bookings": 9443,
     "cp": "77870"
    },
    {
@@ -1173,7 +1173,7 @@
     "name": "FIVE ARENA",
     "source": "doinsport_history",
     "prix_median_90": 64.0,
-    "n_bookings": 1071,
+    "n_bookings": 1073,
     "cp": "77100"
    },
    {
@@ -1181,7 +1181,7 @@
     "name": "five-arena-meaux",
     "source": "anybuddy",
     "prix_median_90": 64.0,
-    "n_bookings": 8885,
+    "n_bookings": 8941,
     "cp": "77100"
    },
    {
@@ -1189,15 +1189,15 @@
     "name": "forest-hill-marnes-la-coquette",
     "source": "anybuddy",
     "prix_median_90": 75.0,
-    "n_bookings": 46354,
+    "n_bookings": 47370,
     "cp": "92430"
    },
    {
     "slug": "forest-hill-nanterre-la-defense",
     "name": "forest-hill-nanterre-la-defense",
     "source": "anybuddy",
-    "prix_median_90": 78.0,
-    "n_bookings": 33772,
+    "prix_median_90": 70.0,
+    "n_bookings": 34442,
     "cp": "92000"
    },
    {
@@ -1205,7 +1205,7 @@
     "name": "forest-hill-versailles",
     "source": "anybuddy",
     "prix_median_90": 78.0,
-    "n_bookings": 14916,
+    "n_bookings": 15199,
     "cp": "78000"
    },
    {
@@ -1213,7 +1213,7 @@
     "name": "home-padel-meaux",
     "source": "anybuddy",
     "prix_median_90": 54.0,
-    "n_bookings": 61928,
+    "n_bookings": 62244,
     "cp": "77100"
    },
    {
@@ -1221,7 +1221,7 @@
     "name": "le-five-marville-la-courneuve",
     "source": "anybuddy",
     "prix_median_90": 54.0,
-    "n_bookings": 40367,
+    "n_bookings": 40771,
     "cp": "93120"
    },
    {
@@ -1229,7 +1229,7 @@
     "name": "les-padelistes-bercy-paris",
     "source": "anybuddy",
     "prix_median_90": 72.0,
-    "n_bookings": 2170,
+    "n_bookings": 2186,
     "cp": "75012"
    },
    {
@@ -1237,7 +1237,7 @@
     "name": "padel-15-paris",
     "source": "anybuddy",
     "prix_median_90": 75.0,
-    "n_bookings": 5715,
+    "n_bookings": 5784,
     "cp": "75015"
    },
    {
@@ -1245,7 +1245,7 @@
     "name": "padel-95-pontoise",
     "source": "anybuddy",
     "prix_median_90": 58.0,
-    "n_bookings": 4261,
+    "n_bookings": 4286,
     "cp": "95300"
    },
    {
@@ -1253,7 +1253,7 @@
     "name": "padel-ac-tremblay-en-france",
     "source": "anybuddy",
     "prix_median_90": 76.0,
-    "n_bookings": 12134,
+    "n_bookings": 12215,
     "cp": "95700"
    },
    {
@@ -1261,7 +1261,7 @@
     "name": "padel-camp-acheres",
     "source": "anybuddy",
     "prix_median_90": 68.0,
-    "n_bookings": 2254,
+    "n_bookings": 2274,
     "cp": "78260"
    },
    {
@@ -1269,7 +1269,7 @@
     "name": "padel-max-95-persan",
     "source": "anybuddy",
     "prix_median_90": 60.0,
-    "n_bookings": 50517,
+    "n_bookings": 50760,
     "cp": "95340"
    },
    {
@@ -1277,7 +1277,7 @@
     "name": "padel-versaille-versailles",
     "source": "anybuddy",
     "prix_median_90": 80.0,
-    "n_bookings": 31702,
+    "n_bookings": 31921,
     "cp": "78000"
    },
    {
@@ -1285,7 +1285,7 @@
     "name": "padel4people-claye-souilly-claye-souilly",
     "source": "anybuddy",
     "prix_median_90": 40.0,
-    "n_bookings": 9753,
+    "n_bookings": 9816,
     "cp": "77410"
    },
    {
@@ -1293,7 +1293,7 @@
     "name": "padelshot-saint-quentin-en-yvelines-trappes",
     "source": "anybuddy",
     "prix_median_90": 72.0,
-    "n_bookings": 69545,
+    "n_bookings": 69955,
     "cp": "78190"
    },
    {
@@ -1301,7 +1301,7 @@
     "name": "paris-padel",
     "source": "anybuddy",
     "prix_median_90": 90.0,
-    "n_bookings": 2798,
+    "n_bookings": 2805,
     "cp": "75020"
    },
    {
@@ -1309,7 +1309,7 @@
     "name": "play-padel-alfortville",
     "source": "anybuddy",
     "prix_median_90": 54.0,
-    "n_bookings": 19437,
+    "n_bookings": 19683,
     "cp": "94140"
    },
    {
@@ -1397,7 +1397,7 @@
     "name": "roissy-en-brie-ast",
     "source": "anybuddy",
     "prix_median_90": 50.0,
-    "n_bookings": 2928,
+    "n_bookings": 2948,
     "cp": "77680"
    },
    {
@@ -1405,7 +1405,7 @@
     "name": "sannois-oss",
     "source": "anybuddy",
     "prix_median_90": 36.0,
-    "n_bookings": 2220,
+    "n_bookings": 2245,
     "cp": "95110"
    },
    {
@@ -1413,7 +1413,7 @@
     "name": "sartrouville-tc",
     "source": "anybuddy",
     "prix_median_90": 60.0,
-    "n_bookings": 828,
+    "n_bookings": 830,
     "cp": "78500"
    },
    {
@@ -1421,7 +1421,7 @@
     "name": "senart-padel-combs-la-ville",
     "source": "anybuddy",
     "prix_median_90": 72.0,
-    "n_bookings": 49477,
+    "n_bookings": 49834,
     "cp": "77380"
    },
    {
@@ -1429,7 +1429,7 @@
     "name": "sportfield-courbevoie-la-defense",
     "source": "anybuddy",
     "prix_median_90": 60.0,
-    "n_bookings": 8869,
+    "n_bookings": 8955,
     "cp": "92400"
    },
    {
@@ -1437,7 +1437,7 @@
     "name": "sportfield-paris",
     "source": "anybuddy",
     "prix_median_90": 82.5,
-    "n_bookings": 13318,
+    "n_bookings": 13430,
     "cp": "75016"
    },
    {
@@ -1445,7 +1445,7 @@
     "name": "sportoo-goussainville",
     "source": "anybuddy",
     "prix_median_90": 52.0,
-    "n_bookings": 2762,
+    "n_bookings": 2780,
     "cp": "95190"
    },
    {
@@ -1453,7 +1453,7 @@
     "name": "stadium-thiais-thiais",
     "source": "anybuddy",
     "prix_median_90": 44.0,
-    "n_bookings": 33502,
+    "n_bookings": 33765,
     "cp": "94320"
    },
    {
@@ -1477,7 +1477,7 @@
     "name": "tennis-padel-bois-colombes-bois-colombes",
     "source": "anybuddy",
     "prix_median_90": 60.0,
-    "n_bookings": 1453,
+    "n_bookings": 1462,
     "cp": "92700"
    },
    {
@@ -1485,7 +1485,7 @@
     "name": "tennis-rambouillet",
     "source": "anybuddy",
     "prix_median_90": 40.0,
-    "n_bookings": 1417,
+    "n_bookings": 1426,
     "cp": "78120"
    },
    {
@@ -1493,7 +1493,7 @@
     "name": "trinquet-village-paris",
     "source": "anybuddy",
     "prix_median_90": 71.0,
-    "n_bookings": 15906,
+    "n_bookings": 16038,
     "cp": "75016"
    },
    {
@@ -1501,15 +1501,15 @@
     "name": "ucpa-montigny-club-le-village-montigny-le-bretonneux",
     "source": "anybuddy",
     "prix_median_90": 54.0,
-    "n_bookings": 731,
+    "n_bookings": 736,
     "cp": "78180"
    },
    {
     "slug": "urbanpadel-evry-courcouronnes",
     "name": "UrbanPadel Évry-Courcouronnes",
     "source": "urbanpadel",
-    "prix_median_90": 54,
-    "n_bookings": 18487,
+    "prix_median_90": 54.0,
+    "n_bookings": 18614,
     "cp": "91080"
    },
    {
@@ -1517,7 +1517,7 @@
     "name": "UrbanPadel Marne la Vallée (Lognes)",
     "source": "urbanpadel",
     "prix_median_90": 72.0,
-    "n_bookings": 24001,
+    "n_bookings": 24177,
     "cp": "77185"
    },
    {
@@ -1525,15 +1525,15 @@
     "name": "UrbanPadel Porte d'Aubervilliers",
     "source": "urbanpadel",
     "prix_median_90": 78.0,
-    "n_bookings": 15979,
+    "n_bookings": 16089,
     "cp": "93300"
    },
    {
     "slug": "urbanpadel-puteaux-ile",
     "name": "UrbanPadel Puteaux-Île",
     "source": "urbanpadel",
-    "prix_median_90": 78,
-    "n_bookings": 28272,
+    "prix_median_90": 78.0,
+    "n_bookings": 28421,
     "cp": "92800"
    },
    {
@@ -1541,7 +1541,7 @@
     "name": "usy-la-queue-lez-yvelines",
     "source": "anybuddy",
     "prix_median_90": 45.0,
-    "n_bookings": 1806,
+    "n_bookings": 1820,
     "cp": "78940"
    },
    {
@@ -1549,7 +1549,7 @@
     "name": "wrc-trappes",
     "source": "anybuddy",
     "prix_median_90": 60.0,
-    "n_bookings": 4777,
+    "n_bookings": 4817,
     "cp": "78190"
    },
    {
@@ -1557,7 +1557,7 @@
     "name": "wtc-wissous",
     "source": "anybuddy",
     "prix_median_90": 60.0,
-    "n_bookings": 8193,
+    "n_bookings": 8252,
     "cp": "91320"
    }
   ],
@@ -2457,9 +2457,9 @@
     "name": null,
     "cp": "95240",
     "first_seen": "2026-06-27",
-    "last_seen": "2026-12-21",
-    "n_total": 5507,
-    "n_recent_6m": 5507,
+    "last_seen": "2026-12-22",
+    "n_total": 5548,
+    "n_recent_6m": 5548,
     "n_prev_6m": 0,
     "growth_pct": null,
     "is_new_club": true
@@ -2469,9 +2469,9 @@
     "name": null,
     "cp": "93100",
     "first_seen": "2026-07-06",
-    "last_seen": "2026-12-21",
-    "n_total": 4548,
-    "n_recent_6m": 4548,
+    "last_seen": "2026-12-22",
+    "n_total": 4589,
+    "n_recent_6m": 4589,
     "n_prev_6m": 0,
     "growth_pct": null,
     "is_new_club": true
@@ -2481,9 +2481,9 @@
     "name": null,
     "cp": "93400",
     "first_seen": "2026-07-06",
-    "last_seen": "2026-12-21",
-    "n_total": 12025,
-    "n_recent_6m": 12025,
+    "last_seen": "2026-12-22",
+    "n_total": 12094,
+    "n_recent_6m": 12094,
     "n_prev_6m": 0,
     "growth_pct": null,
     "is_new_club": true
@@ -2493,9 +2493,9 @@
     "name": null,
     "cp": "92160",
     "first_seen": "2026-07-06",
-    "last_seen": "2026-12-21",
-    "n_total": 19970,
-    "n_recent_6m": 19970,
+    "last_seen": "2026-12-22",
+    "n_total": 20108,
+    "n_recent_6m": 20108,
     "n_prev_6m": 0,
     "growth_pct": null,
     "is_new_club": true
@@ -2505,9 +2505,9 @@
     "name": null,
     "cp": "95100",
     "first_seen": "2026-07-06",
-    "last_seen": "2026-12-21",
-    "n_total": 36930,
-    "n_recent_6m": 36930,
+    "last_seen": "2026-12-22",
+    "n_total": 37069,
+    "n_recent_6m": 37069,
     "n_prev_6m": 0,
     "growth_pct": null,
     "is_new_club": true
@@ -2517,9 +2517,9 @@
     "name": null,
     "cp": "93200",
     "first_seen": "2026-07-06",
-    "last_seen": "2026-12-21",
-    "n_total": 39842,
-    "n_recent_6m": 39842,
+    "last_seen": "2026-12-22",
+    "n_total": 40263,
+    "n_recent_6m": 40263,
     "n_prev_6m": 0,
     "growth_pct": null,
     "is_new_club": true
@@ -2529,9 +2529,9 @@
     "name": null,
     "cp": "94000",
     "first_seen": "2026-07-06",
-    "last_seen": "2026-12-21",
-    "n_total": 14439,
-    "n_recent_6m": 14439,
+    "last_seen": "2026-12-22",
+    "n_total": 14531,
+    "n_recent_6m": 14531,
     "n_prev_6m": 0,
     "growth_pct": null,
     "is_new_club": true
@@ -2541,9 +2541,9 @@
     "name": null,
     "cp": "93800",
     "first_seen": "2026-07-06",
-    "last_seen": "2026-12-21",
-    "n_total": 39853,
-    "n_recent_6m": 39853,
+    "last_seen": "2026-12-22",
+    "n_total": 40050,
+    "n_recent_6m": 40050,
     "n_prev_6m": 0,
     "growth_pct": null,
     "is_new_club": true
@@ -2553,9 +2553,9 @@
     "name": null,
     "cp": "94500",
     "first_seen": "2026-07-06",
-    "last_seen": "2026-12-21",
-    "n_total": 7328,
-    "n_recent_6m": 7328,
+    "last_seen": "2026-12-22",
+    "n_total": 7390,
+    "n_recent_6m": 7390,
     "n_prev_6m": 0,
     "growth_pct": null,
     "is_new_club": true
@@ -2565,9 +2565,9 @@
     "name": null,
     "cp": "75020",
     "first_seen": "2026-07-06",
-    "last_seen": "2026-12-21",
-    "n_total": 16512,
-    "n_recent_6m": 16512,
+    "last_seen": "2026-12-22",
+    "n_total": 16681,
+    "n_recent_6m": 16681,
     "n_prev_6m": 0,
     "growth_pct": null,
     "is_new_club": true
@@ -2577,9 +2577,9 @@
     "name": null,
     "cp": "77360",
     "first_seen": "2026-07-06",
-    "last_seen": "2026-12-21",
-    "n_total": 11212,
-    "n_recent_6m": 11212,
+    "last_seen": "2026-12-22",
+    "n_total": 11273,
+    "n_recent_6m": 11273,
     "n_prev_6m": 0,
     "growth_pct": null,
     "is_new_club": true
@@ -2589,9 +2589,9 @@
     "name": null,
     "cp": "91000",
     "first_seen": "2026-06-27",
-    "last_seen": "2026-12-21",
-    "n_total": 4802,
-    "n_recent_6m": 4802,
+    "last_seen": "2026-12-22",
+    "n_total": 4847,
+    "n_recent_6m": 4847,
     "n_prev_6m": 0,
     "growth_pct": null,
     "is_new_club": true
@@ -2601,9 +2601,9 @@
     "name": null,
     "cp": "91100",
     "first_seen": "2026-06-27",
-    "last_seen": "2026-12-21",
-    "n_total": 62028,
-    "n_recent_6m": 62028,
+    "last_seen": "2026-12-22",
+    "n_total": 62574,
+    "n_recent_6m": 62574,
     "n_prev_6m": 0,
     "growth_pct": null,
     "is_new_club": true
@@ -2613,9 +2613,9 @@
     "name": null,
     "cp": "75015",
     "first_seen": "2026-06-27",
-    "last_seen": "2026-12-21",
-    "n_total": 26839,
-    "n_recent_6m": 26839,
+    "last_seen": "2026-12-22",
+    "n_total": 27496,
+    "n_recent_6m": 27496,
     "n_prev_6m": 0,
     "growth_pct": null,
     "is_new_club": true
@@ -2625,9 +2625,9 @@
     "name": null,
     "cp": "78200",
     "first_seen": "2026-07-06",
-    "last_seen": "2026-12-21",
-    "n_total": 4636,
-    "n_recent_6m": 4636,
+    "last_seen": "2026-12-22",
+    "n_total": 4683,
+    "n_recent_6m": 4683,
     "n_prev_6m": 0,
     "growth_pct": null,
     "is_new_club": true
@@ -2637,9 +2637,9 @@
     "name": null,
     "cp": "77550",
     "first_seen": "2026-06-27",
-    "last_seen": "2026-12-21",
-    "n_total": 57232,
-    "n_recent_6m": 57232,
+    "last_seen": "2026-12-22",
+    "n_total": 57655,
+    "n_recent_6m": 57655,
     "n_prev_6m": 0,
     "growth_pct": null,
     "is_new_club": true
@@ -2649,9 +2649,9 @@
     "name": null,
     "cp": "94470",
     "first_seen": "2026-06-27",
-    "last_seen": "2026-12-21",
-    "n_total": 17605,
-    "n_recent_6m": 17605,
+    "last_seen": "2026-12-22",
+    "n_total": 17727,
+    "n_recent_6m": 17727,
     "n_prev_6m": 0,
     "growth_pct": null,
     "is_new_club": true
@@ -2661,9 +2661,9 @@
     "name": "ASS TENNIS CLUB SARCELLOIS",
     "cp": "95200",
     "first_seen": "2026-06-27",
-    "last_seen": "2026-12-21",
-    "n_total": 802,
-    "n_recent_6m": 802,
+    "last_seen": "2026-12-22",
+    "n_total": 810,
+    "n_recent_6m": 810,
     "n_prev_6m": 0,
     "growth_pct": null,
     "is_new_club": true
@@ -2685,9 +2685,9 @@
     "name": "Padel Futur Dammarie",
     "cp": "77190",
     "first_seen": "2026-07-13",
-    "last_seen": "2026-12-21",
-    "n_total": 2783,
-    "n_recent_6m": 2783,
+    "last_seen": "2026-12-22",
+    "n_total": 2835,
+    "n_recent_6m": 2835,
     "n_prev_6m": 0,
     "growth_pct": null,
     "is_new_club": true
@@ -2697,9 +2697,9 @@
     "name": "PLAYER 77",
     "cp": "93190",
     "first_seen": "2026-09-30",
-    "last_seen": "2026-12-21",
-    "n_total": 999,
-    "n_recent_6m": 999,
+    "last_seen": "2026-12-22",
+    "n_total": 1021,
+    "n_recent_6m": 1021,
     "n_prev_6m": 0,
     "growth_pct": null,
     "is_new_club": true
@@ -2709,11 +2709,11 @@
     "name": "Play Padel Alfortville",
     "cp": "94140",
     "first_seen": "2026-03-19",
-    "last_seen": "2026-12-21",
-    "n_total": 5617,
-    "n_recent_6m": 5127,
+    "last_seen": "2026-12-22",
+    "n_total": 5650,
+    "n_recent_6m": 5160,
     "n_prev_6m": 490,
-    "growth_pct": 946.3,
+    "growth_pct": 953.1,
     "is_new_club": true
    },
    {
@@ -2733,9 +2733,9 @@
     "name": "Le Padel Wellness",
     "cp": "95500",
     "first_seen": "2026-08-24",
-    "last_seen": "2026-12-21",
-    "n_total": 2063,
-    "n_recent_6m": 2063,
+    "last_seen": "2026-12-22",
+    "n_total": 2093,
+    "n_recent_6m": 2093,
     "n_prev_6m": 0,
     "growth_pct": null,
     "is_new_club": true
@@ -2757,9 +2757,9 @@
     "name": null,
     "cp": "91300",
     "first_seen": "2026-06-27",
-    "last_seen": "2026-12-21",
-    "n_total": 2038,
-    "n_recent_6m": 2038,
+    "last_seen": "2026-12-22",
+    "n_total": 2051,
+    "n_recent_6m": 2051,
     "n_prev_6m": 0,
     "growth_pct": null,
     "is_new_club": true
@@ -2769,9 +2769,9 @@
     "name": null,
     "cp": "77100",
     "first_seen": "2026-06-27",
-    "last_seen": "2026-12-21",
-    "n_total": 8885,
-    "n_recent_6m": 8885,
+    "last_seen": "2026-12-22",
+    "n_total": 8941,
+    "n_recent_6m": 8941,
     "n_prev_6m": 0,
     "growth_pct": null,
     "is_new_club": true
@@ -2781,9 +2781,9 @@
     "name": null,
     "cp": "92430",
     "first_seen": "2026-06-27",
-    "last_seen": "2026-12-21",
-    "n_total": 46354,
-    "n_recent_6m": 46354,
+    "last_seen": "2026-12-22",
+    "n_total": 47370,
+    "n_recent_6m": 47370,
     "n_prev_6m": 0,
     "growth_pct": null,
     "is_new_club": true
@@ -2793,9 +2793,9 @@
     "name": null,
     "cp": "92000",
     "first_seen": "2026-06-27",
-    "last_seen": "2026-12-21",
-    "n_total": 33772,
-    "n_recent_6m": 33772,
+    "last_seen": "2026-12-22",
+    "n_total": 34442,
+    "n_recent_6m": 34442,
     "n_prev_6m": 0,
     "growth_pct": null,
     "is_new_club": true
@@ -2805,9 +2805,9 @@
     "name": null,
     "cp": "78000",
     "first_seen": "2026-06-27",
-    "last_seen": "2026-12-21",
-    "n_total": 14916,
-    "n_recent_6m": 14916,
+    "last_seen": "2026-12-22",
+    "n_total": 15199,
+    "n_recent_6m": 15199,
     "n_prev_6m": 0,
     "growth_pct": null,
     "is_new_club": true
@@ -2817,9 +2817,9 @@
     "name": null,
     "cp": "77100",
     "first_seen": "2026-06-27",
-    "last_seen": "2026-12-21",
-    "n_total": 61928,
-    "n_recent_6m": 61928,
+    "last_seen": "2026-12-22",
+    "n_total": 62244,
+    "n_recent_6m": 62244,
     "n_prev_6m": 0,
     "growth_pct": null,
     "is_new_club": true
@@ -2829,9 +2829,9 @@
     "name": null,
     "cp": "93120",
     "first_seen": "2026-07-06",
-    "last_seen": "2026-12-21",
-    "n_total": 40367,
-    "n_recent_6m": 40367,
+    "last_seen": "2026-12-22",
+    "n_total": 40771,
+    "n_recent_6m": 40771,
     "n_prev_6m": 0,
     "growth_pct": null,
     "is_new_club": true
@@ -2841,9 +2841,9 @@
     "name": null,
     "cp": "75012",
     "first_seen": "2026-06-27",
-    "last_seen": "2026-12-21",
-    "n_total": 2170,
-    "n_recent_6m": 2170,
+    "last_seen": "2026-12-22",
+    "n_total": 2186,
+    "n_recent_6m": 2186,
     "n_prev_6m": 0,
     "growth_pct": null,
     "is_new_club": true
@@ -2853,9 +2853,9 @@
     "name": null,
     "cp": "77183",
     "first_seen": "2026-06-27",
-    "last_seen": "2026-12-21",
-    "n_total": 4186,
-    "n_recent_6m": 4186,
+    "last_seen": "2026-12-22",
+    "n_total": 4212,
+    "n_recent_6m": 4212,
     "n_prev_6m": 0,
     "growth_pct": null,
     "is_new_club": true
@@ -2865,9 +2865,9 @@
     "name": null,
     "cp": "77186",
     "first_seen": "2026-06-27",
-    "last_seen": "2026-12-21",
-    "n_total": 1668,
-    "n_recent_6m": 1668,
+    "last_seen": "2026-12-22",
+    "n_total": 1678,
+    "n_recent_6m": 1678,
     "n_prev_6m": 0,
     "growth_pct": null,
     "is_new_club": true
@@ -2877,9 +2877,9 @@
     "name": null,
     "cp": "75015",
     "first_seen": "2026-07-06",
-    "last_seen": "2026-12-21",
-    "n_total": 5715,
-    "n_recent_6m": 5715,
+    "last_seen": "2026-12-22",
+    "n_total": 5784,
+    "n_recent_6m": 5784,
     "n_prev_6m": 0,
     "growth_pct": null,
     "is_new_club": true
@@ -2889,9 +2889,9 @@
     "name": null,
     "cp": "95300",
     "first_seen": "2026-06-27",
-    "last_seen": "2026-12-21",
-    "n_total": 4261,
-    "n_recent_6m": 4261,
+    "last_seen": "2026-12-22",
+    "n_total": 4286,
+    "n_recent_6m": 4286,
     "n_prev_6m": 0,
     "growth_pct": null,
     "is_new_club": true
@@ -2901,9 +2901,9 @@
     "name": null,
     "cp": "95700",
     "first_seen": "2026-06-27",
-    "last_seen": "2026-12-21",
-    "n_total": 12134,
-    "n_recent_6m": 12134,
+    "last_seen": "2026-12-22",
+    "n_total": 12215,
+    "n_recent_6m": 12215,
     "n_prev_6m": 0,
     "growth_pct": null,
     "is_new_club": true
@@ -2913,9 +2913,9 @@
     "name": null,
     "cp": "78260",
     "first_seen": "2026-06-27",
-    "last_seen": "2026-12-21",
-    "n_total": 2254,
-    "n_recent_6m": 2254,
+    "last_seen": "2026-12-22",
+    "n_total": 2274,
+    "n_recent_6m": 2274,
     "n_prev_6m": 0,
     "growth_pct": null,
     "is_new_club": true
@@ -2925,9 +2925,9 @@
     "name": null,
     "cp": "94370",
     "first_seen": "2026-06-27",
-    "last_seen": "2026-12-21",
-    "n_total": 20240,
-    "n_recent_6m": 20240,
+    "last_seen": "2026-12-22",
+    "n_total": 20353,
+    "n_recent_6m": 20353,
     "n_prev_6m": 0,
     "growth_pct": null,
     "is_new_club": true
@@ -2937,9 +2937,9 @@
     "name": null,
     "cp": "95340",
     "first_seen": "2026-07-06",
-    "last_seen": "2026-12-21",
-    "n_total": 50517,
-    "n_recent_6m": 50517,
+    "last_seen": "2026-12-22",
+    "n_total": 50760,
+    "n_recent_6m": 50760,
     "n_prev_6m": 0,
     "growth_pct": null,
     "is_new_club": true
@@ -2949,9 +2949,9 @@
     "name": null,
     "cp": "78000",
     "first_seen": "2026-06-27",
-    "last_seen": "2026-12-21",
-    "n_total": 31702,
-    "n_recent_6m": 31702,
+    "last_seen": "2026-12-22",
+    "n_total": 31921,
+    "n_recent_6m": 31921,
     "n_prev_6m": 0,
     "growth_pct": null,
     "is_new_club": true
@@ -2961,9 +2961,9 @@
     "name": null,
     "cp": "77410",
     "first_seen": "2026-06-27",
-    "last_seen": "2026-12-21",
-    "n_total": 9753,
-    "n_recent_6m": 9753,
+    "last_seen": "2026-12-22",
+    "n_total": 9816,
+    "n_recent_6m": 9816,
     "n_prev_6m": 0,
     "growth_pct": null,
     "is_new_club": true
@@ -2973,9 +2973,9 @@
     "name": null,
     "cp": "78190",
     "first_seen": "2026-06-27",
-    "last_seen": "2026-12-21",
-    "n_total": 69545,
-    "n_recent_6m": 69545,
+    "last_seen": "2026-12-22",
+    "n_total": 69955,
+    "n_recent_6m": 69955,
     "n_prev_6m": 0,
     "growth_pct": null,
     "is_new_club": true
@@ -2985,9 +2985,9 @@
     "name": null,
     "cp": "75020",
     "first_seen": "2026-06-27",
-    "last_seen": "2026-12-21",
-    "n_total": 2798,
-    "n_recent_6m": 2798,
+    "last_seen": "2026-12-22",
+    "n_total": 2805,
+    "n_recent_6m": 2805,
     "n_prev_6m": 0,
     "growth_pct": null,
     "is_new_club": true
@@ -2997,9 +2997,9 @@
     "name": null,
     "cp": "94140",
     "first_seen": "2026-06-27",
-    "last_seen": "2026-12-21",
-    "n_total": 19437,
-    "n_recent_6m": 19437,
+    "last_seen": "2026-12-22",
+    "n_total": 19683,
+    "n_recent_6m": 19683,
     "n_prev_6m": 0,
     "growth_pct": null,
     "is_new_club": true
@@ -3129,9 +3129,9 @@
     "name": null,
     "cp": "77680",
     "first_seen": "2026-06-27",
-    "last_seen": "2026-12-21",
-    "n_total": 2928,
-    "n_recent_6m": 2928,
+    "last_seen": "2026-12-22",
+    "n_total": 2948,
+    "n_recent_6m": 2948,
     "n_prev_6m": 0,
     "growth_pct": null,
     "is_new_club": true
@@ -3141,9 +3141,9 @@
     "name": null,
     "cp": "95110",
     "first_seen": "2026-07-06",
-    "last_seen": "2026-12-21",
-    "n_total": 2220,
-    "n_recent_6m": 2220,
+    "last_seen": "2026-12-22",
+    "n_total": 2245,
+    "n_recent_6m": 2245,
     "n_prev_6m": 0,
     "growth_pct": null,
     "is_new_club": true
@@ -3153,9 +3153,9 @@
     "name": null,
     "cp": "78500",
     "first_seen": "2026-07-06",
-    "last_seen": "2026-12-21",
-    "n_total": 828,
-    "n_recent_6m": 828,
+    "last_seen": "2026-12-22",
+    "n_total": 830,
+    "n_recent_6m": 830,
     "n_prev_6m": 0,
     "growth_pct": null,
     "is_new_club": true
@@ -3165,9 +3165,9 @@
     "name": null,
     "cp": "77380",
     "first_seen": "2026-06-27",
-    "last_seen": "2026-12-21",
-    "n_total": 49477,
-    "n_recent_6m": 49477,
+    "last_seen": "2026-12-22",
+    "n_total": 49834,
+    "n_recent_6m": 49834,
     "n_prev_6m": 0,
     "growth_pct": null,
     "is_new_club": true
@@ -3177,9 +3177,9 @@
     "name": null,
     "cp": "75012",
     "first_seen": "2026-06-27",
-    "last_seen": "2026-12-21",
-    "n_total": 7378,
-    "n_recent_6m": 7378,
+    "last_seen": "2026-12-22",
+    "n_total": 7438,
+    "n_recent_6m": 7438,
     "n_prev_6m": 0,
     "growth_pct": null,
     "is_new_club": true
@@ -3189,9 +3189,9 @@
     "name": null,
     "cp": "92400",
     "first_seen": "2026-06-27",
-    "last_seen": "2026-12-21",
-    "n_total": 8869,
-    "n_recent_6m": 8869,
+    "last_seen": "2026-12-22",
+    "n_total": 8955,
+    "n_recent_6m": 8955,
     "n_prev_6m": 0,
     "growth_pct": null,
     "is_new_club": true
@@ -3201,9 +3201,9 @@
     "name": null,
     "cp": "75016",
     "first_seen": "2026-06-27",
-    "last_seen": "2026-12-21",
-    "n_total": 13318,
-    "n_recent_6m": 13318,
+    "last_seen": "2026-12-22",
+    "n_total": 13430,
+    "n_recent_6m": 13430,
     "n_prev_6m": 0,
     "growth_pct": null,
     "is_new_club": true
@@ -3213,9 +3213,9 @@
     "name": null,
     "cp": "95190",
     "first_seen": "2026-06-27",
-    "last_seen": "2026-12-21",
-    "n_total": 2762,
-    "n_recent_6m": 2762,
+    "last_seen": "2026-12-22",
+    "n_total": 2780,
+    "n_recent_6m": 2780,
     "n_prev_6m": 0,
     "growth_pct": null,
     "is_new_club": true
@@ -3225,9 +3225,9 @@
     "name": null,
     "cp": "94320",
     "first_seen": "2026-06-27",
-    "last_seen": "2026-12-21",
-    "n_total": 33502,
-    "n_recent_6m": 33502,
+    "last_seen": "2026-12-22",
+    "n_total": 33765,
+    "n_recent_6m": 33765,
     "n_prev_6m": 0,
     "growth_pct": null,
     "is_new_club": true
@@ -3237,9 +3237,9 @@
     "name": null,
     "cp": "78170",
     "first_seen": "2026-07-06",
-    "last_seen": "2026-12-21",
-    "n_total": 1929,
-    "n_recent_6m": 1929,
+    "last_seen": "2026-12-22",
+    "n_total": 1942,
+    "n_recent_6m": 1942,
     "n_prev_6m": 0,
     "growth_pct": null,
     "is_new_club": true
@@ -3273,9 +3273,9 @@
     "name": null,
     "cp": "95420",
     "first_seen": "2026-06-27",
-    "last_seen": "2026-12-21",
-    "n_total": 1167,
-    "n_recent_6m": 1167,
+    "last_seen": "2026-12-22",
+    "n_total": 1175,
+    "n_recent_6m": 1175,
     "n_prev_6m": 0,
     "growth_pct": null,
     "is_new_club": true
@@ -3297,9 +3297,9 @@
     "name": null,
     "cp": "92700",
     "first_seen": "2026-07-06",
-    "last_seen": "2026-12-21",
-    "n_total": 1453,
-    "n_recent_6m": 1453,
+    "last_seen": "2026-12-22",
+    "n_total": 1462,
+    "n_recent_6m": 1462,
     "n_prev_6m": 0,
     "growth_pct": null,
     "is_new_club": true
@@ -3321,9 +3321,9 @@
     "name": null,
     "cp": "78120",
     "first_seen": "2026-06-27",
-    "last_seen": "2026-12-21",
-    "n_total": 1417,
-    "n_recent_6m": 1417,
+    "last_seen": "2026-12-22",
+    "n_total": 1426,
+    "n_recent_6m": 1426,
     "n_prev_6m": 0,
     "growth_pct": null,
     "is_new_club": true
@@ -3333,9 +3333,9 @@
     "name": null,
     "cp": "75016",
     "first_seen": "2026-06-27",
-    "last_seen": "2026-12-21",
-    "n_total": 15906,
-    "n_recent_6m": 15906,
+    "last_seen": "2026-12-22",
+    "n_total": 16038,
+    "n_recent_6m": 16038,
     "n_prev_6m": 0,
     "growth_pct": null,
     "is_new_club": true
@@ -3345,9 +3345,9 @@
     "name": null,
     "cp": "78180",
     "first_seen": "2026-06-27",
-    "last_seen": "2026-12-21",
-    "n_total": 731,
-    "n_recent_6m": 731,
+    "last_seen": "2026-12-22",
+    "n_total": 736,
+    "n_recent_6m": 736,
     "n_prev_6m": 0,
     "growth_pct": null,
     "is_new_club": true
@@ -3357,9 +3357,9 @@
     "name": null,
     "cp": "75019",
     "first_seen": "2026-06-27",
-    "last_seen": "2026-12-21",
-    "n_total": 2031,
-    "n_recent_6m": 2031,
+    "last_seen": "2026-12-22",
+    "n_total": 2045,
+    "n_recent_6m": 2045,
     "n_prev_6m": 0,
     "growth_pct": null,
     "is_new_club": true
@@ -3369,9 +3369,9 @@
     "name": null,
     "cp": "92360",
     "first_seen": "2026-06-27",
-    "last_seen": "2026-12-21",
-    "n_total": 2297,
-    "n_recent_6m": 2297,
+    "last_seen": "2026-12-22",
+    "n_total": 2317,
+    "n_recent_6m": 2317,
     "n_prev_6m": 0,
     "growth_pct": null,
     "is_new_club": true
@@ -3381,9 +3381,9 @@
     "name": "UrbanPadel Évry-Courcouronnes",
     "cp": "91080",
     "first_seen": "2026-06-27",
-    "last_seen": "2026-12-21",
-    "n_total": 18487,
-    "n_recent_6m": 18487,
+    "last_seen": "2026-12-22",
+    "n_total": 18614,
+    "n_recent_6m": 18614,
     "n_prev_6m": 0,
     "growth_pct": null,
     "is_new_club": true
@@ -3393,9 +3393,9 @@
     "name": "UrbanPadel Marne la Vallée (Lognes)",
     "cp": "77185",
     "first_seen": "2026-06-27",
-    "last_seen": "2026-12-21",
-    "n_total": 24001,
-    "n_recent_6m": 24001,
+    "last_seen": "2026-12-22",
+    "n_total": 24177,
+    "n_recent_6m": 24177,
     "n_prev_6m": 0,
     "growth_pct": null,
     "is_new_club": true
@@ -3405,9 +3405,9 @@
     "name": "UrbanPadel Porte d'Aubervilliers",
     "cp": "93300",
     "first_seen": "2026-06-27",
-    "last_seen": "2026-12-21",
-    "n_total": 15979,
-    "n_recent_6m": 15979,
+    "last_seen": "2026-12-22",
+    "n_total": 16089,
+    "n_recent_6m": 16089,
     "n_prev_6m": 0,
     "growth_pct": null,
     "is_new_club": true
@@ -3417,9 +3417,9 @@
     "name": "UrbanPadel Puteaux-Île",
     "cp": "92800",
     "first_seen": "2026-06-27",
-    "last_seen": "2026-12-21",
-    "n_total": 28272,
-    "n_recent_6m": 28272,
+    "last_seen": "2026-12-22",
+    "n_total": 28421,
+    "n_recent_6m": 28421,
     "n_prev_6m": 0,
     "growth_pct": null,
     "is_new_club": true
@@ -3429,9 +3429,9 @@
     "name": null,
     "cp": "78940",
     "first_seen": "2026-06-27",
-    "last_seen": "2026-12-21",
-    "n_total": 1806,
-    "n_recent_6m": 1806,
+    "last_seen": "2026-12-22",
+    "n_total": 1820,
+    "n_recent_6m": 1820,
     "n_prev_6m": 0,
     "growth_pct": null,
     "is_new_club": true
@@ -3441,9 +3441,9 @@
     "name": null,
     "cp": "78190",
     "first_seen": "2026-06-27",
-    "last_seen": "2026-12-21",
-    "n_total": 4777,
-    "n_recent_6m": 4777,
+    "last_seen": "2026-12-22",
+    "n_total": 4817,
+    "n_recent_6m": 4817,
     "n_prev_6m": 0,
     "growth_pct": null,
     "is_new_club": true
@@ -3453,9 +3453,9 @@
     "name": null,
     "cp": "91320",
     "first_seen": "2026-07-10",
-    "last_seen": "2026-12-21",
-    "n_total": 8193,
-    "n_recent_6m": 8193,
+    "last_seen": "2026-12-22",
+    "n_total": 8252,
+    "n_recent_6m": 8252,
     "n_prev_6m": 0,
     "growth_pct": null,
     "is_new_club": true
@@ -3467,11 +3467,11 @@
     "name": "Play Padel Alfortville",
     "cp": "94140",
     "first_seen": "2026-03-19",
-    "last_seen": "2026-12-21",
-    "n_total": 5617,
-    "n_recent_6m": 5127,
+    "last_seen": "2026-12-22",
+    "n_total": 5650,
+    "n_recent_6m": 5160,
     "n_prev_6m": 490,
-    "growth_pct": 946.3,
+    "growth_pct": 953.1,
     "is_new_club": true
    },
    {
@@ -3479,11 +3479,11 @@
     "name": "Aldea Padel",
     "cp": "91100",
     "first_seen": "2025-11-26",
-    "last_seen": "2026-12-21",
-    "n_total": 4117,
-    "n_recent_6m": 3538,
+    "last_seen": "2026-12-22",
+    "n_total": 4153,
+    "n_recent_6m": 3574,
     "n_prev_6m": 577,
-    "growth_pct": 513.2,
+    "growth_pct": 519.4,
     "is_new_club": false
    },
    {
@@ -3515,11 +3515,11 @@
     "name": "Tennis Club de Paris",
     "cp": "75016",
     "first_seen": "2025-05-05",
-    "last_seen": "2026-12-18",
-    "n_total": 1327,
-    "n_recent_6m": 461,
+    "last_seen": "2026-12-22",
+    "n_total": 1328,
+    "n_recent_6m": 462,
     "n_prev_6m": 405,
-    "growth_pct": 13.8,
+    "growth_pct": 14.1,
     "is_new_club": false
    },
    {
@@ -3527,11 +3527,11 @@
     "name": "Senart Padel",
     "cp": "77380",
     "first_seen": "2025-10-03",
-    "last_seen": "2026-12-21",
-    "n_total": 8109,
-    "n_recent_6m": 4002,
+    "last_seen": "2026-12-22",
+    "n_total": 8138,
+    "n_recent_6m": 4031,
     "n_prev_6m": 4097,
-    "growth_pct": -2.3,
+    "growth_pct": -1.6,
     "is_new_club": false
    },
    {
@@ -3539,11 +3539,11 @@
     "name": "Domaine de Lassy",
     "cp": "95270",
     "first_seen": "2025-09-04",
-    "last_seen": "2026-12-21",
-    "n_total": 7114,
-    "n_recent_6m": 2932,
+    "last_seen": "2026-12-22",
+    "n_total": 7130,
+    "n_recent_6m": 2948,
     "n_prev_6m": 3018,
-    "growth_pct": -2.8,
+    "growth_pct": -2.3,
     "is_new_club": false
    },
    {
@@ -3551,11 +3551,11 @@
     "name": "Padel Camp",
     "cp": "78260",
     "first_seen": "2024-04-01",
-    "last_seen": "2026-12-21",
-    "n_total": 14684,
-    "n_recent_6m": 2850,
+    "last_seen": "2026-12-22",
+    "n_total": 14702,
+    "n_recent_6m": 2868,
     "n_prev_6m": 3086,
-    "growth_pct": -7.6,
+    "growth_pct": -7.1,
     "is_new_club": false
    },
    {
@@ -3563,11 +3563,11 @@
     "name": "Padel A.C",
     "cp": "95700",
     "first_seen": "2024-12-05",
-    "last_seen": "2026-12-21",
-    "n_total": 25805,
-    "n_recent_6m": 9642,
+    "last_seen": "2026-12-22",
+    "n_total": 25872,
+    "n_recent_6m": 9709,
     "n_prev_6m": 11696,
-    "growth_pct": -17.6,
+    "growth_pct": -17.0,
     "is_new_club": false
    },
    {
@@ -3575,11 +3575,11 @@
     "name": "Planète Raquettes",
     "cp": "77870",
     "first_seen": "2024-03-17",
-    "last_seen": "2026-12-21",
-    "n_total": 9428,
-    "n_recent_6m": 1639,
+    "last_seen": "2026-12-22",
+    "n_total": 9443,
+    "n_recent_6m": 1654,
     "n_prev_6m": 2035,
-    "growth_pct": -19.5,
+    "growth_pct": -18.7,
     "is_new_club": false
    },
    {
@@ -3587,11 +3587,11 @@
     "name": "Bad Pad",
     "cp": "91420",
     "first_seen": "2025-03-27",
-    "last_seen": "2026-12-21",
-    "n_total": 9643,
-    "n_recent_6m": 2983,
+    "last_seen": "2026-12-22",
+    "n_total": 9671,
+    "n_recent_6m": 3011,
     "n_prev_6m": 3969,
-    "growth_pct": -24.8,
+    "growth_pct": -24.1,
     "is_new_club": false
    },
    {
@@ -3599,11 +3599,11 @@
     "name": "Tennis Club de la Chataigneraie",
     "cp": "92500",
     "first_seen": "2023-09-02",
-    "last_seen": "2026-12-21",
-    "n_total": 19911,
-    "n_recent_6m": 2914,
+    "last_seen": "2026-12-22",
+    "n_total": 19930,
+    "n_recent_6m": 2933,
     "n_prev_6m": 3881,
-    "growth_pct": -24.9,
+    "growth_pct": -24.4,
     "is_new_club": false
    },
    {
@@ -3611,11 +3611,11 @@
     "name": "Royal Padel Club",
     "cp": "78000",
     "first_seen": "2024-06-28",
-    "last_seen": "2026-12-21",
-    "n_total": 5930,
-    "n_recent_6m": 916,
+    "last_seen": "2026-12-22",
+    "n_total": 5931,
+    "n_recent_6m": 917,
     "n_prev_6m": 1244,
-    "growth_pct": -26.4,
+    "growth_pct": -26.3,
     "is_new_club": false
    },
    {
@@ -3623,11 +3623,11 @@
     "name": "B14",
     "cp": "91070",
     "first_seen": "2025-08-30",
-    "last_seen": "2026-12-21",
-    "n_total": 21098,
-    "n_recent_6m": 7844,
+    "last_seen": "2026-12-22",
+    "n_total": 21166,
+    "n_recent_6m": 7912,
     "n_prev_6m": 11274,
-    "growth_pct": -30.4,
+    "growth_pct": -29.8,
     "is_new_club": false
    },
    {
@@ -3635,11 +3635,11 @@
     "name": "FOOTBALL 5 CLUB",
     "cp": "78710",
     "first_seen": "2024-04-01",
-    "last_seen": "2026-12-21",
-    "n_total": 6084,
-    "n_recent_6m": 878,
+    "last_seen": "2026-12-22",
+    "n_total": 6092,
+    "n_recent_6m": 886,
     "n_prev_6m": 1348,
-    "growth_pct": -34.9,
+    "growth_pct": -34.3,
     "is_new_club": false
    }
   ],
@@ -3661,11 +3661,11 @@
     "name": "FIVE ARENA",
     "cp": "77100",
     "first_seen": "2024-09-22",
-    "last_seen": "2026-12-16",
-    "n_total": 1071,
-    "n_recent_6m": 112,
+    "last_seen": "2026-12-22",
+    "n_total": 1073,
+    "n_recent_6m": 114,
     "n_prev_6m": 212,
-    "growth_pct": -47.2,
+    "growth_pct": -46.2,
     "is_new_club": false
    },
    {
@@ -3673,11 +3673,11 @@
     "name": "FOOTBALL 5 CLUB",
     "cp": "78710",
     "first_seen": "2024-04-01",
-    "last_seen": "2026-12-21",
-    "n_total": 6084,
-    "n_recent_6m": 878,
+    "last_seen": "2026-12-22",
+    "n_total": 6092,
+    "n_recent_6m": 886,
     "n_prev_6m": 1348,
-    "growth_pct": -34.9,
+    "growth_pct": -34.3,
     "is_new_club": false
    },
    {
@@ -3685,11 +3685,11 @@
     "name": "B14",
     "cp": "91070",
     "first_seen": "2025-08-30",
-    "last_seen": "2026-12-21",
-    "n_total": 21098,
-    "n_recent_6m": 7844,
+    "last_seen": "2026-12-22",
+    "n_total": 21166,
+    "n_recent_6m": 7912,
     "n_prev_6m": 11274,
-    "growth_pct": -30.4,
+    "growth_pct": -29.8,
     "is_new_club": false
    },
    {
@@ -3697,11 +3697,11 @@
     "name": "Royal Padel Club",
     "cp": "78000",
     "first_seen": "2024-06-28",
-    "last_seen": "2026-12-21",
-    "n_total": 5930,
-    "n_recent_6m": 916,
+    "last_seen": "2026-12-22",
+    "n_total": 5931,
+    "n_recent_6m": 917,
     "n_prev_6m": 1244,
-    "growth_pct": -26.4,
+    "growth_pct": -26.3,
     "is_new_club": false
    },
    {
@@ -3709,11 +3709,11 @@
     "name": "Tennis Club de la Chataigneraie",
     "cp": "92500",
     "first_seen": "2023-09-02",
-    "last_seen": "2026-12-21",
-    "n_total": 19911,
-    "n_recent_6m": 2914,
+    "last_seen": "2026-12-22",
+    "n_total": 19930,
+    "n_recent_6m": 2933,
     "n_prev_6m": 3881,
-    "growth_pct": -24.9,
+    "growth_pct": -24.4,
     "is_new_club": false
    },
    {
@@ -3721,11 +3721,11 @@
     "name": "Bad Pad",
     "cp": "91420",
     "first_seen": "2025-03-27",
-    "last_seen": "2026-12-21",
-    "n_total": 9643,
-    "n_recent_6m": 2983,
+    "last_seen": "2026-12-22",
+    "n_total": 9671,
+    "n_recent_6m": 3011,
     "n_prev_6m": 3969,
-    "growth_pct": -24.8,
+    "growth_pct": -24.1,
     "is_new_club": false
    },
    {
@@ -3733,11 +3733,11 @@
     "name": "Planète Raquettes",
     "cp": "77870",
     "first_seen": "2024-03-17",
-    "last_seen": "2026-12-21",
-    "n_total": 9428,
-    "n_recent_6m": 1639,
+    "last_seen": "2026-12-22",
+    "n_total": 9443,
+    "n_recent_6m": 1654,
     "n_prev_6m": 2035,
-    "growth_pct": -19.5,
+    "growth_pct": -18.7,
     "is_new_club": false
    },
    {
@@ -3745,11 +3745,11 @@
     "name": "Padel A.C",
     "cp": "95700",
     "first_seen": "2024-12-05",
-    "last_seen": "2026-12-21",
-    "n_total": 25805,
-    "n_recent_6m": 9642,
+    "last_seen": "2026-12-22",
+    "n_total": 25872,
+    "n_recent_6m": 9709,
     "n_prev_6m": 11696,
-    "growth_pct": -17.6,
+    "growth_pct": -17.0,
     "is_new_club": false
    },
    {
@@ -3757,11 +3757,11 @@
     "name": "Padel Camp",
     "cp": "78260",
     "first_seen": "2024-04-01",
-    "last_seen": "2026-12-21",
-    "n_total": 14684,
-    "n_recent_6m": 2850,
+    "last_seen": "2026-12-22",
+    "n_total": 14702,
+    "n_recent_6m": 2868,
     "n_prev_6m": 3086,
-    "growth_pct": -7.6,
+    "growth_pct": -7.1,
     "is_new_club": false
    }
   ]
@@ -3771,31 +3771,31 @@
    {
     "chain": "4PADEL",
     "n_clubs": 10,
-    "median_sessions_per_club": 1096.0,
+    "median_sessions_per_club": 942.5,
     "median_price_90": 66.0
    },
    {
     "chain": "Sportfield",
     "n_clubs": 4,
-    "median_sessions_per_club": 996.5,
-    "median_price_90": 67.5
+    "median_sessions_per_club": 923.5,
+    "median_price_90": 78.8
    },
    {
     "chain": "UrbanPadel",
     "n_clubs": 4,
-    "median_sessions_per_club": 1745.5,
+    "median_sessions_per_club": 1607.5,
     "median_price_90": 70.5
    },
    {
     "chain": "Le Five",
     "n_clubs": 3,
-    "median_sessions_per_club": 784,
-    "median_price_90": 64.0
+    "median_sessions_per_club": 728,
+    "median_price_90": 62.0
    },
    {
     "chain": "Forest Hill",
     "n_clubs": 3,
-    "median_sessions_per_club": 10202,
+    "median_sessions_per_club": 9532,
     "median_price_90": 54.0
    },
    {
@@ -3807,25 +3807,25 @@
    {
     "chain": "UCPA",
     "n_clubs": 3,
-    "median_sessions_per_club": 200,
+    "median_sessions_per_club": 186,
     "median_price_90": 54.0
    },
    {
     "chain": "Aldea",
     "n_clubs": 2,
-    "median_sessions_per_club": 2753.0,
+    "median_sessions_per_club": 2462.0,
     "median_price_90": 72.0
    },
    {
     "chain": "Padel Camp",
     "n_clubs": 2,
-    "median_sessions_per_club": 192.5,
+    "median_sessions_per_club": 173.5,
     "median_price_90": 52.0
    },
    {
     "chain": "Play Padel",
     "n_clubs": 2,
-    "median_sessions_per_club": 1745.0,
+    "median_sessions_per_club": 1606.0,
     "median_price_90": 61.2
    },
    {
@@ -3837,13 +3837,13 @@
    {
     "chain": "PadelShot",
     "n_clubs": 2,
-    "median_sessions_per_club": 2334.5,
+    "median_sessions_per_club": 2129.5,
     "median_price_90": 68.0
    },
    {
     "chain": "Carre Padel",
     "n_clubs": 1,
-    "median_sessions_per_club": 5733,
+    "median_sessions_per_club": 5310,
     "median_price_90": 54.0
    },
    {
@@ -3855,14 +3855,14 @@
    {
     "chain": "Trinquet",
     "n_clubs": 1,
-    "median_sessions_per_club": 1936,
+    "median_sessions_per_club": 1804,
     "median_price_90": 81.0
    }
   ],
   "indep": {
    "label": "Indépendants",
    "n_clubs": 100,
-   "median_sessions_per_club": 10.5,
+   "median_sessions_per_club": 10.0,
    "median_price_90": 60.0
   }
  },
@@ -3871,122 +3871,122 @@
    "dept": "75",
    "nom": "Paris",
    "vac_bookings_per_day": 13.4,
-   "non_vac_bookings_per_day": 192.3,
-   "delta_pct": -93.0
+   "non_vac_bookings_per_day": 194.4,
+   "delta_pct": -93.1
   },
   {
    "dept": "77",
    "nom": "Seine-et-Marne",
    "vac_bookings_per_day": 18.8,
-   "non_vac_bookings_per_day": 377.4,
+   "non_vac_bookings_per_day": 379.0,
    "delta_pct": -95.0
   },
   {
    "dept": "78",
    "nom": "Yvelines",
    "vac_bookings_per_day": 32.5,
-   "non_vac_bookings_per_day": 221.6,
-   "delta_pct": -85.3
+   "non_vac_bookings_per_day": 222.7,
+   "delta_pct": -85.4
   },
   {
    "dept": "91",
    "nom": "Essonne",
    "vac_bookings_per_day": 43.5,
-   "non_vac_bookings_per_day": 307.9,
+   "non_vac_bookings_per_day": 309.4,
    "delta_pct": -85.9
   },
   {
    "dept": "92",
    "nom": "Hauts-de-Seine",
    "vac_bookings_per_day": 21.3,
-   "non_vac_bookings_per_day": 203.3,
-   "delta_pct": -89.5
+   "non_vac_bookings_per_day": 205.8,
+   "delta_pct": -89.6
   },
   {
    "dept": "93",
    "nom": "Seine-Saint-Denis",
    "vac_bookings_per_day": 0,
-   "non_vac_bookings_per_day": 964.5,
+   "non_vac_bookings_per_day": 966.3,
    "delta_pct": -100.0
   },
   {
    "dept": "94",
    "nom": "Val-de-Marne",
    "vac_bookings_per_day": 74.2,
-   "non_vac_bookings_per_day": 290.9,
-   "delta_pct": -74.5
+   "non_vac_bookings_per_day": 292.3,
+   "delta_pct": -74.6
   },
   {
    "dept": "95",
    "nom": "Val-d'Oise",
    "vac_bookings_per_day": 65.5,
-   "non_vac_bookings_per_day": 228.6,
-   "delta_pct": -71.3
+   "non_vac_bookings_per_day": 229.3,
+   "delta_pct": -71.4
   }
  ],
  "multi_vs_mono": {
   "n_multi_platforms": 19,
   "n_mono": 102,
-  "median_sessions_multi": 1407,
-  "median_sessions_mono": 91,
-  "avg_sessions_multi": 2433,
-  "avg_sessions_mono": 781,
+  "median_sessions_multi": 1295,
+  "median_sessions_mono": 88,
+  "avg_sessions_multi": 2237,
+  "avg_sessions_mono": 719,
   "clusters": [
    {
     "unified_id": "unif_002",
     "canonical_name": "aquaboulevard-de-paris",
     "cp": "75015",
     "n_platforms": 2,
-    "total_sessions": 10998
+    "total_sessions": 10341
    },
    {
     "unified_id": "unif_001",
     "canonical_name": "aldea-padel-villabe",
     "cp": "91100",
     "n_platforms": 2,
-    "total_sessions": 5506
+    "total_sessions": 4924
    },
    {
     "unified_id": "unif_015",
     "canonical_name": "padelshot-saint-quentin-en-yvelines-trappes",
     "cp": "78190",
     "n_platforms": 2,
-    "total_sessions": 5013
+    "total_sessions": 4563
    },
    {
     "unified_id": "unif_004",
     "canonical_name": "senart-padel-combs-la-ville",
     "cp": "77380",
     "n_platforms": 2,
-    "total_sessions": 4387
+    "total_sessions": 4001
    },
    {
     "unified_id": "unif_005",
     "canonical_name": "Home Padel - Meaux",
     "cp": "77100",
     "n_platforms": 2,
-    "total_sessions": 4248
+    "total_sessions": 3876
    },
    {
     "unified_id": "unif_000",
     "canonical_name": "4padel-cao-saint-denis",
     "cp": "93200",
     "n_platforms": 2,
-    "total_sessions": 3645
+    "total_sessions": 3224
    },
    {
     "unified_id": "unif_008",
     "canonical_name": "Play Padel Alfortville",
     "cp": "94140",
     "n_platforms": 2,
-    "total_sessions": 3490
+    "total_sessions": 3212
    },
    {
     "unified_id": "unif_013",
     "canonical_name": "Padel Horizon - Sucy en Brie",
     "cp": "94370",
     "n_platforms": 2,
-    "total_sessions": 2683
+    "total_sessions": 2498
    },
    {
     "unified_id": "unif_018",
@@ -4000,56 +4000,56 @@
     "canonical_name": "Sportfield Paris 16 ",
     "cp": "75016",
     "n_platforms": 2,
-    "total_sessions": 1407
+    "total_sessions": 1295
    },
    {
     "unified_id": "unif_011",
     "canonical_name": "padel-95-pontoise",
     "cp": "95300",
     "n_platforms": 2,
-    "total_sessions": 969
+    "total_sessions": 885
    },
    {
     "unified_id": "unif_009",
     "canonical_name": "padel-15-paris",
     "cp": "75015",
     "n_platforms": 3,
-    "total_sessions": 681
+    "total_sessions": 612
    },
    {
     "unified_id": "unif_016",
     "canonical_name": "paris-padel",
     "cp": "75020",
     "n_platforms": 2,
-    "total_sessions": 482
+    "total_sessions": 475
    },
    {
     "unified_id": "unif_010",
     "canonical_name": "O.S. Sannois",
     "cp": "95110",
     "n_platforms": 2,
-    "total_sessions": 403
+    "total_sessions": 352
    },
    {
     "unified_id": "unif_007",
     "canonical_name": "padel-camp-acheres",
     "cp": "78260",
     "n_platforms": 2,
-    "total_sessions": 385
+    "total_sessions": 347
    },
    {
     "unified_id": "unif_014",
     "canonical_name": "mairie-croissy-beaubourg-croissy-beaubourg",
     "cp": "77183",
     "n_platforms": 2,
-    "total_sessions": 360
+    "total_sessions": 334
    },
    {
     "unified_id": "unif_012",
     "canonical_name": "Royal Padel Club - Versailles",
     "cp": "78000",
     "n_platforms": 2,
-    "total_sessions": 28
+    "total_sessions": 27
    },
    {
     "unified_id": "unif_003",
