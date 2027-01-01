@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T23:19:26.677506",
+ "generated_at": "2027-01-01T03:59:06.434484",
  "heatmap": {
   "days": [
    "Lundi",
@@ -288,14 +288,14 @@
     },
     {
      "heure": 18,
-     "offered": 13738,
-     "demand": 9240,
+     "offered": 13739,
+     "demand": 9241,
      "occupation_pct": 67
     },
     {
      "heure": 19,
-     "offered": 12027,
-     "demand": 8653,
+     "offered": 12028,
+     "demand": 8654,
      "occupation_pct": 72
     },
     {
@@ -442,8 +442,8 @@
     },
     {
      "heure": 9,
-     "offered": 12349,
-     "demand": 4127,
+     "offered": 12352,
+     "demand": 4130,
      "occupation_pct": 33
     },
     {
@@ -454,8 +454,8 @@
     },
     {
      "heure": 11,
-     "offered": 15077,
-     "demand": 5044,
+     "offered": 15078,
+     "demand": 5045,
      "occupation_pct": 33
     },
     {
@@ -466,44 +466,44 @@
     },
     {
      "heure": 13,
-     "offered": 15853,
-     "demand": 5141,
+     "offered": 15854,
+     "demand": 5142,
      "occupation_pct": 32
     },
     {
      "heure": 14,
-     "offered": 18129,
-     "demand": 6598,
+     "offered": 18131,
+     "demand": 6603,
      "occupation_pct": 36
     },
     {
      "heure": 15,
      "offered": 18138,
-     "demand": 7240,
+     "demand": 7244,
      "occupation_pct": 40
     },
     {
      "heure": 16,
-     "offered": 16869,
-     "demand": 7815,
+     "offered": 16870,
+     "demand": 7819,
      "occupation_pct": 46
     },
     {
      "heure": 17,
      "offered": 14370,
-     "demand": 7725,
+     "demand": 7729,
      "occupation_pct": 54
     },
     {
      "heure": 18,
-     "offered": 14773,
-     "demand": 9505,
+     "offered": 14775,
+     "demand": 9509,
      "occupation_pct": 64
     },
     {
      "heure": 19,
-     "offered": 12337,
-     "demand": 7821,
+     "offered": 12338,
+     "demand": 7825,
      "occupation_pct": 63
     },
     {
@@ -546,8 +546,8 @@
     },
     {
      "heure": 9,
-     "offered": 13864,
-     "demand": 6957,
+     "offered": 13866,
+     "demand": 6959,
      "occupation_pct": 50
     },
     {
@@ -559,8 +559,8 @@
     {
      "heure": 11,
      "offered": 12177,
-     "demand": 6757,
-     "occupation_pct": 55
+     "demand": 6760,
+     "occupation_pct": 56
     },
     {
      "heure": 12,
@@ -612,8 +612,8 @@
     },
     {
      "heure": 20,
-     "offered": 12363,
-     "demand": 5294,
+     "offered": 12364,
+     "demand": 5295,
      "occupation_pct": 43
     },
     {
@@ -662,7 +662,7 @@
     },
     {
      "heure": 11,
-     "offered": 13517,
+     "offered": 13520,
      "demand": 8997,
      "occupation_pct": 67
     },
@@ -769,7 +769,7 @@
    [
     "Vendredi",
     18,
-    9505
+    9509
    ],
    [
     "Jeudi",
@@ -779,7 +779,7 @@
    [
     "Mercredi",
     18,
-    9240
+    9241
    ],
    [
     "Mardi",
@@ -819,7 +819,7 @@
    [
     "Mercredi",
     19,
-    8653
+    8654
    ],
    [
     "Jeudi",
@@ -2459,8 +2459,8 @@
     "first_seen": "2026-06-27",
     "last_seen": "2026-12-23",
     "n_total": 5571,
-    "n_recent_6m": 5571,
-    "n_prev_6m": 0,
+    "n_recent_6m": 5568,
+    "n_prev_6m": 3,
     "growth_pct": null,
     "is_new_club": true
    },
@@ -2591,9 +2591,9 @@
     "first_seen": "2026-06-27",
     "last_seen": "2026-12-23",
     "n_total": 4885,
-    "n_recent_6m": 4885,
-    "n_prev_6m": 0,
-    "growth_pct": null,
+    "n_recent_6m": 4869,
+    "n_prev_6m": 16,
+    "growth_pct": 30331.2,
     "is_new_club": true
    },
    {
@@ -2603,9 +2603,9 @@
     "first_seen": "2026-06-27",
     "last_seen": "2026-12-23",
     "n_total": 63079,
-    "n_recent_6m": 63079,
-    "n_prev_6m": 0,
-    "growth_pct": null,
+    "n_recent_6m": 62852,
+    "n_prev_6m": 227,
+    "growth_pct": 27588.1,
     "is_new_club": true
    },
    {
@@ -2615,9 +2615,9 @@
     "first_seen": "2026-06-27",
     "last_seen": "2026-12-23",
     "n_total": 28428,
-    "n_recent_6m": 28428,
-    "n_prev_6m": 0,
-    "growth_pct": null,
+    "n_recent_6m": 28313,
+    "n_prev_6m": 115,
+    "growth_pct": 24520.0,
     "is_new_club": true
    },
    {
@@ -2639,9 +2639,9 @@
     "first_seen": "2026-06-27",
     "last_seen": "2026-12-23",
     "n_total": 58084,
-    "n_recent_6m": 58084,
-    "n_prev_6m": 0,
-    "growth_pct": null,
+    "n_recent_6m": 57914,
+    "n_prev_6m": 170,
+    "growth_pct": 33967.1,
     "is_new_club": true
    },
    {
@@ -2651,9 +2651,9 @@
     "first_seen": "2026-06-27",
     "last_seen": "2026-12-23",
     "n_total": 17828,
-    "n_recent_6m": 17828,
-    "n_prev_6m": 0,
-    "growth_pct": null,
+    "n_recent_6m": 17756,
+    "n_prev_6m": 72,
+    "growth_pct": 24561.1,
     "is_new_club": true
    },
    {
@@ -2663,9 +2663,9 @@
     "first_seen": "2026-06-27",
     "last_seen": "2026-12-23",
     "n_total": 825,
-    "n_recent_6m": 825,
-    "n_prev_6m": 0,
-    "growth_pct": null,
+    "n_recent_6m": 819,
+    "n_prev_6m": 6,
+    "growth_pct": 13550.0,
     "is_new_club": true
    },
    {
@@ -2711,9 +2711,9 @@
     "first_seen": "2026-03-19",
     "last_seen": "2026-12-23",
     "n_total": 5691,
-    "n_recent_6m": 5201,
-    "n_prev_6m": 490,
-    "growth_pct": 961.4,
+    "n_recent_6m": 5193,
+    "n_prev_6m": 498,
+    "growth_pct": 942.8,
     "is_new_club": true
    },
    {
@@ -2759,9 +2759,9 @@
     "first_seen": "2026-06-27",
     "last_seen": "2026-12-23",
     "n_total": 2064,
-    "n_recent_6m": 2064,
-    "n_prev_6m": 0,
-    "growth_pct": null,
+    "n_recent_6m": 2053,
+    "n_prev_6m": 11,
+    "growth_pct": 18563.6,
     "is_new_club": true
    },
    {
@@ -2771,9 +2771,9 @@
     "first_seen": "2026-06-27",
     "last_seen": "2026-12-23",
     "n_total": 8997,
-    "n_recent_6m": 8997,
-    "n_prev_6m": 0,
-    "growth_pct": null,
+    "n_recent_6m": 8945,
+    "n_prev_6m": 52,
+    "growth_pct": 17101.9,
     "is_new_club": true
    },
    {
@@ -2783,9 +2783,9 @@
     "first_seen": "2026-06-27",
     "last_seen": "2026-12-23",
     "n_total": 48465,
-    "n_recent_6m": 48465,
-    "n_prev_6m": 0,
-    "growth_pct": null,
+    "n_recent_6m": 48337,
+    "n_prev_6m": 128,
+    "growth_pct": 37663.3,
     "is_new_club": true
    },
    {
@@ -2795,9 +2795,9 @@
     "first_seen": "2026-06-27",
     "last_seen": "2026-12-23",
     "n_total": 35403,
-    "n_recent_6m": 35403,
-    "n_prev_6m": 0,
-    "growth_pct": null,
+    "n_recent_6m": 35338,
+    "n_prev_6m": 65,
+    "growth_pct": 54266.2,
     "is_new_club": true
    },
    {
@@ -2807,9 +2807,9 @@
     "first_seen": "2026-06-27",
     "last_seen": "2026-12-23",
     "n_total": 15526,
-    "n_recent_6m": 15526,
-    "n_prev_6m": 0,
-    "growth_pct": null,
+    "n_recent_6m": 15484,
+    "n_prev_6m": 42,
+    "growth_pct": 36766.7,
     "is_new_club": true
    },
    {
@@ -2819,9 +2819,9 @@
     "first_seen": "2026-06-27",
     "last_seen": "2026-12-23",
     "n_total": 62591,
-    "n_recent_6m": 62591,
-    "n_prev_6m": 0,
-    "growth_pct": null,
+    "n_recent_6m": 62216,
+    "n_prev_6m": 375,
+    "growth_pct": 16490.9,
     "is_new_club": true
    },
    {
@@ -2843,9 +2843,9 @@
     "first_seen": "2026-06-27",
     "last_seen": "2026-12-23",
     "n_total": 2206,
-    "n_recent_6m": 2206,
-    "n_prev_6m": 0,
-    "growth_pct": null,
+    "n_recent_6m": 2200,
+    "n_prev_6m": 6,
+    "growth_pct": 36566.7,
     "is_new_club": true
    },
    {
@@ -2855,9 +2855,9 @@
     "first_seen": "2026-06-27",
     "last_seen": "2026-12-23",
     "n_total": 4238,
-    "n_recent_6m": 4238,
-    "n_prev_6m": 0,
-    "growth_pct": null,
+    "n_recent_6m": 4212,
+    "n_prev_6m": 26,
+    "growth_pct": 16100.0,
     "is_new_club": true
    },
    {
@@ -2867,9 +2867,9 @@
     "first_seen": "2026-06-27",
     "last_seen": "2026-12-23",
     "n_total": 1687,
-    "n_recent_6m": 1687,
-    "n_prev_6m": 0,
-    "growth_pct": null,
+    "n_recent_6m": 1679,
+    "n_prev_6m": 8,
+    "growth_pct": 20887.5,
     "is_new_club": true
    },
    {
@@ -2891,9 +2891,9 @@
     "first_seen": "2026-06-27",
     "last_seen": "2026-12-23",
     "n_total": 4309,
-    "n_recent_6m": 4309,
-    "n_prev_6m": 0,
-    "growth_pct": null,
+    "n_recent_6m": 4247,
+    "n_prev_6m": 62,
+    "growth_pct": 6750.0,
     "is_new_club": true
    },
    {
@@ -2903,9 +2903,9 @@
     "first_seen": "2026-06-27",
     "last_seen": "2026-12-23",
     "n_total": 12283,
-    "n_recent_6m": 12283,
-    "n_prev_6m": 0,
-    "growth_pct": null,
+    "n_recent_6m": 12227,
+    "n_prev_6m": 56,
+    "growth_pct": 21733.9,
     "is_new_club": true
    },
    {
@@ -2915,9 +2915,9 @@
     "first_seen": "2026-06-27",
     "last_seen": "2026-12-23",
     "n_total": 2295,
-    "n_recent_6m": 2295,
-    "n_prev_6m": 0,
-    "growth_pct": null,
+    "n_recent_6m": 2284,
+    "n_prev_6m": 11,
+    "growth_pct": 20663.6,
     "is_new_club": true
    },
    {
@@ -2927,9 +2927,9 @@
     "first_seen": "2026-06-27",
     "last_seen": "2026-12-23",
     "n_total": 20556,
-    "n_recent_6m": 20556,
-    "n_prev_6m": 0,
-    "growth_pct": null,
+    "n_recent_6m": 20542,
+    "n_prev_6m": 14,
+    "growth_pct": 146628.6,
     "is_new_club": true
    },
    {
@@ -2951,9 +2951,9 @@
     "first_seen": "2026-06-27",
     "last_seen": "2026-12-23",
     "n_total": 32155,
-    "n_recent_6m": 32155,
-    "n_prev_6m": 0,
-    "growth_pct": null,
+    "n_recent_6m": 32056,
+    "n_prev_6m": 99,
+    "growth_pct": 32279.8,
     "is_new_club": true
    },
    {
@@ -2963,9 +2963,9 @@
     "first_seen": "2026-06-27",
     "last_seen": "2026-12-23",
     "n_total": 9879,
-    "n_recent_6m": 9879,
-    "n_prev_6m": 0,
-    "growth_pct": null,
+    "n_recent_6m": 9817,
+    "n_prev_6m": 62,
+    "growth_pct": 15733.9,
     "is_new_club": true
    },
    {
@@ -2975,9 +2975,9 @@
     "first_seen": "2026-06-27",
     "last_seen": "2026-12-23",
     "n_total": 70378,
-    "n_recent_6m": 70378,
-    "n_prev_6m": 0,
-    "growth_pct": null,
+    "n_recent_6m": 69928,
+    "n_prev_6m": 450,
+    "growth_pct": 15439.6,
     "is_new_club": true
    },
    {
@@ -2987,9 +2987,9 @@
     "first_seen": "2026-06-27",
     "last_seen": "2026-12-23",
     "n_total": 2825,
-    "n_recent_6m": 2825,
-    "n_prev_6m": 0,
-    "growth_pct": null,
+    "n_recent_6m": 2793,
+    "n_prev_6m": 32,
+    "growth_pct": 8628.1,
     "is_new_club": true
    },
    {
@@ -2999,9 +2999,9 @@
     "first_seen": "2026-06-27",
     "last_seen": "2026-12-23",
     "n_total": 19922,
-    "n_recent_6m": 19922,
-    "n_prev_6m": 0,
-    "growth_pct": null,
+    "n_recent_6m": 19822,
+    "n_prev_6m": 100,
+    "growth_pct": 19722.0,
     "is_new_club": true
    },
    {
@@ -3011,9 +3011,9 @@
     "first_seen": "2026-06-27",
     "last_seen": "2026-07-19",
     "n_total": 620,
-    "n_recent_6m": 620,
-    "n_prev_6m": 0,
-    "growth_pct": null,
+    "n_recent_6m": 555,
+    "n_prev_6m": 65,
+    "growth_pct": 753.8,
     "is_new_club": true
    },
    {
@@ -3035,9 +3035,9 @@
     "first_seen": "2026-06-27",
     "last_seen": "2026-07-19",
     "n_total": 486,
-    "n_recent_6m": 486,
-    "n_prev_6m": 0,
-    "growth_pct": null,
+    "n_recent_6m": 431,
+    "n_prev_6m": 55,
+    "growth_pct": 683.6,
     "is_new_club": true
    },
    {
@@ -3047,9 +3047,9 @@
     "first_seen": "2026-06-27",
     "last_seen": "2026-07-19",
     "n_total": 1510,
-    "n_recent_6m": 1510,
-    "n_prev_6m": 0,
-    "growth_pct": null,
+    "n_recent_6m": 1319,
+    "n_prev_6m": 191,
+    "growth_pct": 590.6,
     "is_new_club": true
    },
    {
@@ -3059,9 +3059,9 @@
     "first_seen": "2026-06-27",
     "last_seen": "2026-07-19",
     "n_total": 1889,
-    "n_recent_6m": 1889,
-    "n_prev_6m": 0,
-    "growth_pct": null,
+    "n_recent_6m": 1746,
+    "n_prev_6m": 143,
+    "growth_pct": 1121.0,
     "is_new_club": true
    },
    {
@@ -3071,9 +3071,9 @@
     "first_seen": "2026-06-27",
     "last_seen": "2026-07-19",
     "n_total": 2954,
-    "n_recent_6m": 2954,
-    "n_prev_6m": 0,
-    "growth_pct": null,
+    "n_recent_6m": 2721,
+    "n_prev_6m": 233,
+    "growth_pct": 1067.8,
     "is_new_club": true
    },
    {
@@ -3083,9 +3083,9 @@
     "first_seen": "2026-06-27",
     "last_seen": "2026-07-19",
     "n_total": 3791,
-    "n_recent_6m": 3791,
-    "n_prev_6m": 0,
-    "growth_pct": null,
+    "n_recent_6m": 3421,
+    "n_prev_6m": 370,
+    "growth_pct": 824.6,
     "is_new_club": true
    },
    {
@@ -3095,9 +3095,9 @@
     "first_seen": "2026-06-27",
     "last_seen": "2026-07-19",
     "n_total": 7650,
-    "n_recent_6m": 7650,
-    "n_prev_6m": 0,
-    "growth_pct": null,
+    "n_recent_6m": 6750,
+    "n_prev_6m": 900,
+    "growth_pct": 650.0,
     "is_new_club": true
    },
    {
@@ -3107,9 +3107,9 @@
     "first_seen": "2026-06-27",
     "last_seen": "2026-07-19",
     "n_total": 1088,
-    "n_recent_6m": 1088,
-    "n_prev_6m": 0,
-    "growth_pct": null,
+    "n_recent_6m": 979,
+    "n_prev_6m": 109,
+    "growth_pct": 798.2,
     "is_new_club": true
    },
    {
@@ -3119,9 +3119,9 @@
     "first_seen": "2026-06-27",
     "last_seen": "2026-07-19",
     "n_total": 5405,
-    "n_recent_6m": 5405,
-    "n_prev_6m": 0,
-    "growth_pct": null,
+    "n_recent_6m": 4736,
+    "n_prev_6m": 669,
+    "growth_pct": 607.9,
     "is_new_club": true
    },
    {
@@ -3131,9 +3131,9 @@
     "first_seen": "2026-06-27",
     "last_seen": "2026-12-23",
     "n_total": 2968,
-    "n_recent_6m": 2968,
-    "n_prev_6m": 0,
-    "growth_pct": null,
+    "n_recent_6m": 2949,
+    "n_prev_6m": 19,
+    "growth_pct": 15421.1,
     "is_new_club": true
    },
    {
@@ -3167,9 +3167,9 @@
     "first_seen": "2026-06-27",
     "last_seen": "2026-12-23",
     "n_total": 50123,
-    "n_recent_6m": 50123,
-    "n_prev_6m": 0,
-    "growth_pct": null,
+    "n_recent_6m": 49854,
+    "n_prev_6m": 269,
+    "growth_pct": 18433.1,
     "is_new_club": true
    },
    {
@@ -3179,9 +3179,9 @@
     "first_seen": "2026-06-27",
     "last_seen": "2026-12-23",
     "n_total": 7498,
-    "n_recent_6m": 7498,
-    "n_prev_6m": 0,
-    "growth_pct": null,
+    "n_recent_6m": 7468,
+    "n_prev_6m": 30,
+    "growth_pct": 24793.3,
     "is_new_club": true
    },
    {
@@ -3191,9 +3191,9 @@
     "first_seen": "2026-06-27",
     "last_seen": "2026-12-23",
     "n_total": 9041,
-    "n_recent_6m": 9041,
-    "n_prev_6m": 0,
-    "growth_pct": null,
+    "n_recent_6m": 8988,
+    "n_prev_6m": 53,
+    "growth_pct": 16858.5,
     "is_new_club": true
    },
    {
@@ -3203,9 +3203,9 @@
     "first_seen": "2026-06-27",
     "last_seen": "2026-12-23",
     "n_total": 13548,
-    "n_recent_6m": 13548,
-    "n_prev_6m": 0,
-    "growth_pct": null,
+    "n_recent_6m": 13530,
+    "n_prev_6m": 18,
+    "growth_pct": 75066.7,
     "is_new_club": true
    },
    {
@@ -3215,9 +3215,9 @@
     "first_seen": "2026-06-27",
     "last_seen": "2026-12-23",
     "n_total": 2797,
-    "n_recent_6m": 2797,
-    "n_prev_6m": 0,
-    "growth_pct": null,
+    "n_recent_6m": 2780,
+    "n_prev_6m": 17,
+    "growth_pct": 16252.9,
     "is_new_club": true
    },
    {
@@ -3227,9 +3227,9 @@
     "first_seen": "2026-06-27",
     "last_seen": "2026-12-23",
     "n_total": 34049,
-    "n_recent_6m": 34049,
-    "n_prev_6m": 0,
-    "growth_pct": null,
+    "n_recent_6m": 33928,
+    "n_prev_6m": 121,
+    "growth_pct": 27939.7,
     "is_new_club": true
    },
    {
@@ -3263,9 +3263,9 @@
     "first_seen": "2026-06-27",
     "last_seen": "2026-11-28",
     "n_total": 2418,
-    "n_recent_6m": 2418,
-    "n_prev_6m": 0,
-    "growth_pct": null,
+    "n_recent_6m": 2408,
+    "n_prev_6m": 10,
+    "growth_pct": 23980.0,
     "is_new_club": true
    },
    {
@@ -3275,9 +3275,9 @@
     "first_seen": "2026-06-27",
     "last_seen": "2026-12-23",
     "n_total": 1183,
-    "n_recent_6m": 1183,
-    "n_prev_6m": 0,
-    "growth_pct": null,
+    "n_recent_6m": 1175,
+    "n_prev_6m": 8,
+    "growth_pct": 14587.5,
     "is_new_club": true
    },
    {
@@ -3287,8 +3287,8 @@
     "first_seen": "2026-06-27",
     "last_seen": "2026-12-09",
     "n_total": 29926,
-    "n_recent_6m": 29926,
-    "n_prev_6m": 0,
+    "n_recent_6m": 29922,
+    "n_prev_6m": 4,
     "growth_pct": null,
     "is_new_club": true
    },
@@ -3323,9 +3323,9 @@
     "first_seen": "2026-06-27",
     "last_seen": "2026-12-23",
     "n_total": 1435,
-    "n_recent_6m": 1435,
-    "n_prev_6m": 0,
-    "growth_pct": null,
+    "n_recent_6m": 1426,
+    "n_prev_6m": 9,
+    "growth_pct": 15744.4,
     "is_new_club": true
    },
    {
@@ -3335,9 +3335,9 @@
     "first_seen": "2026-06-27",
     "last_seen": "2026-12-23",
     "n_total": 16170,
-    "n_recent_6m": 16170,
-    "n_prev_6m": 0,
-    "growth_pct": null,
+    "n_recent_6m": 16095,
+    "n_prev_6m": 75,
+    "growth_pct": 21360.0,
     "is_new_club": true
    },
    {
@@ -3347,9 +3347,9 @@
     "first_seen": "2026-06-27",
     "last_seen": "2026-12-23",
     "n_total": 747,
-    "n_recent_6m": 747,
-    "n_prev_6m": 0,
-    "growth_pct": null,
+    "n_recent_6m": 741,
+    "n_prev_6m": 6,
+    "growth_pct": 12250.0,
     "is_new_club": true
    },
    {
@@ -3359,8 +3359,8 @@
     "first_seen": "2026-06-27",
     "last_seen": "2026-12-23",
     "n_total": 2065,
-    "n_recent_6m": 2065,
-    "n_prev_6m": 0,
+    "n_recent_6m": 2063,
+    "n_prev_6m": 2,
     "growth_pct": null,
     "is_new_club": true
    },
@@ -3371,9 +3371,9 @@
     "first_seen": "2026-06-27",
     "last_seen": "2026-12-23",
     "n_total": 2340,
-    "n_recent_6m": 2340,
-    "n_prev_6m": 0,
-    "growth_pct": null,
+    "n_recent_6m": 2327,
+    "n_prev_6m": 13,
+    "growth_pct": 17800.0,
     "is_new_club": true
    },
    {
@@ -3383,9 +3383,9 @@
     "first_seen": "2026-06-27",
     "last_seen": "2026-12-23",
     "n_total": 18726,
-    "n_recent_6m": 18726,
-    "n_prev_6m": 0,
-    "growth_pct": null,
+    "n_recent_6m": 18507,
+    "n_prev_6m": 219,
+    "growth_pct": 8350.7,
     "is_new_club": true
    },
    {
@@ -3395,9 +3395,9 @@
     "first_seen": "2026-06-27",
     "last_seen": "2026-12-23",
     "n_total": 24349,
-    "n_recent_6m": 24349,
-    "n_prev_6m": 0,
-    "growth_pct": null,
+    "n_recent_6m": 24109,
+    "n_prev_6m": 240,
+    "growth_pct": 9945.4,
     "is_new_club": true
    },
    {
@@ -3407,9 +3407,9 @@
     "first_seen": "2026-06-27",
     "last_seen": "2026-12-23",
     "n_total": 16196,
-    "n_recent_6m": 16196,
-    "n_prev_6m": 0,
-    "growth_pct": null,
+    "n_recent_6m": 15987,
+    "n_prev_6m": 209,
+    "growth_pct": 7549.3,
     "is_new_club": true
    },
    {
@@ -3419,9 +3419,9 @@
     "first_seen": "2026-06-27",
     "last_seen": "2026-12-23",
     "n_total": 28567,
-    "n_recent_6m": 28567,
-    "n_prev_6m": 0,
-    "growth_pct": null,
+    "n_recent_6m": 28325,
+    "n_prev_6m": 242,
+    "growth_pct": 11604.5,
     "is_new_club": true
    },
    {
@@ -3431,9 +3431,9 @@
     "first_seen": "2026-06-27",
     "last_seen": "2026-12-23",
     "n_total": 1834,
-    "n_recent_6m": 1834,
-    "n_prev_6m": 0,
-    "growth_pct": null,
+    "n_recent_6m": 1824,
+    "n_prev_6m": 10,
+    "growth_pct": 18140.0,
     "is_new_club": true
    },
    {
@@ -3443,9 +3443,9 @@
     "first_seen": "2026-06-27",
     "last_seen": "2026-12-23",
     "n_total": 4841,
-    "n_recent_6m": 4841,
-    "n_prev_6m": 0,
-    "growth_pct": null,
+    "n_recent_6m": 4805,
+    "n_prev_6m": 36,
+    "growth_pct": 13247.2,
     "is_new_club": true
    },
    {
@@ -3463,184 +3463,184 @@
   ],
   "rocket": [
    {
-    "slug": "doinsport-59044915-a142-4f27-a8f4-433b199d73d5",
-    "name": "Play Padel Alfortville",
-    "cp": "94140",
-    "first_seen": "2026-03-19",
+    "slug": "padel-horizon-sucy-en-brie",
+    "name": null,
+    "cp": "94370",
+    "first_seen": "2026-06-27",
     "last_seen": "2026-12-23",
-    "n_total": 5691,
-    "n_recent_6m": 5201,
-    "n_prev_6m": 490,
-    "growth_pct": 961.4,
+    "n_total": 20556,
+    "n_recent_6m": 20542,
+    "n_prev_6m": 14,
+    "growth_pct": 146628.6,
     "is_new_club": true
    },
    {
-    "slug": "doinsport-f67a973f-6bbb-4f01-9a9b-89d2e8c12c52",
-    "name": "Aldea Padel",
-    "cp": "91100",
-    "first_seen": "2025-11-26",
-    "last_seen": "2026-12-23",
-    "n_total": 4188,
-    "n_recent_6m": 3609,
-    "n_prev_6m": 577,
-    "growth_pct": 525.5,
-    "is_new_club": false
-   },
-   {
-    "slug": "doinsport-8413039f-d6c4-4fe5-86d6-dc3c40ed2775",
-    "name": "Padel Pulsion",
-    "cp": "91570",
-    "first_seen": "2026-04-03",
-    "last_seen": "2026-11-17",
-    "n_total": 228,
-    "n_recent_6m": 193,
-    "n_prev_6m": 35,
-    "growth_pct": 451.4,
-    "is_new_club": true
-   },
-   {
-    "slug": "doinsport-f592228c-faee-4fd9-93a9-83a651a0703b",
-    "name": "Big Five & Padel",
-    "cp": "95350",
-    "first_seen": "2025-10-23",
-    "last_seen": "2026-12-16",
-    "n_total": 819,
-    "n_recent_6m": 465,
-    "n_prev_6m": 348,
-    "growth_pct": 33.6,
-    "is_new_club": false
-   },
-   {
-    "slug": "doinsport-b92e567b-e393-4f48-9e88-f36cdae6dd5b",
-    "name": "Tennis Club de Paris",
+    "slug": "sportfield-paris",
+    "name": null,
     "cp": "75016",
-    "first_seen": "2025-05-05",
+    "first_seen": "2026-06-27",
     "last_seen": "2026-12-23",
-    "n_total": 1331,
-    "n_recent_6m": 465,
-    "n_prev_6m": 405,
-    "growth_pct": 14.8,
-    "is_new_club": false
+    "n_total": 13548,
+    "n_recent_6m": 13530,
+    "n_prev_6m": 18,
+    "growth_pct": 75066.7,
+    "is_new_club": true
    },
    {
-    "slug": "doinsport-27823ee9-57fe-4fbc-92ba-079443df934e",
-    "name": "Senart Padel",
-    "cp": "77380",
-    "first_seen": "2025-10-03",
+    "slug": "forest-hill-nanterre-la-defense",
+    "name": null,
+    "cp": "92000",
+    "first_seen": "2026-06-27",
     "last_seen": "2026-12-23",
-    "n_total": 8177,
-    "n_recent_6m": 4070,
-    "n_prev_6m": 4097,
-    "growth_pct": -0.7,
-    "is_new_club": false
+    "n_total": 35403,
+    "n_recent_6m": 35338,
+    "n_prev_6m": 65,
+    "growth_pct": 54266.2,
+    "is_new_club": true
    },
    {
-    "slug": "doinsport-a2b85d75-c742-4f63-af80-b3df9ed76ddd",
-    "name": "Domaine de Lassy",
-    "cp": "95270",
-    "first_seen": "2025-09-04",
+    "slug": "forest-hill-marnes-la-coquette",
+    "name": null,
+    "cp": "92430",
+    "first_seen": "2026-06-27",
     "last_seen": "2026-12-23",
-    "n_total": 7153,
-    "n_recent_6m": 2971,
-    "n_prev_6m": 3018,
-    "growth_pct": -1.6,
-    "is_new_club": false
+    "n_total": 48465,
+    "n_recent_6m": 48337,
+    "n_prev_6m": 128,
+    "growth_pct": 37663.3,
+    "is_new_club": true
    },
    {
-    "slug": "doinsport-46006260-0a24-4f36-b27b-a489ed46a9c3",
-    "name": "Padel Camp",
-    "cp": "78260",
-    "first_seen": "2024-04-01",
-    "last_seen": "2026-12-23",
-    "n_total": 14718,
-    "n_recent_6m": 2884,
-    "n_prev_6m": 3086,
-    "growth_pct": -6.5,
-    "is_new_club": false
-   },
-   {
-    "slug": "doinsport-81d36fb8-553b-4fe5-87f4-ab76a12acbaf",
-    "name": "Padel A.C",
-    "cp": "95700",
-    "first_seen": "2024-12-05",
-    "last_seen": "2026-12-23",
-    "n_total": 25937,
-    "n_recent_6m": 9774,
-    "n_prev_6m": 11696,
-    "growth_pct": -16.4,
-    "is_new_club": false
-   },
-   {
-    "slug": "doinsport-f7defd74-40b0-4fd2-be0f-69d69c4b4bd6",
-    "name": "Planète Raquettes",
-    "cp": "77870",
-    "first_seen": "2024-03-17",
-    "last_seen": "2026-12-23",
-    "n_total": 9458,
-    "n_recent_6m": 1669,
-    "n_prev_6m": 2035,
-    "growth_pct": -18.0,
-    "is_new_club": false
-   },
-   {
-    "slug": "doinsport-5f3c10f2-e0fa-4fd6-a707-04f7ea53deb9",
-    "name": "Bad Pad",
-    "cp": "91420",
-    "first_seen": "2025-03-27",
-    "last_seen": "2026-12-23",
-    "n_total": 9698,
-    "n_recent_6m": 3038,
-    "n_prev_6m": 3969,
-    "growth_pct": -23.5,
-    "is_new_club": false
-   },
-   {
-    "slug": "doinsport-d016516b-15a9-4f04-a359-53c6be5395ac",
-    "name": "Tennis Club de la Chataigneraie",
-    "cp": "92500",
-    "first_seen": "2023-09-02",
-    "last_seen": "2026-12-23",
-    "n_total": 19944,
-    "n_recent_6m": 2947,
-    "n_prev_6m": 3881,
-    "growth_pct": -24.1,
-    "is_new_club": false
-   },
-   {
-    "slug": "doinsport-ad752496-c285-4ff2-9914-f7b9a2382ded",
-    "name": "Royal Padel Club",
+    "slug": "forest-hill-versailles",
+    "name": null,
     "cp": "78000",
-    "first_seen": "2024-06-28",
+    "first_seen": "2026-06-27",
     "last_seen": "2026-12-23",
-    "n_total": 5932,
-    "n_recent_6m": 918,
-    "n_prev_6m": 1244,
-    "growth_pct": -26.2,
-    "is_new_club": false
+    "n_total": 15526,
+    "n_recent_6m": 15484,
+    "n_prev_6m": 42,
+    "growth_pct": 36766.7,
+    "is_new_club": true
    },
    {
-    "slug": "doinsport-f73b2bef-eedd-4fba-9d72-15595ac723fa",
-    "name": "B14",
-    "cp": "91070",
-    "first_seen": "2025-08-30",
+    "slug": "les-padelistes-bercy-paris",
+    "name": null,
+    "cp": "75012",
+    "first_seen": "2026-06-27",
     "last_seen": "2026-12-23",
-    "n_total": 21226,
-    "n_recent_6m": 7972,
-    "n_prev_6m": 11274,
-    "growth_pct": -29.3,
-    "is_new_club": false
+    "n_total": 2206,
+    "n_recent_6m": 2200,
+    "n_prev_6m": 6,
+    "growth_pct": 36566.7,
+    "is_new_club": true
    },
    {
-    "slug": "doinsport-f52e0e2b-788f-4f0c-aa91-a8841c8d9d22",
-    "name": "FOOTBALL 5 CLUB",
-    "cp": "78710",
-    "first_seen": "2024-04-01",
+    "slug": "carre-padel-moissy-cramayel",
+    "name": null,
+    "cp": "77550",
+    "first_seen": "2026-06-27",
     "last_seen": "2026-12-23",
-    "n_total": 6100,
-    "n_recent_6m": 894,
-    "n_prev_6m": 1348,
-    "growth_pct": -33.7,
-    "is_new_club": false
+    "n_total": 58084,
+    "n_recent_6m": 57914,
+    "n_prev_6m": 170,
+    "growth_pct": 33967.1,
+    "is_new_club": true
+   },
+   {
+    "slug": "padel-versaille-versailles",
+    "name": null,
+    "cp": "78000",
+    "first_seen": "2026-06-27",
+    "last_seen": "2026-12-23",
+    "n_total": 32155,
+    "n_recent_6m": 32056,
+    "n_prev_6m": 99,
+    "growth_pct": 32279.8,
+    "is_new_club": true
+   },
+   {
+    "slug": "ace-padel-evry-courcouronnes",
+    "name": null,
+    "cp": "91000",
+    "first_seen": "2026-06-27",
+    "last_seen": "2026-12-23",
+    "n_total": 4885,
+    "n_recent_6m": 4869,
+    "n_prev_6m": 16,
+    "growth_pct": 30331.2,
+    "is_new_club": true
+   },
+   {
+    "slug": "stadium-thiais-thiais",
+    "name": null,
+    "cp": "94320",
+    "first_seen": "2026-06-27",
+    "last_seen": "2026-12-23",
+    "n_total": 34049,
+    "n_recent_6m": 33928,
+    "n_prev_6m": 121,
+    "growth_pct": 27939.7,
+    "is_new_club": true
+   },
+   {
+    "slug": "aldea-padel-villabe",
+    "name": null,
+    "cp": "91100",
+    "first_seen": "2026-06-27",
+    "last_seen": "2026-12-23",
+    "n_total": 63079,
+    "n_recent_6m": 62852,
+    "n_prev_6m": 227,
+    "growth_pct": 27588.1,
+    "is_new_club": true
+   },
+   {
+    "slug": "sportfield-bercy-paris",
+    "name": null,
+    "cp": "75012",
+    "first_seen": "2026-06-27",
+    "last_seen": "2026-12-23",
+    "n_total": 7498,
+    "n_recent_6m": 7468,
+    "n_prev_6m": 30,
+    "growth_pct": 24793.3,
+    "is_new_club": true
+   },
+   {
+    "slug": "coquelicot-padel-boissy-saint-leger",
+    "name": null,
+    "cp": "94470",
+    "first_seen": "2026-06-27",
+    "last_seen": "2026-12-23",
+    "n_total": 17828,
+    "n_recent_6m": 17756,
+    "n_prev_6m": 72,
+    "growth_pct": 24561.1,
+    "is_new_club": true
+   },
+   {
+    "slug": "aquaboulevard-de-paris",
+    "name": null,
+    "cp": "75015",
+    "first_seen": "2026-06-27",
+    "last_seen": "2026-12-23",
+    "n_total": 28428,
+    "n_recent_6m": 28313,
+    "n_prev_6m": 115,
+    "growth_pct": 24520.0,
+    "is_new_club": true
+   },
+   {
+    "slug": "tennis-du-golf-de-la-boulie-versailles",
+    "name": null,
+    "cp": "78000",
+    "first_seen": "2026-06-27",
+    "last_seen": "2026-11-28",
+    "n_total": 2418,
+    "n_recent_6m": 2408,
+    "n_prev_6m": 10,
+    "growth_pct": 23980.0,
+    "is_new_club": true
    }
   ],
   "stagnant": [
@@ -3652,7 +3652,7 @@
     "last_seen": "2026-02-12",
     "n_total": 5338,
     "n_recent_6m": 0,
-    "n_prev_6m": 669,
+    "n_prev_6m": 228,
     "growth_pct": -100.0,
     "is_new_club": false
    },
@@ -3664,8 +3664,8 @@
     "last_seen": "2026-12-22",
     "n_total": 1073,
     "n_recent_6m": 114,
-    "n_prev_6m": 212,
-    "growth_pct": -46.2,
+    "n_prev_6m": 197,
+    "growth_pct": -42.1,
     "is_new_club": false
    },
    {
@@ -3676,8 +3676,8 @@
     "last_seen": "2026-12-23",
     "n_total": 6100,
     "n_recent_6m": 894,
-    "n_prev_6m": 1348,
-    "growth_pct": -33.7,
+    "n_prev_6m": 1138,
+    "growth_pct": -21.4,
     "is_new_club": false
    },
    {
@@ -3687,9 +3687,9 @@
     "first_seen": "2025-08-30",
     "last_seen": "2026-12-23",
     "n_total": 21226,
-    "n_recent_6m": 7972,
-    "n_prev_6m": 11274,
-    "growth_pct": -29.3,
+    "n_recent_6m": 7923,
+    "n_prev_6m": 9437,
+    "growth_pct": -16.0,
     "is_new_club": false
    },
    {
@@ -3699,21 +3699,9 @@
     "first_seen": "2024-06-28",
     "last_seen": "2026-12-23",
     "n_total": 5932,
-    "n_recent_6m": 918,
-    "n_prev_6m": 1244,
-    "growth_pct": -26.2,
-    "is_new_club": false
-   },
-   {
-    "slug": "doinsport-d016516b-15a9-4f04-a359-53c6be5395ac",
-    "name": "Tennis Club de la Chataigneraie",
-    "cp": "92500",
-    "first_seen": "2023-09-02",
-    "last_seen": "2026-12-23",
-    "n_total": 19944,
-    "n_recent_6m": 2947,
-    "n_prev_6m": 3881,
-    "growth_pct": -24.1,
+    "n_recent_6m": 909,
+    "n_prev_6m": 1064,
+    "growth_pct": -14.6,
     "is_new_club": false
    },
    {
@@ -3723,21 +3711,21 @@
     "first_seen": "2025-03-27",
     "last_seen": "2026-12-23",
     "n_total": 9698,
-    "n_recent_6m": 3038,
-    "n_prev_6m": 3969,
-    "growth_pct": -23.5,
+    "n_recent_6m": 3018,
+    "n_prev_6m": 3339,
+    "growth_pct": -9.6,
     "is_new_club": false
    },
    {
-    "slug": "doinsport-f7defd74-40b0-4fd2-be0f-69d69c4b4bd6",
-    "name": "Planète Raquettes",
-    "cp": "77870",
-    "first_seen": "2024-03-17",
+    "slug": "doinsport-d016516b-15a9-4f04-a359-53c6be5395ac",
+    "name": "Tennis Club de la Chataigneraie",
+    "cp": "92500",
+    "first_seen": "2023-09-02",
     "last_seen": "2026-12-23",
-    "n_total": 9458,
-    "n_recent_6m": 1669,
-    "n_prev_6m": 2035,
-    "growth_pct": -18.0,
+    "n_total": 19944,
+    "n_recent_6m": 2919,
+    "n_prev_6m": 3199,
+    "growth_pct": -8.8,
     "is_new_club": false
    },
    {
@@ -3747,9 +3735,21 @@
     "first_seen": "2024-12-05",
     "last_seen": "2026-12-23",
     "n_total": 25937,
-    "n_recent_6m": 9774,
-    "n_prev_6m": 11696,
-    "growth_pct": -16.4,
+    "n_recent_6m": 9717,
+    "n_prev_6m": 9895,
+    "growth_pct": -1.8,
+    "is_new_club": false
+   },
+   {
+    "slug": "doinsport-f7defd74-40b0-4fd2-be0f-69d69c4b4bd6",
+    "name": "Planète Raquettes",
+    "cp": "77870",
+    "first_seen": "2024-03-17",
+    "last_seen": "2026-12-23",
+    "n_total": 9458,
+    "n_recent_6m": 1663,
+    "n_prev_6m": 1660,
+    "growth_pct": 0.2,
     "is_new_club": false
    },
    {
@@ -3759,9 +3759,9 @@
     "first_seen": "2024-04-01",
     "last_seen": "2026-12-23",
     "n_total": 14718,
-    "n_recent_6m": 2884,
-    "n_prev_6m": 3086,
-    "growth_pct": -6.5,
+    "n_recent_6m": 2860,
+    "n_prev_6m": 2733,
+    "growth_pct": 4.6,
     "is_new_club": false
    }
   ]
@@ -3783,14 +3783,14 @@
    {
     "chain": "UrbanPadel",
     "n_clubs": 4,
-    "median_sessions_per_club": 1728.5,
+    "median_sessions_per_club": 1730.0,
     "median_price_90": 70.5
    },
    {
     "chain": "Le Five",
     "n_clubs": 3,
     "median_sessions_per_club": 672,
-    "median_price_90": 62.0
+    "median_price_90": 64.0
    },
    {
     "chain": "Forest Hill",
@@ -3825,7 +3825,7 @@
    {
     "chain": "Play Padel",
     "n_clubs": 2,
-    "median_sessions_per_club": 1498.5,
+    "median_sessions_per_club": 1499.0,
     "median_price_90": 61.2
    },
    {
@@ -3928,8 +3928,8 @@
   "n_multi_platforms": 19,
   "n_mono": 102,
   "median_sessions_multi": 1177,
-  "median_sessions_mono": 80,
-  "avg_sessions_multi": 2048,
+  "median_sessions_mono": 81,
+  "avg_sessions_multi": 2049,
   "avg_sessions_mono": 668,
   "clusters": [
    {
@@ -3972,7 +3972,7 @@
     "canonical_name": "Play Padel Alfortville",
     "cp": "94140",
     "n_platforms": 2,
-    "total_sessions": 2997
+    "total_sessions": 2998
    },
    {
     "unified_id": "unif_000",
@@ -3986,7 +3986,7 @@
     "canonical_name": "Padel Horizon - Sucy en Brie",
     "cp": "94370",
     "n_platforms": 2,
-    "total_sessions": 2366
+    "total_sessions": 2369
    },
    {
     "unified_id": "unif_018",
