@@ -1,33 +1,33 @@
 {
- "mesure_le": "2026-12-28 16:23 UTC",
- "base_totale": "316 MB",
- "octets": 330976403,
+ "mesure_le": "2027-01-01 21:42 UTC",
+ "base_totale": "333 MB",
+ "octets": 349326483,
  "quota_mo": 500,
- "pct_quota": 63.1,
+ "pct_quota": 66.6,
  "tables": [
   {
    "table": "sessions",
-   "octets": 131235840,
-   "taille": "125 MB",
-   "lignes_estimees": 199020
+   "octets": 132464640,
+   "taille": "126 MB",
+   "lignes_estimees": 202750
   },
   {
    "table": "padel_stats_horaire",
-   "octets": 99311616,
-   "taille": "95 MB",
+   "octets": 103473152,
+   "taille": "99 MB",
    "lignes_estimees": 567302
   },
   {
    "table": "padel_slots",
-   "octets": 87121920,
-   "taille": "83 MB",
-   "lignes_estimees": 197540
+   "octets": 100081664,
+   "taille": "95 MB",
+   "lignes_estimees": 183089
   },
   {
    "table": "padel_clubs",
    "octets": 671744,
    "taille": "656 kB",
-   "lignes_estimees": 1035
+   "lignes_estimees": 1038
   },
   {
    "table": "brand_prices",
@@ -93,6 +93,11 @@
    "t": "2026-12-28 16:23 UTC",
    "taille": "316 MB",
    "octets": 330976403
+  },
+  {
+   "t": "2027-01-01 21:42 UTC",
+   "taille": "333 MB",
+   "octets": 349326483
   }
  ]
 }
