@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T08:24:51.828151",
+ "generated_at": "2027-01-02T15:43:06.182671",
  "idle_24h": [
   {
    "slug": "doinsport-f592228c-faee-4fd9-93a9-83a651a0703b",
@@ -7,10 +7,20 @@
    "name": "Big Five & Padel",
    "cp": "95350",
    "last_seen": "2026-12-31 03:18",
-   "hours_idle": 53.1
+   "hours_idle": 60.4
   }
  ],
  "price_shifts": [
+  {
+   "slug": "doinsport-af5c97a7-390f-4f23-afca-6d10c0d117cd",
+   "source": "doinsport",
+   "name": "Le Padel Wellness",
+   "cp": "95500",
+   "prix_30j": 51.0,
+   "prix_recent": 68.0,
+   "delta_pct": 33.3,
+   "direction": "hausse"
+  },
   {
    "slug": "wrc-trappes",
    "source": "anybuddy",
@@ -1387,9 +1397,9 @@
   }
  ],
  "summary": {
-  "total_anomalies": 86,
+  "total_anomalies": 87,
   "idle_24h": 1,
-  "price_shifts": 1,
+  "price_shifts": 2,
   "volume_drops": 84,
   "new_clubs_14d": 86
  }
